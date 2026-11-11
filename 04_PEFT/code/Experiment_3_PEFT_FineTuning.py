@@ -317,10 +317,10 @@ log.info("Class distribution:\n%s", df["label"].value_counts())
 
 # =========================
 # 8) Build folds + oversampling
-# FIX: Save TWO files per fold:
-#   fold{n}_train_original.csv  -> pre-oversampling (used for validation split)
-#   fold{n}_train_oversampled.csv -> post-oversampling (used for actual training)
-# This prevents oversampled duplicates from leaking into validation.
+# CV fold files are created before the inner validation split.
+# The precomputed oversampled file is retained for backward compatibility ONLY.
+# Actual training oversampling MUST occur after validation selection in
+# prepare_fold_datasets(), using the original training subset.
 # =========================
 def oversample_train(train_df: pd.DataFrame, label_col: str = "label", random_state: int = 42):
     counts = train_df[label_col].value_counts()
@@ -359,7 +359,8 @@ def make_10fold_files(df: pd.DataFrame):
         original_path    = FOLDS_DIR / f"fold{fold}_train_original.csv"
         train_df.to_csv(original_path, index=False, encoding="utf-8")
 
-        # Oversampling on train only -> save separately
+        # Legacy diagnostic file only: NOT used for model training.
+        # Actual oversampling occurs AFTER the inner validation split.
         if APPLY_OVERSAMPLING:
             # FIX: use fold-specific random_state for diversity across folds
             train_os = oversample_train(train_df, label_col="label", random_state=SEED + fold)
@@ -375,7 +376,7 @@ def make_10fold_files(df: pd.DataFrame):
         fold_meta.append({
             "fold": fold,
             "train_original": len(train_df),
-            "train_oversampled": len(train_os),
+            "train_oversampled_pre_validation_LEGACY": len(train_os),
             "test_size": len(test_df),
             "text_overlap_count": overlap
         })
@@ -775,9 +776,10 @@ def measure_inference_time(trainer, ds_test):
 
 # =========================
 # 14) Prepare fold data
-# FIX: Validation split taken from _original_ (pre-oversampling) file.
-#      Oversampled file used only for training.
-#      This eliminates oversampled duplicates leaking into validation.
+# CORRECTED: Split validation from original fold first; oversample ONLY
+# the remaining training subset. Track original row positions to assert
+# that no validation row enters gradient training, even after resampling.
+# Identical review texts in different original rows are a separate issue.
 # =========================
 def tokenize_examples(examples):
     enc = tokenizer(
@@ -791,19 +793,66 @@ def tokenize_examples(examples):
     return enc
 
 def prepare_fold_datasets(fold: int):
-    original_csv    = FOLDS_DIR / f"fold{fold}_train_original.csv"
-    oversampled_csv = FOLDS_DIR / f"fold{fold}_train_oversampled.csv"
-    test_csv        = FOLDS_DIR / f"fold{fold}_test.csv"
+    original_csv = FOLDS_DIR / f"fold{fold}_train_original.csv"
+    test_csv = FOLDS_DIR / f"fold{fold}_test.csv"
 
-    original_df  = pd.read_csv(original_csv)
-    oversamp_df  = pd.read_csv(oversampled_csv)
-    test_df      = pd.read_csv(test_csv)
+    original_df = pd.read_csv(original_csv)
+    test_df = pd.read_csv(test_csv)
 
-    splitter = StratifiedShuffleSplit(n_splits=1, test_size=VALID_RATIO, random_state=SEED)
-    idx_train_orig, idx_val = next(splitter.split(original_df["text"], original_df["label"]))
+    # Assign provenance IDs BEFORE splitting. IDs refer to original rows
+    # within this outer fold and survive oversampling with replacement.
+    original_df["_source_row"] = np.arange(len(original_df), dtype=np.int64)
+    splitter = StratifiedShuffleSplit(
+        n_splits=1, test_size=VALID_RATIO, random_state=SEED
+    )
+    idx_train_orig, idx_val = next(
+        splitter.split(original_df["text"], original_df["label"])
+    )
+    train_base_df = original_df.iloc[idx_train_orig].copy().reset_index(drop=True)
+    val_df = original_df.iloc[idx_val].copy().reset_index(drop=True)
 
-    val_df   = original_df.iloc[idx_val].reset_index(drop=True)
-    train_df = oversamp_df.copy().reset_index(drop=True)
+    # Oversampling happens strictly AFTER validation has been removed.
+    if APPLY_OVERSAMPLING:
+        train_df = oversample_train(
+            train_base_df, label_col="label", random_state=SEED + fold
+        )
+    else:
+        train_df = train_base_df.copy()
+
+    train_sources = set(train_df["_source_row"].tolist())
+    val_sources = set(val_df["_source_row"].tolist())
+    assert not train_sources.intersection(val_sources), (
+        f"Fold {fold}: validation rows leaked into gradient training"
+    )
+    assert train_sources.issubset(set(train_base_df["_source_row"].tolist())), (
+        f"Fold {fold}: oversampling changed training-row provenance"
+    )
+
+    # These original datasets may contain distinct rows with identical text.
+    # Report text overlap separately; row-disjointness alone does not remove it.
+    text_overlap = len(set(train_df["text"]).intersection(val_df["text"]))
+    if text_overlap:
+        log.warning(
+            "Fold %d: %d identical review texts remain across train/validation "
+            "(different original rows); row-level leakage is prevented",
+            fold, text_overlap
+        )
+    log.info(
+        "Fold %d corrected split: train-original=%d train-actual=%d "
+        "validation=%d; shared source rows=0",
+        fold, len(train_base_df), len(train_df), len(val_df)
+    )
+    # Persist the actual training data, not the legacy pre-split oversample.
+    train_df.drop(columns=["_source_row"]).to_csv(
+        FOLDS_DIR / f"fold{fold}_train_actual_after_val_split.csv",
+        index=False, encoding="utf-8"
+    )
+    val_df.drop(columns=["_source_row"]).to_csv(
+        FOLDS_DIR / f"fold{fold}_validation.csv",
+        index=False, encoding="utf-8"
+    )
+    train_df = train_df.drop(columns=["_source_row"])
+    val_df = val_df.drop(columns=["_source_row"])
 
     train_df["label_id"] = train_df["label"].map(label2id)
     val_df["label_id"]   = val_df["label"].map(label2id)

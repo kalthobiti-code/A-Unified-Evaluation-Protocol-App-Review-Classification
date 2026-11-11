@@ -103,14 +103,17 @@ Only the final classification instruction, dataset-specific labels, and input re
 6. Dataset-Specific Elements
 ----------------------------
 The prompt structure remains fixed across datasets and models. Only the category labels,
-label definitions, few-shot examples, and input reviews change according to the selected
+few-shot examples and input reviews change according to the selected
 dataset (CLAP, Pan, or F-Droid).
 
-7. API Generation Setting
--------------------------
-The generative API calls use:
+7. Generation Settings
+----------------------
+OpenAI GPT-4o calls use temperature = 0.0 and JSON-object response formatting.
+Local Meta-Llama-3-8B-Instruct uses greedy decoding (do_sample=False) with
+max_new_tokens=512. Both receive the system message "Return only JSON."
 
-  temperature = 0.0
-
-For OpenAI GPT-4o, JSON-object response formatting is additionally requested by the code.
+The LLM prompt includes category labels, but does not insert the LABEL_DESCRIPTIONS
+dictionary. That dictionary is used by the embedding and NLI classifiers. References
+to category definitions in the Persona/CoT wording above are part of the actual
+instruction text; no separate category-definition block is appended by build_prompt.
 
