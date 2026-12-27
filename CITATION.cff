@@ -7,8 +7,7 @@ authors:
     given-names: "Khalid"
   - family-names: "Al-Hashimi"
     given-names: "Hussein Ali Abdullah"
-version: 1.0.2
-url: "https://github.com/kalthobiti-code/A-Unified-Evaluation-Protocol-App-Review-Classification"
+version: "1.0.4"
 
 preferred-citation:
   type: article

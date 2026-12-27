@@ -1,0 +1,13 @@
+model,method,sparse_attention,dataset,fold_mean_macro_f1,latency_ms
+Meta-Llama-3-8B-Instruct,LoRA,ON,F-Droid,0.9108,11.43
+Meta-Llama-3-8B-Instruct,LoRA,ON,CLAP,0.7922,9.52
+Meta-Llama-3-8B-Instruct,LoRA,ON,Pan,0.7528,6.83
+Meta-Llama-3-8B-Instruct,LoRA,OFF,F-Droid,0.9146,11.04
+Meta-Llama-3-8B-Instruct,LoRA,OFF,CLAP,0.8355,9.39
+Meta-Llama-3-8B-Instruct,LoRA,OFF,Pan,0.7663,6.87
+Meta-Llama-3-8B-Instruct,DoRA,ON,F-Droid,0.9085,19.00
+Meta-Llama-3-8B-Instruct,DoRA,ON,CLAP,0.7922,16.05
+Meta-Llama-3-8B-Instruct,DoRA,ON,Pan,0.7499,11.95
+Meta-Llama-3-8B-Instruct,DoRA,OFF,F-Droid,0.9149,18.68
+Meta-Llama-3-8B-Instruct,DoRA,OFF,CLAP,0.8345,15.88
+Meta-Llama-3-8B-Instruct,DoRA,OFF,Pan,0.7641,11.63

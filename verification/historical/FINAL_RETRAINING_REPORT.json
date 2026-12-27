@@ -1,0 +1,246 @@
+{
+  "state": "BOTH_REMAINING_EVALUATIONS_COMPLETED",
+  "training_folds": 11,
+  "all_classifications_match": true,
+  "reports": [
+    {
+      "dataset": "pan",
+      "folds": 1,
+      "method": "dora",
+      "sparse_on": false,
+      "n": 139,
+      "status": "EXACT_CLASSIFICATION_MATCH",
+      "different_predictions": 0,
+      "reference_sha256": "3d26a9e59fa6104d2a7b258dbc18d46240c0a84baba5d804feefd49c0a016bb0",
+      "retrained_sha256": "ce419ed0b809c8ebdbb47b59e369d381bef02a1c4dd8a3d969246624bc9e7ef8",
+      "reference_path": "/home/ubuntu/UEP_Reviewer_Package_v2/04_PEFT/outputs/only Dora/finetune_outputs_dora_sparse-OFF_pan/results/fold1_predictions.xlsx",
+      "retrained_path": "/home/ubuntu/uep-remaining-rechecks_20261221_120228_022376/pan_dora_sparse_OFF_fold1/corrected_sparse_finetune_outputs_dora_sparse-OFF_pan/results/fold1_predictions.xlsx",
+      "reference_fold_mean": {
+        "macro_f1": 0.6943278688064038,
+        "weighted_f1": 0.7308059118712463,
+        "accuracy": 0.7338129496402878
+      },
+      "retrained_fold_mean": {
+        "macro_f1": 0.6943278688064038,
+        "weighted_f1": 0.7308059118712463,
+        "accuracy": 0.7338129496402878
+      },
+      "reference_pooled": {
+        "macro_f1": 0.6943278688064038,
+        "weighted_f1": 0.7308059118712463,
+        "accuracy": 0.7338129496402878
+      },
+      "retrained_pooled": {
+        "macro_f1": 0.6943278688064038,
+        "weighted_f1": 0.7308059118712463,
+        "accuracy": 0.7338129496402878
+      },
+      "per_fold": [
+        {
+          "fold": 1,
+          "n": 139,
+          "reference": {
+            "macro_f1": 0.6943278688064038,
+            "weighted_f1": 0.7308059118712463,
+            "accuracy": 0.7338129496402878
+          },
+          "retrained": {
+            "macro_f1": 0.6943278688064038,
+            "weighted_f1": 0.7308059118712463,
+            "accuracy": 0.7338129496402878
+          },
+          "different_predictions": 0
+        }
+      ],
+      "fold_mean_macro_f1_difference": 0.0,
+      "comparison_scope": "Same-seed full-training re-execution. F-Droid uses all ten original record-level folds and corrected DoRA Sparse ON as its reference. Pan checks only fold one; its Sparse OFF reference is the historical record-level run, not grouped sensitivity. Exact agreement is tested, not assumed. Neither check establishes robustness across seeds."
+    },
+    {
+      "dataset": "f-droid",
+      "folds": 10,
+      "method": "dora",
+      "sparse_on": true,
+      "n": 2841,
+      "status": "EXACT_CLASSIFICATION_MATCH",
+      "different_predictions": 0,
+      "reference_sha256": "d1fcc603283a35fc0b451c02da118daee927b3c0f24abd1f5f9ee37ff0495763",
+      "retrained_sha256": "0b24c7a0b317f948c69588de649c20378218e77783b407b88797dd67dec6a973",
+      "reference_path": "/home/ubuntu/UEP_Reviewer_Package_v2/04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_dora_sparse-ON_f-droid/results/all_folds_predictions.xlsx",
+      "retrained_path": "/home/ubuntu/uep-remaining-rechecks_20261221_120228_022376/f-droid_dora_sparse_ON_tenfold_rerun/corrected_sparse_finetune_outputs_dora_sparse-ON_f-droid/results/all_folds_predictions.xlsx",
+      "reference_fold_mean": {
+        "macro_f1": 0.9084996278836316,
+        "weighted_f1": 0.9109355357614113,
+        "accuracy": 0.9113046701260193
+      },
+      "retrained_fold_mean": {
+        "macro_f1": 0.9084996278836316,
+        "weighted_f1": 0.9109355357614113,
+        "accuracy": 0.9113046701260193
+      },
+      "reference_pooled": {
+        "macro_f1": 0.9085678526729841,
+        "weighted_f1": 0.910998485624001,
+        "accuracy": 0.91129883843717
+      },
+      "retrained_pooled": {
+        "macro_f1": 0.9085678526729841,
+        "weighted_f1": 0.910998485624001,
+        "accuracy": 0.91129883843717
+      },
+      "per_fold": [
+        {
+          "fold": 1,
+          "n": 285,
+          "reference": {
+            "macro_f1": 0.8915304983253831,
+            "weighted_f1": 0.8943442285811961,
+            "accuracy": 0.8947368421052632
+          },
+          "retrained": {
+            "macro_f1": 0.8915304983253831,
+            "weighted_f1": 0.8943442285811961,
+            "accuracy": 0.8947368421052632
+          },
+          "different_predictions": 0
+        },
+        {
+          "fold": 2,
+          "n": 284,
+          "reference": {
+            "macro_f1": 0.90970482379723,
+            "weighted_f1": 0.9118206971733365,
+            "accuracy": 0.9119718309859155
+          },
+          "retrained": {
+            "macro_f1": 0.90970482379723,
+            "weighted_f1": 0.9118206971733365,
+            "accuracy": 0.9119718309859155
+          },
+          "different_predictions": 0
+        },
+        {
+          "fold": 3,
+          "n": 284,
+          "reference": {
+            "macro_f1": 0.9100981323203545,
+            "weighted_f1": 0.9121089308882737,
+            "accuracy": 0.9119718309859155
+          },
+          "retrained": {
+            "macro_f1": 0.9100981323203545,
+            "weighted_f1": 0.9121089308882737,
+            "accuracy": 0.9119718309859155
+          },
+          "different_predictions": 0
+        },
+        {
+          "fold": 4,
+          "n": 284,
+          "reference": {
+            "macro_f1": 0.9345923537540304,
+            "weighted_f1": 0.9363764345631596,
+            "accuracy": 0.9366197183098591
+          },
+          "retrained": {
+            "macro_f1": 0.9345923537540304,
+            "weighted_f1": 0.9363764345631596,
+            "accuracy": 0.9366197183098591
+          },
+          "different_predictions": 0
+        },
+        {
+          "fold": 5,
+          "n": 284,
+          "reference": {
+            "macro_f1": 0.9014990943774326,
+            "weighted_f1": 0.9043470426008982,
+            "accuracy": 0.9049295774647887
+          },
+          "retrained": {
+            "macro_f1": 0.9014990943774326,
+            "weighted_f1": 0.9043470426008982,
+            "accuracy": 0.9049295774647887
+          },
+          "different_predictions": 0
+        },
+        {
+          "fold": 6,
+          "n": 284,
+          "reference": {
+            "macro_f1": 0.8950119188751642,
+            "weighted_f1": 0.897703787449928,
+            "accuracy": 0.897887323943662
+          },
+          "retrained": {
+            "macro_f1": 0.8950119188751642,
+            "weighted_f1": 0.897703787449928,
+            "accuracy": 0.897887323943662
+          },
+          "different_predictions": 0
+        },
+        {
+          "fold": 7,
+          "n": 284,
+          "reference": {
+            "macro_f1": 0.9041735880398671,
+            "weighted_f1": 0.9073101399092228,
+            "accuracy": 0.9084507042253521
+          },
+          "retrained": {
+            "macro_f1": 0.9041735880398671,
+            "weighted_f1": 0.9073101399092228,
+            "accuracy": 0.9084507042253521
+          },
+          "different_predictions": 0
+        },
+        {
+          "fold": 8,
+          "n": 284,
+          "reference": {
+            "macro_f1": 0.9106142438090922,
+            "weighted_f1": 0.9123209248313843,
+            "accuracy": 0.9119718309859155
+          },
+          "retrained": {
+            "macro_f1": 0.9106142438090922,
+            "weighted_f1": 0.9123209248313843,
+            "accuracy": 0.9119718309859155
+          },
+          "different_predictions": 0
+        },
+        {
+          "fold": 9,
+          "n": 284,
+          "reference": {
+            "macro_f1": 0.9200573212549261,
+            "weighted_f1": 0.9222378644660841,
+            "accuracy": 0.9225352112676056
+          },
+          "retrained": {
+            "macro_f1": 0.9200573212549261,
+            "weighted_f1": 0.9222378644660841,
+            "accuracy": 0.9225352112676056
+          },
+          "different_predictions": 0
+        },
+        {
+          "fold": 10,
+          "n": 284,
+          "reference": {
+            "macro_f1": 0.9077143042828362,
+            "weighted_f1": 0.9107853071506311,
+            "accuracy": 0.9119718309859155
+          },
+          "retrained": {
+            "macro_f1": 0.9077143042828362,
+            "weighted_f1": 0.9107853071506311,
+            "accuracy": 0.9119718309859155
+          },
+          "different_predictions": 0
+        }
+      ],
+      "fold_mean_macro_f1_difference": 0.0,
+      "comparison_scope": "Same-seed full-training re-execution. F-Droid uses all ten original record-level folds and corrected DoRA Sparse ON as its reference. Pan checks only fold one; its Sparse OFF reference is the historical record-level run, not grouped sensitivity. Exact agreement is tested, not assumed. Neither check establishes robustness across seeds."
+    }
+  ]
+}

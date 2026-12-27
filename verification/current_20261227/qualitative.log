@@ -1,0 +1,3 @@
+FILE VERIFY PASS: 1250 files; pinned PEFT engine and attention module.
+PASS: 118 cases,39 PEFT,30 independently coded,24 agreements, kappa=0.7424892704
+All9 prediction inputs and final category counts verified. Results: /workspace/scratch/357a65ce9dbe/outputs/replication_release_20261227/fresh_cpu_audit/qualitative

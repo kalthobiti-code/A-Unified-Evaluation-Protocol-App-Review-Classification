@@ -1,0 +1,2842 @@
+source_row_zero_based,dataset,fold,exact_outer,exact_gradient,near_or_exact_outer,gold
+0,f-droid,10,False,False,False,CRASHES
+1,f-droid,4,False,False,False,CRASHES
+2,f-droid,1,False,False,False,CRASHES
+3,f-droid,7,False,False,False,CRASHES
+4,f-droid,5,False,False,False,CRASHES
+5,f-droid,8,False,False,False,CRASHES
+6,f-droid,8,False,False,False,CRASHES
+7,f-droid,5,False,False,False,CRASHES
+8,f-droid,10,False,False,False,CRASHES
+9,f-droid,8,False,False,False,CRASHES
+10,f-droid,10,False,False,False,CRASHES
+11,f-droid,7,False,False,False,CRASHES
+12,f-droid,1,False,False,False,CRASHES
+13,f-droid,2,False,False,False,CRASHES
+14,f-droid,2,False,False,False,CRASHES
+15,f-droid,1,False,False,False,CRASHES
+16,f-droid,8,False,False,False,CRASHES
+17,f-droid,4,False,False,False,CRASHES
+18,f-droid,10,False,False,False,CRASHES
+19,f-droid,3,False,False,False,CRASHES
+20,f-droid,7,False,False,False,CRASHES
+21,f-droid,6,False,False,False,CRASHES
+22,f-droid,4,False,False,False,CRASHES
+23,f-droid,7,False,False,False,CRASHES
+24,f-droid,2,False,False,False,CRASHES
+25,f-droid,1,False,False,False,CRASHES
+26,f-droid,7,False,False,False,CRASHES
+27,f-droid,1,False,False,False,CRASHES
+28,f-droid,4,False,False,False,CRASHES
+29,f-droid,6,False,False,False,CRASHES
+30,f-droid,3,False,False,False,CRASHES
+31,f-droid,5,False,False,False,CRASHES
+32,f-droid,4,False,False,False,CRASHES
+33,f-droid,3,False,False,False,CRASHES
+34,f-droid,7,False,False,False,CRASHES
+35,f-droid,2,False,False,False,CRASHES
+36,f-droid,5,False,False,False,CRASHES
+37,f-droid,5,False,False,False,CRASHES
+38,f-droid,7,False,False,False,CRASHES
+39,f-droid,5,False,False,False,CRASHES
+40,f-droid,1,False,False,False,CRASHES
+41,f-droid,1,False,False,False,CRASHES
+42,f-droid,8,False,False,False,CRASHES
+43,f-droid,3,False,False,False,CRASHES
+44,f-droid,8,False,False,False,CRASHES
+45,f-droid,8,False,False,False,CRASHES
+46,f-droid,1,False,False,False,CRASHES
+47,f-droid,3,False,False,False,CRASHES
+48,f-droid,4,False,False,False,CRASHES
+49,f-droid,5,True,True,True,CRASHES
+50,f-droid,10,False,False,False,CRASHES
+51,f-droid,9,False,False,False,CRASHES
+52,f-droid,3,False,False,False,CRASHES
+53,f-droid,9,False,False,False,CRASHES
+54,f-droid,1,False,False,False,CRASHES
+55,f-droid,9,False,False,False,CRASHES
+56,f-droid,1,False,False,False,CRASHES
+57,f-droid,1,False,False,False,CRASHES
+58,f-droid,3,True,True,True,CRASHES
+59,f-droid,2,False,False,False,CRASHES
+60,f-droid,6,False,False,False,CRASHES
+61,f-droid,10,True,True,True,CRASHES
+62,f-droid,7,False,False,False,CRASHES
+63,f-droid,8,False,False,False,CRASHES
+64,f-droid,3,False,False,False,CRASHES
+65,f-droid,9,False,False,False,CRASHES
+66,f-droid,4,False,False,False,CRASHES
+67,f-droid,3,False,False,False,CRASHES
+68,f-droid,9,False,False,False,CRASHES
+69,f-droid,10,False,False,False,CRASHES
+70,f-droid,10,False,False,False,CRASHES
+71,f-droid,5,False,False,False,CRASHES
+72,f-droid,10,False,False,False,CRASHES
+73,f-droid,1,False,False,False,CRASHES
+74,f-droid,9,False,False,False,CRASHES
+75,f-droid,4,False,False,False,CRASHES
+76,f-droid,3,False,False,False,CRASHES
+77,f-droid,5,False,False,False,CRASHES
+78,f-droid,8,False,False,False,CRASHES
+79,f-droid,2,False,False,False,CRASHES
+80,f-droid,9,False,False,False,CRASHES
+81,f-droid,5,False,False,False,CRASHES
+82,f-droid,1,False,False,False,CRASHES
+83,f-droid,7,False,False,False,CRASHES
+84,f-droid,6,False,False,False,CRASHES
+85,f-droid,2,False,False,False,CRASHES
+86,f-droid,1,False,False,False,CRASHES
+87,f-droid,1,False,False,False,CRASHES
+88,f-droid,8,False,False,False,CRASHES
+89,f-droid,4,False,False,False,CRASHES
+90,f-droid,7,False,False,False,CRASHES
+91,f-droid,10,False,False,False,CRASHES
+92,f-droid,3,False,False,False,CRASHES
+93,f-droid,2,True,False,True,CRASHES
+94,f-droid,2,False,False,False,CRASHES
+95,f-droid,7,False,False,False,CRASHES
+96,f-droid,2,False,False,False,CRASHES
+97,f-droid,6,False,False,False,CRASHES
+98,f-droid,2,False,False,False,CRASHES
+99,f-droid,5,False,False,False,CRASHES
+100,f-droid,7,False,False,False,CRASHES
+101,f-droid,4,False,False,False,CRASHES
+102,f-droid,7,False,False,False,CRASHES
+103,f-droid,4,True,True,True,CRASHES
+104,f-droid,4,False,False,False,CRASHES
+105,f-droid,4,False,False,False,CRASHES
+106,f-droid,6,True,True,True,CRASHES
+107,f-droid,5,False,False,False,CRASHES
+108,f-droid,8,False,False,False,CRASHES
+109,f-droid,7,False,False,False,CRASHES
+110,f-droid,1,True,True,True,CRASHES
+111,f-droid,4,False,False,False,CRASHES
+112,f-droid,3,False,False,False,CRASHES
+113,f-droid,9,False,False,False,CRASHES
+114,f-droid,8,False,False,False,CRASHES
+115,f-droid,2,False,False,False,CRASHES
+116,f-droid,10,False,False,False,CRASHES
+117,f-droid,9,True,True,True,CRASHES
+118,f-droid,1,False,False,False,CRASHES
+119,f-droid,2,False,False,False,CRASHES
+120,f-droid,9,False,False,False,CRASHES
+121,f-droid,4,False,False,False,CRASHES
+122,f-droid,3,False,False,False,CRASHES
+123,f-droid,5,False,False,False,CRASHES
+124,f-droid,4,False,False,False,CRASHES
+125,f-droid,8,True,True,True,CRASHES
+126,f-droid,9,False,False,False,CRASHES
+127,f-droid,9,False,False,False,CRASHES
+128,f-droid,6,False,False,False,CRASHES
+129,f-droid,4,False,False,False,CRASHES
+130,f-droid,8,False,False,False,CRASHES
+131,f-droid,2,False,False,False,CRASHES
+132,f-droid,2,False,False,False,CRASHES
+133,f-droid,4,False,False,False,CRASHES
+134,f-droid,8,True,False,True,CRASHES
+135,f-droid,4,False,False,False,CRASHES
+136,f-droid,4,False,False,False,CRASHES
+137,f-droid,7,False,False,False,CRASHES
+138,f-droid,9,False,False,False,CRASHES
+139,f-droid,7,False,False,False,CRASHES
+140,f-droid,3,False,False,False,CRASHES
+141,f-droid,2,False,False,False,CRASHES
+142,f-droid,7,False,False,False,CRASHES
+143,f-droid,5,False,False,False,CRASHES
+144,f-droid,2,False,False,False,CRASHES
+145,f-droid,2,False,False,False,CRASHES
+146,f-droid,10,False,False,False,CRASHES
+147,f-droid,9,False,False,False,CRASHES
+148,f-droid,6,False,False,False,CRASHES
+149,f-droid,2,False,False,False,CRASHES
+150,f-droid,4,False,False,False,CRASHES
+151,f-droid,3,False,False,False,CRASHES
+152,f-droid,9,False,False,False,CRASHES
+153,f-droid,6,False,False,False,CRASHES
+154,f-droid,3,False,False,False,CRASHES
+155,f-droid,9,False,False,False,CRASHES
+156,f-droid,4,False,False,False,CRASHES
+157,f-droid,4,False,False,False,CRASHES
+158,f-droid,3,False,False,False,CRASHES
+159,f-droid,6,False,False,False,CRASHES
+160,f-droid,2,False,False,False,CRASHES
+161,f-droid,5,True,True,True,CRASHES
+162,f-droid,3,True,True,True,CRASHES
+163,f-droid,8,True,True,True,CRASHES
+164,f-droid,2,False,False,False,CRASHES
+165,f-droid,10,True,True,True,CRASHES
+166,f-droid,8,True,True,True,CRASHES
+167,f-droid,2,False,False,False,CRASHES
+168,f-droid,8,False,False,False,CRASHES
+169,f-droid,7,False,False,False,CRASHES
+170,f-droid,7,False,False,False,CRASHES
+171,f-droid,8,False,False,False,CRASHES
+172,f-droid,3,False,False,False,CRASHES
+173,f-droid,8,False,False,False,CRASHES
+174,f-droid,5,False,False,False,CRASHES
+175,f-droid,6,False,False,False,CRASHES
+176,f-droid,9,False,False,False,CRASHES
+177,f-droid,6,True,True,True,CRASHES
+178,f-droid,7,False,False,False,CRASHES
+179,f-droid,8,False,False,False,CRASHES
+180,f-droid,6,True,True,True,CRASHES
+181,f-droid,3,False,False,False,CRASHES
+182,f-droid,5,False,False,False,CRASHES
+183,f-droid,1,False,False,False,CRASHES
+184,f-droid,6,False,False,False,CRASHES
+185,f-droid,7,False,False,False,CRASHES
+186,f-droid,2,False,False,False,CRASHES
+187,f-droid,1,False,False,False,CRASHES
+188,f-droid,2,False,False,False,CRASHES
+189,f-droid,8,False,False,False,CRASHES
+190,f-droid,3,False,False,False,CRASHES
+191,f-droid,10,False,False,False,CRASHES
+192,f-droid,4,False,False,False,CRASHES
+193,f-droid,6,False,False,False,CRASHES
+194,f-droid,2,False,False,False,CRASHES
+195,f-droid,4,False,False,False,CRASHES
+196,f-droid,1,False,False,False,CRASHES
+197,f-droid,9,True,True,True,CRASHES
+198,f-droid,9,False,False,False,CRASHES
+199,f-droid,8,False,False,False,CRASHES
+200,f-droid,4,False,False,False,CRASHES
+201,f-droid,9,False,False,False,CRASHES
+202,f-droid,3,False,False,False,CRASHES
+203,f-droid,7,False,False,False,CRASHES
+204,f-droid,6,False,False,False,CRASHES
+205,f-droid,9,True,True,True,CRASHES
+206,f-droid,7,False,False,False,CRASHES
+207,f-droid,6,False,False,False,CRASHES
+208,f-droid,5,False,False,False,CRASHES
+209,f-droid,10,False,False,False,CRASHES
+210,f-droid,1,False,False,False,CRASHES
+211,f-droid,6,False,False,False,CRASHES
+212,f-droid,5,False,False,False,CRASHES
+213,f-droid,5,False,False,False,CRASHES
+214,f-droid,1,False,False,False,CRASHES
+215,f-droid,9,False,False,False,CRASHES
+216,f-droid,1,False,False,False,CRASHES
+217,f-droid,7,False,False,False,CRASHES
+218,f-droid,3,False,False,False,CRASHES
+219,f-droid,7,False,False,False,CRASHES
+220,f-droid,6,True,True,True,CRASHES
+221,f-droid,9,False,False,False,CRASHES
+222,f-droid,6,False,False,False,CRASHES
+223,f-droid,10,False,False,False,CRASHES
+224,f-droid,8,False,False,False,CRASHES
+225,f-droid,9,False,False,False,CRASHES
+226,f-droid,3,False,False,False,CRASHES
+227,f-droid,4,False,False,False,CRASHES
+228,f-droid,10,False,False,False,CRASHES
+229,f-droid,3,False,False,False,CRASHES
+230,f-droid,4,False,False,False,CRASHES
+231,f-droid,8,False,False,False,CRASHES
+232,f-droid,7,False,False,False,CRASHES
+233,f-droid,3,False,False,False,CRASHES
+234,f-droid,8,False,False,False,CRASHES
+235,f-droid,3,False,False,False,CRASHES
+236,f-droid,3,False,False,False,CRASHES
+237,f-droid,8,False,False,False,CRASHES
+238,f-droid,3,False,False,False,CRASHES
+239,f-droid,6,False,False,False,CRASHES
+240,f-droid,8,False,False,False,CRASHES
+241,f-droid,6,False,False,False,CRASHES
+242,f-droid,3,False,False,False,CRASHES
+243,f-droid,5,False,False,False,CRASHES
+244,f-droid,5,False,False,False,CRASHES
+245,f-droid,1,False,False,False,CRASHES
+246,f-droid,8,False,False,False,CRASHES
+247,f-droid,9,False,False,False,CRASHES
+248,f-droid,3,False,False,False,CRASHES
+249,f-droid,2,False,False,False,CRASHES
+250,f-droid,8,False,False,False,CRASHES
+251,f-droid,4,False,False,False,CRASHES
+252,f-droid,8,False,False,False,CRASHES
+253,f-droid,9,False,False,False,CRASHES
+254,f-droid,5,False,False,False,CRASHES
+255,f-droid,3,False,False,False,CRASHES
+256,f-droid,8,False,False,False,CRASHES
+257,f-droid,8,False,False,False,CRASHES
+258,f-droid,5,False,False,False,CRASHES
+259,f-droid,2,False,False,False,CRASHES
+260,f-droid,8,False,False,False,CRASHES
+261,f-droid,2,False,False,False,CRASHES
+262,f-droid,5,False,False,False,CRASHES
+263,f-droid,5,False,False,False,CRASHES
+264,f-droid,4,False,False,False,CRASHES
+265,f-droid,2,False,False,False,CRASHES
+266,f-droid,3,False,False,False,CRASHES
+267,f-droid,7,False,False,False,CRASHES
+268,f-droid,2,False,False,False,CRASHES
+269,f-droid,8,False,False,False,CRASHES
+270,f-droid,7,False,False,False,CRASHES
+271,f-droid,4,False,False,False,CRASHES
+272,f-droid,8,False,False,False,CRASHES
+273,f-droid,5,False,False,False,CRASHES
+274,f-droid,5,False,False,False,CRASHES
+275,f-droid,6,False,False,False,CRASHES
+276,f-droid,6,False,False,False,CRASHES
+277,f-droid,7,False,False,False,CRASHES
+278,f-droid,5,False,False,False,CRASHES
+279,f-droid,8,False,False,False,CRASHES
+280,f-droid,3,False,False,False,CRASHES
+281,f-droid,9,False,False,False,CRASHES
+282,f-droid,5,False,False,False,CRASHES
+283,f-droid,5,False,False,False,CRASHES
+284,f-droid,8,False,False,False,CRASHES
+285,f-droid,7,False,False,False,CRASHES
+286,f-droid,6,False,False,False,CRASHES
+287,f-droid,1,False,False,False,CRASHES
+288,f-droid,1,False,False,False,CRASHES
+289,f-droid,3,False,False,False,CRASHES
+290,f-droid,4,False,False,False,CRASHES
+291,f-droid,2,False,False,False,CRASHES
+292,f-droid,9,False,False,False,CRASHES
+293,f-droid,5,False,False,False,CRASHES
+294,f-droid,1,False,False,False,CRASHES
+295,f-droid,8,False,False,False,CRASHES
+296,f-droid,6,False,False,False,CRASHES
+297,f-droid,9,False,False,False,CRASHES
+298,f-droid,6,False,False,False,CRASHES
+299,f-droid,9,False,False,False,CRASHES
+300,f-droid,8,False,False,False,CRASHES
+301,f-droid,4,False,False,False,CRASHES
+302,f-droid,5,False,False,False,CRASHES
+303,f-droid,9,False,False,False,CRASHES
+304,f-droid,3,False,False,False,CRASHES
+305,f-droid,1,False,False,False,CRASHES
+306,f-droid,1,False,False,False,CRASHES
+307,f-droid,9,False,False,False,CRASHES
+308,f-droid,7,False,False,False,CRASHES
+309,f-droid,4,False,False,False,CRASHES
+310,f-droid,8,False,False,False,CRASHES
+311,f-droid,7,False,False,False,CRASHES
+312,f-droid,7,False,False,False,CRASHES
+313,f-droid,6,False,False,False,CRASHES
+314,f-droid,2,False,False,False,CRASHES
+315,f-droid,3,False,False,False,CRASHES
+316,f-droid,5,False,False,False,CRASHES
+317,f-droid,10,False,False,False,CRASHES
+318,f-droid,5,False,False,False,CRASHES
+319,f-droid,1,False,False,False,CRASHES
+320,f-droid,1,False,False,False,CRASHES
+321,f-droid,4,False,False,False,CRASHES
+322,f-droid,2,False,False,False,CRASHES
+323,f-droid,1,False,False,False,CRASHES
+324,f-droid,6,False,False,False,CRASHES
+325,f-droid,6,False,False,False,CRASHES
+326,f-droid,3,True,True,True,CRASHES
+327,f-droid,4,False,False,False,CRASHES
+328,f-droid,7,False,False,False,CRASHES
+329,f-droid,10,False,False,False,CRASHES
+330,f-droid,9,False,False,False,CRASHES
+331,f-droid,6,False,False,False,CRASHES
+332,f-droid,10,False,False,False,CRASHES
+333,f-droid,6,False,False,False,CRASHES
+334,f-droid,9,False,False,False,CRASHES
+335,f-droid,8,False,False,False,CRASHES
+336,f-droid,10,False,False,False,CRASHES
+337,f-droid,5,False,False,False,CRASHES
+338,f-droid,5,False,False,False,CRASHES
+339,f-droid,3,False,False,False,CRASHES
+340,f-droid,4,False,False,False,CRASHES
+341,f-droid,2,False,False,False,CRASHES
+342,f-droid,7,False,False,False,CRASHES
+343,f-droid,1,False,False,False,CRASHES
+344,f-droid,1,False,False,False,CRASHES
+345,f-droid,3,True,True,True,CRASHES
+346,f-droid,9,False,False,False,CRASHES
+347,f-droid,3,False,False,False,CRASHES
+348,f-droid,5,False,False,False,CRASHES
+349,f-droid,2,False,False,False,CRASHES
+350,f-droid,4,False,False,False,CRASHES
+351,f-droid,1,False,False,False,CRASHES
+352,f-droid,10,False,False,False,CRASHES
+353,f-droid,10,False,False,False,CRASHES
+354,f-droid,5,False,False,False,CRASHES
+355,f-droid,8,False,False,False,CRASHES
+356,f-droid,5,False,False,False,CRASHES
+357,f-droid,6,False,False,False,CRASHES
+358,f-droid,7,False,False,False,CRASHES
+359,f-droid,5,False,False,False,CRASHES
+360,f-droid,3,False,False,False,CRASHES
+361,f-droid,9,False,False,False,CRASHES
+362,f-droid,4,False,False,False,CRASHES
+363,f-droid,3,False,False,False,CRASHES
+364,f-droid,3,False,False,False,CRASHES
+365,f-droid,1,False,False,False,CRASHES
+366,f-droid,3,False,False,False,CRASHES
+367,f-droid,7,False,False,False,CRASHES
+368,f-droid,1,False,False,False,CRASHES
+369,f-droid,3,False,False,False,CRASHES
+370,f-droid,1,False,False,False,CRASHES
+371,f-droid,7,False,False,False,CRASHES
+372,f-droid,1,False,False,False,CRASHES
+373,f-droid,5,False,False,False,CRASHES
+374,f-droid,2,False,False,False,CRASHES
+375,f-droid,1,False,False,False,CRASHES
+376,f-droid,5,False,False,False,CRASHES
+377,f-droid,10,False,False,False,CRASHES
+378,f-droid,8,False,False,False,CRASHES
+379,f-droid,1,False,False,False,CRASHES
+380,f-droid,8,False,False,False,CRASHES
+381,f-droid,9,False,False,False,CRASHES
+382,f-droid,10,False,False,False,CRASHES
+383,f-droid,4,False,False,False,CRASHES
+384,f-droid,9,False,False,False,CRASHES
+385,f-droid,7,False,False,False,CRASHES
+386,f-droid,9,False,False,False,CRASHES
+387,f-droid,9,False,False,False,CRASHES
+388,f-droid,4,False,False,False,CRASHES
+389,f-droid,7,False,False,False,CRASHES
+390,f-droid,3,False,False,False,CRASHES
+391,f-droid,9,False,False,False,CRASHES
+392,f-droid,3,False,False,False,CRASHES
+393,f-droid,9,False,False,False,CRASHES
+394,f-droid,10,False,False,False,CRASHES
+395,f-droid,5,False,False,False,CRASHES
+396,f-droid,6,False,False,False,CRASHES
+397,f-droid,6,False,False,False,CRASHES
+398,f-droid,7,False,False,False,CRASHES
+399,f-droid,1,False,False,False,CRASHES
+400,f-droid,8,False,False,False,CRASHES
+401,f-droid,1,False,False,False,CRASHES
+402,f-droid,8,False,False,False,CRASHES
+403,f-droid,4,False,False,False,CRASHES
+404,f-droid,3,False,False,False,CRASHES
+405,f-droid,8,False,False,False,CRASHES
+406,f-droid,3,False,False,False,CRASHES
+407,f-droid,5,False,False,False,CRASHES
+408,f-droid,4,False,False,False,CRASHES
+409,f-droid,3,False,False,False,CRASHES
+410,f-droid,5,True,True,True,CRASHES
+411,f-droid,5,False,False,False,CRASHES
+412,f-droid,9,False,False,False,CRASHES
+413,f-droid,5,False,False,False,CRASHES
+414,f-droid,5,False,False,False,CRASHES
+415,f-droid,9,False,False,False,CRASHES
+416,f-droid,2,False,False,False,CRASHES
+417,f-droid,10,False,False,False,CRASHES
+418,f-droid,4,False,False,False,CRASHES
+419,f-droid,1,False,False,False,CRASHES
+420,f-droid,4,False,False,False,CRASHES
+421,f-droid,2,False,False,False,CRASHES
+422,f-droid,6,False,False,False,CRASHES
+423,f-droid,10,False,False,False,CRASHES
+424,f-droid,5,False,False,False,CRASHES
+425,f-droid,10,False,False,False,CRASHES
+426,f-droid,7,False,False,False,CRASHES
+427,f-droid,3,False,False,False,CRASHES
+428,f-droid,6,False,False,False,CRASHES
+429,f-droid,7,False,False,False,CRASHES
+430,f-droid,3,False,False,False,CRASHES
+431,f-droid,10,False,False,False,CRASHES
+432,f-droid,10,False,False,False,CRASHES
+433,f-droid,7,False,False,False,CRASHES
+434,f-droid,2,False,False,False,CRASHES
+435,f-droid,2,False,False,False,CRASHES
+436,f-droid,10,False,False,False,CRASHES
+437,f-droid,10,False,False,False,CRASHES
+438,f-droid,6,False,False,False,CRASHES
+439,f-droid,1,False,False,False,CRASHES
+440,f-droid,5,False,False,False,CRASHES
+441,f-droid,7,False,False,False,CRASHES
+442,f-droid,7,False,False,False,CRASHES
+443,f-droid,1,False,False,False,CRASHES
+444,f-droid,4,True,True,True,CRASHES
+445,f-droid,2,False,False,False,CRASHES
+446,f-droid,3,False,False,False,CRASHES
+447,f-droid,3,False,False,False,CRASHES
+448,f-droid,7,False,False,False,CRASHES
+449,f-droid,4,False,False,False,CRASHES
+450,f-droid,3,False,False,False,CRASHES
+451,f-droid,3,False,False,False,CRASHES
+452,f-droid,3,False,False,False,CRASHES
+453,f-droid,9,False,False,False,CRASHES
+454,f-droid,1,False,False,False,CRASHES
+455,f-droid,9,False,False,False,CRASHES
+456,f-droid,10,False,False,False,CRASHES
+457,f-droid,8,False,False,False,CRASHES
+458,f-droid,6,False,False,False,CRASHES
+459,f-droid,10,False,False,False,CRASHES
+460,f-droid,6,False,False,False,CRASHES
+461,f-droid,10,False,False,False,CRASHES
+462,f-droid,7,False,False,False,CRASHES
+463,f-droid,6,False,False,False,CRASHES
+464,f-droid,1,False,False,False,CRASHES
+465,f-droid,10,False,False,False,CRASHES
+466,f-droid,10,False,False,False,CRASHES
+467,f-droid,7,False,False,False,CRASHES
+468,f-droid,10,False,False,False,CRASHES
+469,f-droid,10,False,False,False,CRASHES
+470,f-droid,3,False,False,False,CRASHES
+471,f-droid,3,False,False,False,CRASHES
+472,f-droid,9,False,False,False,CRASHES
+473,f-droid,8,False,False,False,CRASHES
+474,f-droid,3,False,False,False,CRASHES
+475,f-droid,5,False,False,False,CRASHES
+476,f-droid,2,False,False,False,CRASHES
+477,f-droid,4,False,False,False,CRASHES
+478,f-droid,4,False,False,False,CRASHES
+479,f-droid,2,False,False,False,CRASHES
+480,f-droid,7,False,False,False,CRASHES
+481,f-droid,6,False,False,False,CRASHES
+482,f-droid,6,False,False,False,CRASHES
+483,f-droid,3,False,False,False,CRASHES
+484,f-droid,10,False,False,False,CRASHES
+485,f-droid,5,False,False,False,CRASHES
+486,f-droid,7,False,False,False,CRASHES
+487,f-droid,8,False,False,False,CRASHES
+488,f-droid,10,False,False,False,CRASHES
+489,f-droid,3,False,False,False,CRASHES
+490,f-droid,9,False,False,False,CRASHES
+491,f-droid,5,False,False,False,CRASHES
+492,f-droid,1,True,True,True,CRASHES
+493,f-droid,1,False,False,False,CRASHES
+494,f-droid,5,False,False,False,CRASHES
+495,f-droid,1,False,False,False,CRASHES
+496,f-droid,8,False,False,False,CRASHES
+497,f-droid,7,False,False,False,CRASHES
+498,f-droid,5,False,False,False,CRASHES
+499,f-droid,4,False,False,False,CRASHES
+500,f-droid,4,False,False,False,CRASHES
+501,f-droid,3,False,False,False,CRASHES
+502,f-droid,2,False,False,False,CRASHES
+503,f-droid,6,True,True,True,CRASHES
+504,f-droid,8,False,False,False,CRASHES
+505,f-droid,5,True,True,True,CRASHES
+506,f-droid,4,False,False,False,CRASHES
+507,f-droid,8,False,False,False,CRASHES
+508,f-droid,1,True,True,True,CRASHES
+509,f-droid,1,False,False,False,CRASHES
+510,f-droid,5,False,False,False,CRASHES
+511,f-droid,1,False,False,False,CRASHES
+512,f-droid,4,False,False,False,CRASHES
+513,f-droid,7,False,False,False,CRASHES
+514,f-droid,4,False,False,False,CRASHES
+515,f-droid,10,False,False,False,CRASHES
+516,f-droid,4,False,False,False,CRASHES
+517,f-droid,9,False,False,False,CRASHES
+518,f-droid,6,False,False,False,CRASHES
+519,f-droid,6,False,False,False,CRASHES
+520,f-droid,1,False,False,False,CRASHES
+521,f-droid,9,False,False,False,CRASHES
+522,f-droid,6,False,False,False,CRASHES
+523,f-droid,1,False,False,False,CRASHES
+524,f-droid,3,False,False,False,CRASHES
+525,f-droid,6,False,False,False,CRASHES
+526,f-droid,2,False,False,False,CRASHES
+527,f-droid,2,False,False,False,CRASHES
+528,f-droid,2,False,False,False,CRASHES
+529,f-droid,10,False,False,False,CRASHES
+530,f-droid,4,False,False,False,CRASHES
+531,f-droid,1,False,False,False,CRASHES
+532,f-droid,7,False,False,False,CRASHES
+533,f-droid,3,False,False,False,CRASHES
+534,f-droid,10,False,False,False,CRASHES
+535,f-droid,1,False,False,False,CRASHES
+536,f-droid,4,False,False,False,CRASHES
+537,f-droid,10,False,False,False,CRASHES
+538,f-droid,4,False,False,False,CRASHES
+539,f-droid,6,False,False,False,CRASHES
+540,f-droid,4,False,False,False,CRASHES
+541,f-droid,10,False,False,False,CRASHES
+542,f-droid,2,False,False,False,CRASHES
+543,f-droid,5,True,False,True,CRASHES
+544,f-droid,10,False,False,False,CRASHES
+545,f-droid,5,False,False,False,CRASHES
+546,f-droid,2,False,False,False,CRASHES
+547,f-droid,10,False,False,False,CRASHES
+548,f-droid,10,False,False,False,CRASHES
+549,f-droid,9,False,False,False,CRASHES
+550,f-droid,10,False,False,False,CRASHES
+551,f-droid,1,False,False,False,CRASHES
+552,f-droid,7,False,False,False,CRASHES
+553,f-droid,8,False,False,False,CRASHES
+554,f-droid,3,False,False,False,CRASHES
+555,f-droid,3,False,False,False,CRASHES
+556,f-droid,6,False,False,False,CRASHES
+557,f-droid,7,False,False,False,CRASHES
+558,f-droid,3,False,False,False,CRASHES
+559,f-droid,8,False,False,False,CRASHES
+560,f-droid,10,False,False,False,CRASHES
+561,f-droid,6,False,False,False,CRASHES
+562,f-droid,7,False,False,False,CRASHES
+563,f-droid,5,False,False,False,CRASHES
+564,f-droid,8,False,False,False,CRASHES
+565,f-droid,6,False,False,False,CRASHES
+566,f-droid,7,False,False,False,CRASHES
+567,f-droid,10,False,False,False,CRASHES
+568,f-droid,4,False,False,False,CRASHES
+569,f-droid,5,True,True,True,CRASHES
+570,f-droid,9,False,False,False,CRASHES
+571,f-droid,2,False,False,False,CRASHES
+572,f-droid,9,False,False,False,CRASHES
+573,f-droid,2,False,False,False,CRASHES
+574,f-droid,1,False,False,False,CRASHES
+575,f-droid,2,False,False,False,CRASHES
+576,f-droid,6,False,False,False,CRASHES
+577,f-droid,6,False,False,False,CRASHES
+578,f-droid,5,False,False,False,CRASHES
+579,f-droid,2,False,False,False,CRASHES
+580,f-droid,7,False,False,False,CRASHES
+581,f-droid,4,False,False,False,CRASHES
+582,f-droid,6,False,False,False,CRASHES
+583,f-droid,5,False,False,False,CRASHES
+584,f-droid,10,False,False,False,CRASHES
+585,f-droid,5,False,False,False,CRASHES
+586,f-droid,6,False,False,False,CRASHES
+587,f-droid,3,False,False,False,CRASHES
+588,f-droid,4,False,False,False,CRASHES
+589,f-droid,1,False,False,False,CRASHES
+590,f-droid,3,False,False,False,CRASHES
+591,f-droid,10,False,False,False,CRASHES
+592,f-droid,4,False,False,False,CRASHES
+593,f-droid,7,False,False,False,CRASHES
+594,f-droid,7,False,False,False,CRASHES
+595,f-droid,2,False,False,False,CRASHES
+596,f-droid,4,False,False,False,CRASHES
+597,f-droid,2,False,False,False,CRASHES
+598,f-droid,6,False,False,False,CRASHES
+599,f-droid,5,False,False,False,CRASHES
+600,f-droid,1,False,False,False,CRASHES
+601,f-droid,10,False,False,False,CRASHES
+602,f-droid,2,False,False,False,CRASHES
+603,f-droid,8,False,False,False,CRASHES
+604,f-droid,9,False,False,False,CRASHES
+605,f-droid,3,False,False,False,CRASHES
+606,f-droid,1,False,False,False,CRASHES
+607,f-droid,2,False,False,False,CRASHES
+608,f-droid,3,False,False,False,CRASHES
+609,f-droid,6,False,False,False,CRASHES
+610,f-droid,3,False,False,False,CRASHES
+611,f-droid,10,False,False,False,CRASHES
+612,f-droid,5,False,False,False,CRASHES
+613,f-droid,9,False,False,False,CRASHES
+614,f-droid,8,False,False,False,CRASHES
+615,f-droid,5,False,False,False,CRASHES
+616,f-droid,3,False,False,False,CRASHES
+617,f-droid,9,False,False,False,CRASHES
+618,f-droid,2,False,False,False,CRASHES
+619,f-droid,1,False,False,False,CRASHES
+620,f-droid,5,False,False,False,CRASHES
+621,f-droid,2,False,False,False,CRASHES
+622,f-droid,7,False,False,False,CRASHES
+623,f-droid,2,False,False,False,CRASHES
+624,f-droid,6,False,False,False,CRASHES
+625,f-droid,2,False,False,False,CRASHES
+626,f-droid,5,False,False,False,CRASHES
+627,f-droid,8,False,False,False,CRASHES
+628,f-droid,8,False,False,False,CRASHES
+629,f-droid,5,False,False,False,CRASHES
+630,f-droid,1,False,False,False,CRASHES
+631,f-droid,9,False,False,False,CRASHES
+632,f-droid,5,False,False,False,CRASHES
+633,f-droid,2,False,False,False,CRASHES
+634,f-droid,2,False,False,False,CRASHES
+635,f-droid,9,False,False,False,CRASHES
+636,f-droid,2,False,False,False,CRASHES
+637,f-droid,7,False,False,False,CRASHES
+638,f-droid,7,False,False,False,CRASHES
+639,f-droid,9,False,False,False,CRASHES
+640,f-droid,2,False,False,False,CRASHES
+641,f-droid,1,False,False,False,CRASHES
+642,f-droid,1,False,False,False,CRASHES
+643,f-droid,8,False,False,False,CRASHES
+644,f-droid,5,True,True,True,CRASHES
+645,f-droid,6,False,False,False,CRASHES
+646,f-droid,9,False,False,False,CRASHES
+647,f-droid,10,False,False,False,CRASHES
+648,f-droid,5,False,False,False,CRASHES
+649,f-droid,4,False,False,False,CRASHES
+650,f-droid,1,False,False,False,CRASHES
+651,f-droid,7,False,False,False,CRASHES
+652,f-droid,9,False,False,False,CRASHES
+653,f-droid,7,False,False,False,CRASHES
+654,f-droid,9,False,False,False,CRASHES
+655,f-droid,4,False,False,False,CRASHES
+656,f-droid,8,False,False,False,CRASHES
+657,f-droid,9,False,False,False,CRASHES
+658,f-droid,4,False,False,False,CRASHES
+659,f-droid,4,False,False,False,CRASHES
+660,f-droid,3,False,False,False,CRASHES
+661,f-droid,7,False,False,False,CRASHES
+662,f-droid,9,False,False,False,CRASHES
+663,f-droid,4,False,False,False,CRASHES
+664,f-droid,4,False,False,False,CRASHES
+665,f-droid,7,False,False,False,CRASHES
+666,f-droid,2,False,False,False,CRASHES
+667,f-droid,1,False,False,False,CRASHES
+668,f-droid,9,False,False,False,CRASHES
+669,f-droid,7,False,False,False,CRASHES
+670,f-droid,5,False,False,False,CRASHES
+671,f-droid,1,False,False,False,CRASHES
+672,f-droid,3,False,False,False,CRASHES
+673,f-droid,10,False,False,False,CRASHES
+674,f-droid,3,False,False,False,CRASHES
+675,f-droid,8,False,False,False,CRASHES
+676,f-droid,4,False,False,False,CRASHES
+677,f-droid,8,False,False,False,CRASHES
+678,f-droid,7,False,False,False,CRASHES
+679,f-droid,9,False,False,False,CRASHES
+680,f-droid,7,True,True,True,CRASHES
+681,f-droid,7,False,False,False,CRASHES
+682,f-droid,5,False,False,False,CRASHES
+683,f-droid,9,False,False,False,CRASHES
+684,f-droid,8,False,False,False,CRASHES
+685,f-droid,4,False,False,False,CRASHES
+686,f-droid,4,False,False,False,CRASHES
+687,f-droid,6,False,False,False,CRASHES
+688,f-droid,8,False,False,False,CRASHES
+689,f-droid,9,False,False,False,CRASHES
+690,f-droid,4,False,False,False,CRASHES
+691,f-droid,4,False,False,False,CRASHES
+692,f-droid,1,False,False,False,CRASHES
+693,f-droid,10,False,False,False,CRASHES
+694,f-droid,8,False,False,False,CRASHES
+695,f-droid,5,False,False,False,CRASHES
+696,f-droid,10,False,False,False,CRASHES
+697,f-droid,6,False,False,False,CRASHES
+698,f-droid,1,False,False,False,CRASHES
+699,f-droid,4,False,False,False,CRASHES
+700,f-droid,5,False,False,False,CRASHES
+701,f-droid,6,False,False,False,CRASHES
+702,f-droid,1,False,False,False,CRASHES
+703,f-droid,10,False,False,False,CRASHES
+704,f-droid,5,False,False,False,CRASHES
+705,f-droid,8,False,False,False,CRASHES
+706,f-droid,8,False,False,False,CRASHES
+707,f-droid,8,False,False,False,CRASHES
+708,f-droid,1,False,False,False,CRASHES
+709,f-droid,4,False,False,False,CRASHES
+710,f-droid,8,False,False,False,CRASHES
+711,f-droid,5,False,False,False,CRASHES
+712,f-droid,1,True,True,True,CRASHES
+713,f-droid,2,False,False,False,CRASHES
+714,f-droid,4,False,False,False,CRASHES
+715,f-droid,5,False,False,False,CRASHES
+716,f-droid,3,False,False,False,CRASHES
+717,f-droid,7,False,False,False,CRASHES
+718,f-droid,4,False,False,False,CRASHES
+719,f-droid,6,True,True,True,CRASHES
+720,f-droid,5,False,False,False,CRASHES
+721,f-droid,10,False,False,False,CRASHES
+722,f-droid,6,False,False,False,CRASHES
+723,f-droid,6,False,False,False,CRASHES
+724,f-droid,10,False,False,False,CRASHES
+725,f-droid,10,False,False,False,CRASHES
+726,f-droid,9,False,False,False,CRASHES
+727,f-droid,8,False,False,False,CRASHES
+728,f-droid,3,False,False,False,CRASHES
+729,f-droid,3,False,False,False,CRASHES
+730,f-droid,1,False,False,False,CRASHES
+731,f-droid,8,False,False,False,CRASHES
+732,f-droid,3,False,False,False,CRASHES
+733,f-droid,6,False,False,False,CRASHES
+734,f-droid,9,False,False,False,CRASHES
+735,f-droid,10,False,False,False,CRASHES
+736,f-droid,2,False,False,False,CRASHES
+737,f-droid,2,False,False,False,CRASHES
+738,f-droid,1,False,False,False,CRASHES
+739,f-droid,5,False,False,False,CRASHES
+740,f-droid,1,False,False,False,CRASHES
+741,f-droid,3,False,False,False,CRASHES
+742,f-droid,7,False,False,False,CRASHES
+743,f-droid,9,False,False,False,CRASHES
+744,f-droid,10,False,False,False,CRASHES
+745,f-droid,6,False,False,False,CRASHES
+746,f-droid,9,False,False,False,CRASHES
+747,f-droid,3,False,False,False,CRASHES
+748,f-droid,4,False,False,False,CRASHES
+749,f-droid,8,False,False,False,CRASHES
+750,f-droid,2,False,False,False,CRASHES
+751,f-droid,2,False,False,False,CRASHES
+752,f-droid,8,False,False,False,CRASHES
+753,f-droid,8,False,False,False,CRASHES
+754,f-droid,1,False,False,False,CRASHES
+755,f-droid,7,False,False,False,CRASHES
+756,f-droid,1,False,False,False,CRASHES
+757,f-droid,8,False,False,False,CRASHES
+758,f-droid,3,False,False,False,CRASHES
+759,f-droid,6,False,False,False,CRASHES
+760,f-droid,1,False,False,False,CRASHES
+761,f-droid,4,False,False,False,CRASHES
+762,f-droid,8,False,False,False,CRASHES
+763,f-droid,2,False,False,False,CRASHES
+764,f-droid,1,False,False,False,CRASHES
+765,f-droid,10,False,False,False,CRASHES
+766,f-droid,5,False,False,False,CRASHES
+767,f-droid,4,False,False,False,CRASHES
+768,f-droid,6,False,False,False,CRASHES
+769,f-droid,2,False,False,False,CRASHES
+770,f-droid,3,False,False,False,CRASHES
+771,f-droid,2,False,False,False,CRASHES
+772,f-droid,5,False,False,False,CRASHES
+773,f-droid,10,False,False,False,CRASHES
+774,f-droid,5,False,False,False,CRASHES
+775,f-droid,1,False,False,False,CRASHES
+776,f-droid,6,False,False,False,CRASHES
+777,f-droid,9,False,False,False,CRASHES
+778,f-droid,7,False,False,False,CRASHES
+779,f-droid,5,False,False,False,CRASHES
+780,f-droid,6,False,False,False,CRASHES
+781,f-droid,7,False,False,False,CRASHES
+782,f-droid,9,False,False,False,CRASHES
+783,f-droid,10,False,False,False,CRASHES
+784,f-droid,2,False,False,False,CRASHES
+785,f-droid,1,False,False,False,CRASHES
+786,f-droid,4,False,False,False,CRASHES
+787,f-droid,7,False,False,False,CRASHES
+788,f-droid,9,False,False,False,CRASHES
+789,f-droid,1,False,False,False,CRASHES
+790,f-droid,6,False,False,False,CRASHES
+791,f-droid,7,False,False,False,CRASHES
+792,f-droid,9,False,False,False,CRASHES
+793,f-droid,6,False,False,False,CRASHES
+794,f-droid,8,False,False,False,CRASHES
+795,f-droid,8,False,False,False,CRASHES
+796,f-droid,1,False,False,False,CRASHES
+797,f-droid,6,False,False,False,CRASHES
+798,f-droid,4,False,False,False,CRASHES
+799,f-droid,3,False,False,False,CRASHES
+800,f-droid,6,False,False,False,CRASHES
+801,f-droid,1,False,False,False,CRASHES
+802,f-droid,3,False,False,False,CRASHES
+803,f-droid,7,False,False,False,CRASHES
+804,f-droid,2,True,True,True,CRASHES
+805,f-droid,1,False,False,False,CRASHES
+806,f-droid,1,False,False,False,CRASHES
+807,f-droid,6,False,False,False,CRASHES
+808,f-droid,9,False,False,False,CRASHES
+809,f-droid,1,False,False,False,CRASHES
+810,f-droid,3,False,False,False,CRASHES
+811,f-droid,10,False,False,False,CRASHES
+812,f-droid,4,False,False,False,CRASHES
+813,f-droid,9,False,False,False,CRASHES
+814,f-droid,7,False,False,False,CRASHES
+815,f-droid,8,False,False,False,CRASHES
+816,f-droid,6,False,False,False,CRASHES
+817,f-droid,3,False,False,False,CRASHES
+818,f-droid,3,False,False,False,CRASHES
+819,f-droid,10,False,False,False,CRASHES
+820,f-droid,3,False,False,False,CRASHES
+821,f-droid,2,False,False,False,CRASHES
+822,f-droid,2,False,False,False,CRASHES
+823,f-droid,10,False,False,False,CRASHES
+824,f-droid,5,False,False,False,CRASHES
+825,f-droid,6,False,False,False,CRASHES
+826,f-droid,6,False,False,False,CRASHES
+827,f-droid,1,False,False,False,CRASHES
+828,f-droid,7,False,False,False,CRASHES
+829,f-droid,7,False,False,False,CRASHES
+830,f-droid,3,False,False,False,CRASHES
+831,f-droid,10,False,False,False,CRASHES
+832,f-droid,2,False,False,False,CRASHES
+833,f-droid,4,False,False,False,CRASHES
+834,f-droid,6,True,True,True,CRASHES
+835,f-droid,4,False,False,False,CRASHES
+836,f-droid,8,False,False,False,CRASHES
+837,f-droid,8,False,False,False,CRASHES
+838,f-droid,3,True,True,True,CRASHES
+839,f-droid,1,False,False,False,CRASHES
+840,f-droid,6,False,False,False,CRASHES
+841,f-droid,1,False,False,False,CRASHES
+842,f-droid,7,True,True,True,CRASHES
+843,f-droid,5,False,False,False,CRASHES
+844,f-droid,7,False,False,False,CRASHES
+845,f-droid,9,False,False,False,CRASHES
+846,f-droid,4,False,False,False,CRASHES
+847,f-droid,7,False,False,False,CRASHES
+848,f-droid,5,False,False,False,CRASHES
+849,f-droid,7,False,False,False,CRASHES
+850,f-droid,9,False,False,False,CRASHES
+851,f-droid,10,False,False,False,CRASHES
+852,f-droid,1,False,False,False,CRASHES
+853,f-droid,2,False,False,False,CRASHES
+854,f-droid,3,False,False,False,CRASHES
+855,f-droid,7,False,False,False,CRASHES
+856,f-droid,10,False,False,False,CRASHES
+857,f-droid,9,False,False,False,CRASHES
+858,f-droid,7,False,False,False,CRASHES
+859,f-droid,10,False,False,False,CRASHES
+860,f-droid,5,False,False,False,CRASHES
+861,f-droid,2,False,False,False,CRASHES
+862,f-droid,6,False,False,False,CRASHES
+863,f-droid,6,False,False,False,CRASHES
+864,f-droid,8,False,False,False,CRASHES
+865,f-droid,3,False,False,False,CRASHES
+866,f-droid,6,False,False,False,CRASHES
+867,f-droid,10,False,False,False,CRASHES
+868,f-droid,6,False,False,False,CRASHES
+869,f-droid,8,False,False,False,CRASHES
+870,f-droid,5,False,False,False,CRASHES
+871,f-droid,10,False,False,False,CRASHES
+872,f-droid,7,False,False,False,CRASHES
+873,f-droid,7,False,False,False,CRASHES
+874,f-droid,1,False,False,False,CRASHES
+875,f-droid,2,False,False,False,CRASHES
+876,f-droid,3,False,False,False,CRASHES
+877,f-droid,3,False,False,False,CRASHES
+878,f-droid,8,False,False,False,CRASHES
+879,f-droid,10,False,False,False,CRASHES
+880,f-droid,2,False,False,False,CRASHES
+881,f-droid,1,False,False,False,CRASHES
+882,f-droid,10,False,False,False,CRASHES
+883,f-droid,8,False,False,False,CRASHES
+884,f-droid,6,False,False,False,CRASHES
+885,f-droid,2,False,False,False,CRASHES
+886,f-droid,3,False,False,False,CRASHES
+887,f-droid,5,False,False,False,CRASHES
+888,f-droid,3,False,False,False,CRASHES
+889,f-droid,9,False,False,False,CRASHES
+890,f-droid,9,False,False,False,CRASHES
+891,f-droid,7,False,False,False,CRASHES
+892,f-droid,10,False,False,False,CRASHES
+893,f-droid,10,False,False,False,CRASHES
+894,f-droid,5,False,False,False,CRASHES
+895,f-droid,4,False,False,False,CRASHES
+896,f-droid,1,False,False,False,CRASHES
+897,f-droid,4,False,False,False,CRASHES
+898,f-droid,2,False,False,False,CRASHES
+899,f-droid,9,False,False,False,CRASHES
+900,f-droid,2,False,False,False,CRASHES
+901,f-droid,1,False,False,False,CRASHES
+902,f-droid,5,False,False,False,CRASHES
+903,f-droid,1,False,False,False,CRASHES
+904,f-droid,2,False,False,False,CRASHES
+905,f-droid,5,False,False,False,CRASHES
+906,f-droid,5,False,False,False,CRASHES
+907,f-droid,9,False,False,False,CRASHES
+908,f-droid,8,False,False,False,CRASHES
+909,f-droid,7,False,False,False,CRASHES
+910,f-droid,9,False,False,False,CRASHES
+911,f-droid,4,False,False,False,CRASHES
+912,f-droid,10,False,False,False,CRASHES
+913,f-droid,3,False,False,False,CRASHES
+914,f-droid,9,False,False,False,CRASHES
+915,f-droid,7,False,False,False,CRASHES
+916,f-droid,8,False,False,False,CRASHES
+917,f-droid,2,False,False,False,CRASHES
+918,f-droid,1,False,False,False,CRASHES
+919,f-droid,3,False,False,False,CRASHES
+920,f-droid,10,False,False,False,CRASHES
+921,f-droid,4,False,False,False,CRASHES
+922,f-droid,10,False,False,False,CRASHES
+923,f-droid,4,False,False,False,CRASHES
+924,f-droid,2,False,False,False,CRASHES
+925,f-droid,1,False,False,False,CRASHES
+926,f-droid,6,False,False,False,CRASHES
+927,f-droid,7,False,False,False,CRASHES
+928,f-droid,10,False,False,False,CRASHES
+929,f-droid,4,False,False,False,CRASHES
+930,f-droid,4,False,False,False,CRASHES
+931,f-droid,8,False,False,False,CRASHES
+932,f-droid,10,False,False,False,CRASHES
+933,f-droid,6,False,False,False,CRASHES
+934,f-droid,1,False,False,False,CRASHES
+935,f-droid,10,False,False,False,CRASHES
+936,f-droid,9,False,False,False,CRASHES
+937,f-droid,2,False,False,False,CRASHES
+938,f-droid,10,False,False,False,CRASHES
+939,f-droid,10,False,False,False,CRASHES
+940,f-droid,8,False,False,False,CRASHES
+941,f-droid,5,False,False,False,CRASHES
+942,f-droid,8,False,False,False,CRASHES
+943,f-droid,9,False,False,False,CRASHES
+944,f-droid,10,False,False,False,CRASHES
+945,f-droid,10,False,False,False,CRASHES
+946,f-droid,7,False,False,False,CRASHES
+947,f-droid,5,False,False,False,CRASHES
+948,f-droid,2,False,False,False,CRASHES
+949,f-droid,6,False,False,False,CRASHES
+950,f-droid,10,False,False,False,CRASHES
+951,f-droid,2,False,False,False,CRASHES
+952,f-droid,7,False,False,False,CRASHES
+953,f-droid,6,False,False,False,CRASHES
+954,f-droid,9,False,False,False,CRASHES
+955,f-droid,8,False,False,False,CRASHES
+956,f-droid,8,False,False,False,CRASHES
+957,f-droid,8,False,False,False,CRASHES
+958,f-droid,10,False,False,False,CRASHES
+959,f-droid,2,False,False,False,CRASHES
+960,f-droid,9,False,False,False,CRASHES
+961,f-droid,9,False,False,False,CRASHES
+962,f-droid,5,False,False,False,CRASHES
+963,f-droid,1,False,False,False,CRASHES
+964,f-droid,2,False,False,False,CRASHES
+965,f-droid,9,False,False,False,CRASHES
+966,f-droid,8,False,False,False,CRASHES
+967,f-droid,1,False,False,False,CRASHES
+968,f-droid,4,False,False,False,CRASHES
+969,f-droid,4,False,False,False,CRASHES
+970,f-droid,9,False,False,False,CRASHES
+971,f-droid,6,False,False,False,CRASHES
+972,f-droid,5,False,False,False,CRASHES
+973,f-droid,9,False,False,False,CRASHES
+974,f-droid,8,False,False,False,CRASHES
+975,f-droid,6,False,False,False,CRASHES
+976,f-droid,1,False,False,False,CRASHES
+977,f-droid,1,False,False,False,CRASHES
+978,f-droid,2,False,False,False,CRASHES
+979,f-droid,4,False,False,False,CRASHES
+980,f-droid,10,False,False,False,CRASHES
+981,f-droid,2,False,False,False,CRASHES
+982,f-droid,10,False,False,False,CRASHES
+983,f-droid,6,False,False,False,CRASHES
+984,f-droid,10,False,False,False,CRASHES
+985,f-droid,2,False,False,False,CRASHES
+986,f-droid,1,False,False,False,CRASHES
+987,f-droid,2,False,False,False,CRASHES
+988,f-droid,1,False,False,False,CRASHES
+989,f-droid,4,False,False,False,CRASHES
+990,f-droid,6,False,False,False,CRASHES
+991,f-droid,3,False,False,False,CRASHES
+992,f-droid,3,False,False,False,CRASHES
+993,f-droid,8,False,False,False,CRASHES
+994,f-droid,9,False,False,False,CRASHES
+995,f-droid,8,False,False,False,CRASHES
+996,f-droid,5,False,False,False,CRASHES
+997,f-droid,6,False,False,False,CRASHES
+998,f-droid,3,False,False,False,CRASHES
+999,f-droid,9,False,False,False,CRASHES
+1000,f-droid,9,False,False,False,CRASHES
+1001,f-droid,3,False,False,False,CRASHES
+1002,f-droid,6,False,False,False,CRASHES
+1003,f-droid,3,False,False,False,CRASHES
+1004,f-droid,9,False,False,False,CRASHES
+1005,f-droid,4,False,False,False,CRASHES
+1006,f-droid,2,False,False,False,CRASHES
+1007,f-droid,8,False,False,False,CRASHES
+1008,f-droid,4,False,False,False,CRASHES
+1009,f-droid,8,False,False,False,CRASHES
+1010,f-droid,9,False,False,False,CRASHES
+1011,f-droid,7,False,False,False,CRASHES
+1012,f-droid,6,False,False,False,CRASHES
+1013,f-droid,10,False,False,False,CRASHES
+1014,f-droid,10,False,False,False,CRASHES
+1015,f-droid,5,False,False,False,CRASHES
+1016,f-droid,6,True,True,True,CRASHES
+1017,f-droid,8,False,False,False,CRASHES
+1018,f-droid,8,False,False,False,CRASHES
+1019,f-droid,5,False,False,False,CRASHES
+1020,f-droid,7,False,False,False,CRASHES
+1021,f-droid,6,False,False,False,CRASHES
+1022,f-droid,10,False,False,False,CRASHES
+1023,f-droid,2,False,False,False,CRASHES
+1024,f-droid,2,False,False,False,CRASHES
+1025,f-droid,4,False,False,False,CRASHES
+1026,f-droid,8,False,False,False,CRASHES
+1027,f-droid,10,False,False,False,CRASHES
+1028,f-droid,6,False,False,False,CRASHES
+1029,f-droid,4,False,False,False,CRASHES
+1030,f-droid,2,False,False,False,CRASHES
+1031,f-droid,6,False,False,False,CRASHES
+1032,f-droid,2,False,False,False,CRASHES
+1033,f-droid,7,False,False,False,CRASHES
+1034,f-droid,9,False,False,False,CRASHES
+1035,f-droid,2,False,False,False,CRASHES
+1036,f-droid,8,False,False,False,CRASHES
+1037,f-droid,3,False,False,False,CRASHES
+1038,f-droid,3,False,False,False,CRASHES
+1039,f-droid,10,False,False,False,CRASHES
+1040,f-droid,4,False,False,False,CRASHES
+1041,f-droid,2,False,False,False,CRASHES
+1042,f-droid,2,False,False,False,CRASHES
+1043,f-droid,7,False,False,False,CRASHES
+1044,f-droid,3,False,False,False,CRASHES
+1045,f-droid,10,False,False,False,CRASHES
+1046,f-droid,4,False,False,False,CRASHES
+1047,f-droid,8,False,False,False,CRASHES
+1048,f-droid,2,False,False,False,CRASHES
+1049,f-droid,6,False,False,False,CRASHES
+1050,f-droid,1,False,False,False,CRASHES
+1051,f-droid,1,False,False,False,CRASHES
+1052,f-droid,6,False,False,False,CRASHES
+1053,f-droid,8,True,True,True,CRASHES
+1054,f-droid,9,False,False,False,CRASHES
+1055,f-droid,4,False,False,False,CRASHES
+1056,f-droid,6,False,False,False,CRASHES
+1057,f-droid,10,False,False,False,CRASHES
+1058,f-droid,3,False,False,False,CRASHES
+1059,f-droid,6,False,False,False,CRASHES
+1060,f-droid,6,False,False,False,CRASHES
+1061,f-droid,9,False,False,False,CRASHES
+1062,f-droid,6,False,False,False,CRASHES
+1063,f-droid,6,False,False,False,CRASHES
+1064,f-droid,10,False,False,False,CRASHES
+1065,f-droid,10,False,False,False,CRASHES
+1066,f-droid,7,False,False,False,CRASHES
+1067,f-droid,6,False,False,False,CRASHES
+1068,f-droid,9,False,False,False,CRASHES
+1069,f-droid,5,False,False,False,CRASHES
+1070,f-droid,6,False,False,False,CRASHES
+1071,f-droid,5,False,False,False,CRASHES
+1072,f-droid,5,False,False,False,CRASHES
+1073,f-droid,9,False,False,False,CRASHES
+1074,f-droid,5,False,False,False,CRASHES
+1075,f-droid,7,False,False,False,CRASHES
+1076,f-droid,10,False,False,False,CRASHES
+1077,f-droid,5,False,False,False,CRASHES
+1078,f-droid,1,False,False,False,CRASHES
+1079,f-droid,9,False,False,False,CRASHES
+1080,f-droid,5,False,False,False,CRASHES
+1081,f-droid,7,False,False,False,CRASHES
+1082,f-droid,8,False,False,False,CRASHES
+1083,f-droid,8,False,False,False,CRASHES
+1084,f-droid,9,False,False,False,CRASHES
+1085,f-droid,2,False,False,False,CRASHES
+1086,f-droid,4,False,False,False,CRASHES
+1087,f-droid,7,True,True,True,CRASHES
+1088,f-droid,8,False,False,False,CRASHES
+1089,f-droid,4,False,False,False,CRASHES
+1090,f-droid,7,False,False,False,CRASHES
+1091,f-droid,10,False,False,False,CRASHES
+1092,f-droid,9,False,False,False,CRASHES
+1093,f-droid,6,False,False,False,CRASHES
+1094,f-droid,6,False,False,False,CRASHES
+1095,f-droid,8,False,False,False,CRASHES
+1096,f-droid,7,False,False,False,CRASHES
+1097,f-droid,6,False,False,False,CRASHES
+1098,f-droid,1,False,False,False,CRASHES
+1099,f-droid,7,False,False,False,CRASHES
+1100,f-droid,4,True,True,True,CRASHES
+1101,f-droid,5,False,False,False,CRASHES
+1102,f-droid,9,False,False,False,CRASHES
+1103,f-droid,9,False,False,False,CRASHES
+1104,f-droid,8,False,False,False,CRASHES
+1105,f-droid,7,False,False,False,CRASHES
+1106,f-droid,2,False,False,False,CRASHES
+1107,f-droid,2,False,False,False,CRASHES
+1108,f-droid,9,False,False,False,CRASHES
+1109,f-droid,1,False,False,False,CRASHES
+1110,f-droid,9,False,False,False,CRASHES
+1111,f-droid,2,False,False,False,CRASHES
+1112,f-droid,4,False,False,False,CRASHES
+1113,f-droid,3,False,False,False,CRASHES
+1114,f-droid,4,False,False,False,CRASHES
+1115,f-droid,4,False,False,False,CRASHES
+1116,f-droid,5,False,False,False,CRASHES
+1117,f-droid,10,False,False,False,CRASHES
+1118,f-droid,6,False,False,False,CRASHES
+1119,f-droid,5,False,False,False,CRASHES
+1120,f-droid,1,False,False,False,CRASHES
+1121,f-droid,1,False,False,False,CRASHES
+1122,f-droid,9,False,False,False,CRASHES
+1123,f-droid,5,False,False,False,CRASHES
+1124,f-droid,4,False,False,False,CRASHES
+1125,f-droid,2,False,False,False,CRASHES
+1126,f-droid,7,False,False,False,CRASHES
+1127,f-droid,2,False,False,False,CRASHES
+1128,f-droid,7,False,False,False,CRASHES
+1129,f-droid,9,False,False,False,CRASHES
+1130,f-droid,8,False,False,False,CRASHES
+1131,f-droid,3,False,False,False,CRASHES
+1132,f-droid,6,False,False,False,CRASHES
+1133,f-droid,3,False,False,False,CRASHES
+1134,f-droid,9,False,False,False,CRASHES
+1135,f-droid,4,False,False,False,CRASHES
+1136,f-droid,7,False,False,False,CRASHES
+1137,f-droid,3,False,False,False,CRASHES
+1138,f-droid,9,False,False,False,CRASHES
+1139,f-droid,2,False,False,False,CRASHES
+1140,f-droid,2,False,False,False,CRASHES
+1141,f-droid,7,False,False,False,CRASHES
+1142,f-droid,4,True,True,True,CRASHES
+1143,f-droid,6,False,False,False,CRASHES
+1144,f-droid,10,False,False,False,CRASHES
+1145,f-droid,5,False,False,False,CRASHES
+1146,f-droid,9,True,True,True,CRASHES
+1147,f-droid,9,False,False,False,CRASHES
+1148,f-droid,10,False,False,False,CRASHES
+1149,f-droid,2,False,False,False,CRASHES
+1150,f-droid,1,False,False,False,CRASHES
+1151,f-droid,7,False,False,False,CRASHES
+1152,f-droid,5,False,False,False,CRASHES
+1153,f-droid,10,False,False,False,CRASHES
+1154,f-droid,1,False,False,False,CRASHES
+1155,f-droid,8,False,False,False,CRASHES
+1156,f-droid,5,False,False,False,CRASHES
+1157,f-droid,7,False,False,False,CRASHES
+1158,f-droid,2,False,False,False,CRASHES
+1159,f-droid,1,False,False,False,CRASHES
+1160,f-droid,3,False,False,False,CRASHES
+1161,f-droid,5,False,False,False,CRASHES
+1162,f-droid,4,True,True,True,CRASHES
+1163,f-droid,2,False,False,False,CRASHES
+1164,f-droid,7,False,False,False,CRASHES
+1165,f-droid,1,False,False,False,CRASHES
+1166,f-droid,6,False,False,False,CRASHES
+1167,f-droid,10,False,False,False,CRASHES
+1168,f-droid,7,False,False,False,CRASHES
+1169,f-droid,5,False,False,False,CRASHES
+1170,f-droid,10,False,False,False,CRASHES
+1171,f-droid,6,False,False,False,CRASHES
+1172,f-droid,8,False,False,False,CRASHES
+1173,f-droid,2,False,False,False,CRASHES
+1174,f-droid,9,False,False,False,CRASHES
+1175,f-droid,6,False,False,False,CRASHES
+1176,f-droid,5,False,False,False,CRASHES
+1177,f-droid,10,False,False,False,CRASHES
+1178,f-droid,4,False,False,False,CRASHES
+1179,f-droid,8,False,False,False,CRASHES
+1180,f-droid,7,False,False,False,CRASHES
+1181,f-droid,3,False,False,False,CRASHES
+1182,f-droid,1,False,False,False,CRASHES
+1183,f-droid,4,False,False,False,CRASHES
+1184,f-droid,3,False,False,False,CRASHES
+1185,f-droid,8,False,False,False,CRASHES
+1186,f-droid,4,False,False,False,CRASHES
+1187,f-droid,7,False,False,False,CRASHES
+1188,f-droid,3,False,False,False,CRASHES
+1189,f-droid,7,False,False,False,CRASHES
+1190,f-droid,2,False,False,False,CRASHES
+1191,f-droid,8,False,False,False,CRASHES
+1192,f-droid,10,False,False,False,CRASHES
+1193,f-droid,1,False,False,False,CRASHES
+1194,f-droid,3,False,False,False,CRASHES
+1195,f-droid,4,False,False,False,CRASHES
+1196,f-droid,2,False,False,False,CRASHES
+1197,f-droid,9,False,False,False,CRASHES
+1198,f-droid,10,False,False,False,CRASHES
+1199,f-droid,10,False,False,False,CRASHES
+1200,f-droid,8,False,False,False,CRASHES
+1201,f-droid,10,False,False,False,CRASHES
+1202,f-droid,7,False,False,False,FEATURE & UI BUGS
+1203,f-droid,8,False,False,False,FEATURE & UI BUGS
+1204,f-droid,5,False,False,False,FEATURE & UI BUGS
+1205,f-droid,1,False,False,False,FEATURE & UI BUGS
+1206,f-droid,2,False,False,False,FEATURE & UI BUGS
+1207,f-droid,7,False,False,False,FEATURE & UI BUGS
+1208,f-droid,8,False,False,False,FEATURE & UI BUGS
+1209,f-droid,4,False,False,False,FEATURE & UI BUGS
+1210,f-droid,10,True,True,True,FEATURE & UI BUGS
+1211,f-droid,6,False,False,False,FEATURE & UI BUGS
+1212,f-droid,9,True,True,True,FEATURE & UI BUGS
+1213,f-droid,5,False,False,False,FEATURE & UI BUGS
+1214,f-droid,8,False,False,False,FEATURE & UI BUGS
+1215,f-droid,2,True,True,True,FEATURE & UI BUGS
+1216,f-droid,6,True,True,True,FEATURE & UI BUGS
+1217,f-droid,8,False,False,False,FEATURE & UI BUGS
+1218,f-droid,3,False,False,False,FEATURE & UI BUGS
+1219,f-droid,4,False,False,False,FEATURE & UI BUGS
+1220,f-droid,6,False,False,False,FEATURE & UI BUGS
+1221,f-droid,6,False,False,False,FEATURE & UI BUGS
+1222,f-droid,9,False,False,False,FEATURE & UI BUGS
+1223,f-droid,9,False,False,False,FEATURE & UI BUGS
+1224,f-droid,2,False,False,False,FEATURE & UI BUGS
+1225,f-droid,10,False,False,False,FEATURE & UI BUGS
+1226,f-droid,5,True,False,True,FEATURE & UI BUGS
+1227,f-droid,4,False,False,False,FEATURE & UI BUGS
+1228,f-droid,10,False,False,False,FEATURE & UI BUGS
+1229,f-droid,5,True,True,True,FEATURE & UI BUGS
+1230,f-droid,2,True,True,True,FEATURE & UI BUGS
+1231,f-droid,10,False,False,False,FEATURE & UI BUGS
+1232,f-droid,2,False,False,False,FEATURE & UI BUGS
+1233,f-droid,5,True,True,True,FEATURE & UI BUGS
+1234,f-droid,10,True,True,True,FEATURE & UI BUGS
+1235,f-droid,1,False,False,False,FEATURE & UI BUGS
+1236,f-droid,1,False,False,False,FEATURE & UI BUGS
+1237,f-droid,2,False,False,True,FEATURE & UI BUGS
+1238,f-droid,4,True,True,True,FEATURE & UI BUGS
+1239,f-droid,3,False,False,False,FEATURE & UI BUGS
+1240,f-droid,8,False,False,False,FEATURE & UI BUGS
+1241,f-droid,4,False,False,False,FEATURE & UI BUGS
+1242,f-droid,2,True,True,True,FEATURE & UI BUGS
+1243,f-droid,7,True,True,True,FEATURE & UI BUGS
+1244,f-droid,5,False,False,False,FEATURE & UI BUGS
+1245,f-droid,2,False,False,False,FEATURE & UI BUGS
+1246,f-droid,7,False,False,False,FEATURE & UI BUGS
+1247,f-droid,10,True,True,True,FEATURE & UI BUGS
+1248,f-droid,9,False,False,False,FEATURE & UI BUGS
+1249,f-droid,8,False,False,False,FEATURE & UI BUGS
+1250,f-droid,2,True,True,True,FEATURE & UI BUGS
+1251,f-droid,6,False,False,False,FEATURE & UI BUGS
+1252,f-droid,4,True,True,True,FEATURE & UI BUGS
+1253,f-droid,6,False,False,False,FEATURE & UI BUGS
+1254,f-droid,2,False,False,False,FEATURE & UI BUGS
+1255,f-droid,9,False,False,False,FEATURE & UI BUGS
+1256,f-droid,4,False,False,False,FEATURE & UI BUGS
+1257,f-droid,3,False,False,False,FEATURE & UI BUGS
+1258,f-droid,10,True,True,True,FEATURE & UI BUGS
+1259,f-droid,7,False,False,False,FEATURE & UI BUGS
+1260,f-droid,3,False,False,False,FEATURE & UI BUGS
+1261,f-droid,10,False,False,False,FEATURE & UI BUGS
+1262,f-droid,8,False,False,False,FEATURE & UI BUGS
+1263,f-droid,4,True,True,True,FEATURE & UI BUGS
+1264,f-droid,2,False,False,False,FEATURE & UI BUGS
+1265,f-droid,5,False,False,True,FEATURE & UI BUGS
+1266,f-droid,3,False,False,False,FEATURE & UI BUGS
+1267,f-droid,9,True,True,True,FEATURE & UI BUGS
+1268,f-droid,8,False,False,False,FEATURE & UI BUGS
+1269,f-droid,10,True,True,True,FEATURE & UI BUGS
+1270,f-droid,1,False,False,False,FEATURE & UI BUGS
+1271,f-droid,6,True,False,True,FEATURE & UI BUGS
+1272,f-droid,3,False,False,False,FEATURE & UI BUGS
+1273,f-droid,8,False,False,False,FEATURE & UI BUGS
+1274,f-droid,5,False,False,False,FEATURE & UI BUGS
+1275,f-droid,1,False,False,False,FEATURE & UI BUGS
+1276,f-droid,10,False,False,False,FEATURE & UI BUGS
+1277,f-droid,3,True,True,True,FEATURE & UI BUGS
+1278,f-droid,1,False,False,False,FEATURE & UI BUGS
+1279,f-droid,6,False,False,False,FEATURE & UI BUGS
+1280,f-droid,1,False,False,False,FEATURE & UI BUGS
+1281,f-droid,8,False,False,False,FEATURE & UI BUGS
+1282,f-droid,9,False,False,False,FEATURE & UI BUGS
+1283,f-droid,6,False,False,False,FEATURE & UI BUGS
+1284,f-droid,3,False,False,False,FEATURE & UI BUGS
+1285,f-droid,7,False,False,False,FEATURE & UI BUGS
+1286,f-droid,4,False,False,False,FEATURE & UI BUGS
+1287,f-droid,7,False,False,False,FEATURE & UI BUGS
+1288,f-droid,10,False,False,False,FEATURE & UI BUGS
+1289,f-droid,8,False,False,False,FEATURE & UI BUGS
+1290,f-droid,8,False,False,False,FEATURE & UI BUGS
+1291,f-droid,9,False,False,False,FEATURE & UI BUGS
+1292,f-droid,7,False,False,False,FEATURE & UI BUGS
+1293,f-droid,4,False,False,False,FEATURE & UI BUGS
+1294,f-droid,9,False,False,False,FEATURE & UI BUGS
+1295,f-droid,10,False,False,False,FEATURE & UI BUGS
+1296,f-droid,2,False,False,False,FEATURE & UI BUGS
+1297,f-droid,5,True,True,True,FEATURE & UI BUGS
+1298,f-droid,3,True,False,True,FEATURE & UI BUGS
+1299,f-droid,10,False,False,False,FEATURE & UI BUGS
+1300,f-droid,4,False,False,False,FEATURE & UI BUGS
+1301,f-droid,4,False,False,False,FEATURE & UI BUGS
+1302,f-droid,5,False,False,False,FEATURE & UI BUGS
+1303,f-droid,7,True,False,True,FEATURE & UI BUGS
+1304,f-droid,5,False,False,False,FEATURE & UI BUGS
+1305,f-droid,7,False,False,False,FEATURE & UI BUGS
+1306,f-droid,9,True,True,True,FEATURE & UI BUGS
+1307,f-droid,9,True,True,True,FEATURE & UI BUGS
+1308,f-droid,8,True,True,True,FEATURE & UI BUGS
+1309,f-droid,1,False,False,False,FEATURE & UI BUGS
+1310,f-droid,3,False,False,False,FEATURE & UI BUGS
+1311,f-droid,6,False,False,False,FEATURE & UI BUGS
+1312,f-droid,9,True,True,True,FEATURE & UI BUGS
+1313,f-droid,9,False,False,False,FEATURE & UI BUGS
+1314,f-droid,9,True,True,True,FEATURE & UI BUGS
+1315,f-droid,8,True,True,True,FEATURE & UI BUGS
+1316,f-droid,10,True,True,True,FEATURE & UI BUGS
+1317,f-droid,1,False,False,True,FEATURE & UI BUGS
+1318,f-droid,9,False,False,False,FEATURE & UI BUGS
+1319,f-droid,7,False,False,False,FEATURE & UI BUGS
+1320,f-droid,7,True,True,True,FEATURE & UI BUGS
+1321,f-droid,6,True,True,True,FEATURE & UI BUGS
+1322,f-droid,2,True,True,True,FEATURE & UI BUGS
+1323,f-droid,2,True,True,True,FEATURE & UI BUGS
+1324,f-droid,4,False,False,False,FEATURE & UI BUGS
+1325,f-droid,6,False,False,False,FEATURE & UI BUGS
+1326,f-droid,7,False,False,False,FEATURE & UI BUGS
+1327,f-droid,10,False,False,True,FEATURE & UI BUGS
+1328,f-droid,10,True,True,True,FEATURE & UI BUGS
+1329,f-droid,8,False,False,False,FEATURE & UI BUGS
+1330,f-droid,1,True,True,True,FEATURE & UI BUGS
+1331,f-droid,1,False,False,False,FEATURE & UI BUGS
+1332,f-droid,10,False,False,False,FEATURE & UI BUGS
+1333,f-droid,1,True,True,True,FEATURE & UI BUGS
+1334,f-droid,7,False,False,False,FEATURE & UI BUGS
+1335,f-droid,6,False,False,False,FEATURE & UI BUGS
+1336,f-droid,1,False,False,False,FEATURE & UI BUGS
+1337,f-droid,10,False,False,False,FEATURE & UI BUGS
+1338,f-droid,9,True,True,True,FEATURE & UI BUGS
+1339,f-droid,9,True,True,True,FEATURE & UI BUGS
+1340,f-droid,1,True,True,True,FEATURE & UI BUGS
+1341,f-droid,2,True,True,True,FEATURE & UI BUGS
+1342,f-droid,2,True,True,True,FEATURE & UI BUGS
+1343,f-droid,8,False,False,False,FEATURE & UI BUGS
+1344,f-droid,9,True,True,True,FEATURE & UI BUGS
+1345,f-droid,10,False,False,False,FEATURE & UI BUGS
+1346,f-droid,8,False,False,False,FEATURE & UI BUGS
+1347,f-droid,3,False,False,False,FEATURE & UI BUGS
+1348,f-droid,9,False,False,False,FEATURE & UI BUGS
+1349,f-droid,3,False,False,False,FEATURE & UI BUGS
+1350,f-droid,7,False,False,False,FEATURE & UI BUGS
+1351,f-droid,4,False,False,False,FEATURE & UI BUGS
+1352,f-droid,8,False,False,False,FEATURE & UI BUGS
+1353,f-droid,2,False,False,False,FEATURE & UI BUGS
+1354,f-droid,8,True,True,True,FEATURE & UI BUGS
+1355,f-droid,2,False,False,False,FEATURE & UI BUGS
+1356,f-droid,7,False,False,False,FEATURE & UI BUGS
+1357,f-droid,10,False,False,False,FEATURE & UI BUGS
+1358,f-droid,4,True,True,True,FEATURE & UI BUGS
+1359,f-droid,7,False,False,False,FEATURE & UI BUGS
+1360,f-droid,4,True,True,True,FEATURE & UI BUGS
+1361,f-droid,4,True,True,True,FEATURE & UI BUGS
+1362,f-droid,6,True,True,True,FEATURE & UI BUGS
+1363,f-droid,6,False,False,False,FEATURE & UI BUGS
+1364,f-droid,1,True,True,True,FEATURE & UI BUGS
+1365,f-droid,7,False,False,False,FEATURE & UI BUGS
+1366,f-droid,7,False,False,False,FEATURE & UI BUGS
+1367,f-droid,9,False,False,False,FEATURE & UI BUGS
+1368,f-droid,2,False,False,False,FEATURE & UI BUGS
+1369,f-droid,3,False,False,False,FEATURE & UI BUGS
+1370,f-droid,4,False,False,False,FEATURE & UI BUGS
+1371,f-droid,5,False,False,False,FEATURE & UI BUGS
+1372,f-droid,4,False,False,False,FEATURE & UI BUGS
+1373,f-droid,1,False,False,False,FEATURE & UI BUGS
+1374,f-droid,9,False,False,False,FEATURE & UI BUGS
+1375,f-droid,7,False,False,False,FEATURE & UI BUGS
+1376,f-droid,4,False,False,False,FEATURE & UI BUGS
+1377,f-droid,3,False,False,False,FEATURE & UI BUGS
+1378,f-droid,9,False,False,False,FEATURE & UI BUGS
+1379,f-droid,2,False,False,False,FEATURE & UI BUGS
+1380,f-droid,6,False,False,False,FEATURE & UI BUGS
+1381,f-droid,3,False,False,False,FEATURE & UI BUGS
+1382,f-droid,3,True,True,True,FEATURE & UI BUGS
+1383,f-droid,10,True,True,True,FEATURE & UI BUGS
+1384,f-droid,5,False,False,False,FEATURE & UI BUGS
+1385,f-droid,9,False,False,False,FEATURE & UI BUGS
+1386,f-droid,5,False,False,False,FEATURE & UI BUGS
+1387,f-droid,9,False,False,False,FEATURE & UI BUGS
+1388,f-droid,3,False,False,False,FEATURE & UI BUGS
+1389,f-droid,3,False,False,False,FEATURE & UI BUGS
+1390,f-droid,5,False,False,False,FEATURE & UI BUGS
+1391,f-droid,6,False,False,False,FEATURE & UI BUGS
+1392,f-droid,8,False,False,False,FEATURE & UI BUGS
+1393,f-droid,4,False,False,False,FEATURE & UI BUGS
+1394,f-droid,5,False,False,False,FEATURE & UI BUGS
+1395,f-droid,3,False,False,False,FEATURE & UI BUGS
+1396,f-droid,3,False,False,False,FEATURE & UI BUGS
+1397,f-droid,5,False,False,False,FEATURE & UI BUGS
+1398,f-droid,4,True,True,True,FEATURE & UI BUGS
+1399,f-droid,6,False,False,False,FEATURE & UI BUGS
+1400,f-droid,5,True,True,True,FEATURE & UI BUGS
+1401,f-droid,8,False,False,False,FEATURE & UI BUGS
+1402,f-droid,2,False,False,False,FEATURE & UI BUGS
+1403,f-droid,8,False,False,False,FEATURE & UI BUGS
+1404,f-droid,1,True,True,True,FEATURE & UI BUGS
+1405,f-droid,10,False,False,False,FEATURE & UI BUGS
+1406,f-droid,10,True,True,True,FEATURE & UI BUGS
+1407,f-droid,6,False,False,False,FEATURE & UI BUGS
+1408,f-droid,3,False,False,False,FEATURE & UI BUGS
+1409,f-droid,1,False,False,False,FEATURE & UI BUGS
+1410,f-droid,3,False,False,False,FEATURE & UI BUGS
+1411,f-droid,10,True,True,True,FEATURE & UI BUGS
+1412,f-droid,9,False,False,False,FEATURE & UI BUGS
+1413,f-droid,3,False,False,False,FEATURE & UI BUGS
+1414,f-droid,5,False,False,False,FEATURE & UI BUGS
+1415,f-droid,8,True,True,True,FEATURE & UI BUGS
+1416,f-droid,10,False,False,False,FEATURE & UI BUGS
+1417,f-droid,9,False,False,False,FEATURE & UI BUGS
+1418,f-droid,8,False,False,False,FEATURE & UI BUGS
+1419,f-droid,8,False,False,False,FEATURE & UI BUGS
+1420,f-droid,9,False,False,False,FEATURE & UI BUGS
+1421,f-droid,7,True,True,True,FEATURE & UI BUGS
+1422,f-droid,8,False,False,False,FEATURE & UI BUGS
+1423,f-droid,6,False,False,False,FEATURE & UI BUGS
+1424,f-droid,7,False,False,False,FEATURE & UI BUGS
+1425,f-droid,1,False,False,False,FEATURE & UI BUGS
+1426,f-droid,8,False,False,False,FEATURE & UI BUGS
+1427,f-droid,1,False,False,False,FEATURE & UI BUGS
+1428,f-droid,5,False,False,False,FEATURE & UI BUGS
+1429,f-droid,4,False,False,False,FEATURE & UI BUGS
+1430,f-droid,3,False,False,False,FEATURE & UI BUGS
+1431,f-droid,6,False,False,False,FEATURE & UI BUGS
+1432,f-droid,6,False,False,False,FEATURE & UI BUGS
+1433,f-droid,3,True,True,True,FEATURE & UI BUGS
+1434,f-droid,10,False,False,False,FEATURE & UI BUGS
+1435,f-droid,10,False,False,False,FEATURE & UI BUGS
+1436,f-droid,10,False,False,False,FEATURE & UI BUGS
+1437,f-droid,6,True,True,True,FEATURE & UI BUGS
+1438,f-droid,7,True,True,True,FEATURE & UI BUGS
+1439,f-droid,10,False,False,False,FEATURE & UI BUGS
+1440,f-droid,7,False,False,False,FEATURE & UI BUGS
+1441,f-droid,10,False,False,False,FEATURE & UI BUGS
+1442,f-droid,9,False,False,False,FEATURE & UI BUGS
+1443,f-droid,6,False,False,False,FEATURE & UI BUGS
+1444,f-droid,8,False,False,False,FEATURE & UI BUGS
+1445,f-droid,9,False,False,False,FEATURE & UI BUGS
+1446,f-droid,4,False,False,False,FEATURE & UI BUGS
+1447,f-droid,5,True,True,True,FEATURE & UI BUGS
+1448,f-droid,2,False,False,False,FEATURE & UI BUGS
+1449,f-droid,9,False,False,False,FEATURE & UI BUGS
+1450,f-droid,9,False,False,False,FEATURE & UI BUGS
+1451,f-droid,4,False,False,False,FEATURE & UI BUGS
+1452,f-droid,9,True,True,True,FEATURE & UI BUGS
+1453,f-droid,9,False,False,False,FEATURE & UI BUGS
+1454,f-droid,10,False,False,False,FEATURE & UI BUGS
+1455,f-droid,3,False,False,False,FEATURE & UI BUGS
+1456,f-droid,6,False,False,False,FEATURE & UI BUGS
+1457,f-droid,4,True,True,True,FEATURE & UI BUGS
+1458,f-droid,3,False,False,False,FEATURE & UI BUGS
+1459,f-droid,3,False,False,False,FEATURE & UI BUGS
+1460,f-droid,8,False,False,False,FEATURE & UI BUGS
+1461,f-droid,2,False,False,False,FEATURE & UI BUGS
+1462,f-droid,4,False,False,False,FEATURE & UI BUGS
+1463,f-droid,8,False,False,False,FEATURE & UI BUGS
+1464,f-droid,5,False,False,False,FEATURE & UI BUGS
+1465,f-droid,9,False,False,False,FEATURE & UI BUGS
+1466,f-droid,9,False,False,False,FEATURE & UI BUGS
+1467,f-droid,5,False,False,False,FEATURE & UI BUGS
+1468,f-droid,7,False,False,False,FEATURE & UI BUGS
+1469,f-droid,5,False,False,False,FEATURE & UI BUGS
+1470,f-droid,6,False,False,False,FEATURE & UI BUGS
+1471,f-droid,7,False,False,False,FEATURE & UI BUGS
+1472,f-droid,8,False,False,False,FEATURE & UI BUGS
+1473,f-droid,5,False,False,False,FEATURE & UI BUGS
+1474,f-droid,1,False,False,False,FEATURE & UI BUGS
+1475,f-droid,1,False,False,False,FEATURE & UI BUGS
+1476,f-droid,5,False,False,False,FEATURE & UI BUGS
+1477,f-droid,5,False,False,False,FEATURE & UI BUGS
+1478,f-droid,3,False,False,False,FEATURE & UI BUGS
+1479,f-droid,5,True,False,True,FEATURE & UI BUGS
+1480,f-droid,7,False,False,False,FEATURE & UI BUGS
+1481,f-droid,2,False,False,False,FEATURE & UI BUGS
+1482,f-droid,2,False,False,False,FEATURE & UI BUGS
+1483,f-droid,9,True,True,True,FEATURE & UI BUGS
+1484,f-droid,1,False,False,False,FEATURE & UI BUGS
+1485,f-droid,1,False,False,False,FEATURE & UI BUGS
+1486,f-droid,4,False,False,False,FEATURE & UI BUGS
+1487,f-droid,5,False,False,False,FEATURE & UI BUGS
+1488,f-droid,2,False,False,False,FEATURE & UI BUGS
+1489,f-droid,4,False,False,False,FEATURE & UI BUGS
+1490,f-droid,8,False,False,False,FEATURE & UI BUGS
+1491,f-droid,8,False,False,False,FEATURE & UI BUGS
+1492,f-droid,6,False,False,False,FEATURE & UI BUGS
+1493,f-droid,9,False,False,False,FEATURE & UI BUGS
+1494,f-droid,7,False,False,False,FEATURE & UI BUGS
+1495,f-droid,2,False,False,False,FEATURE & UI BUGS
+1496,f-droid,1,False,False,False,FEATURE & UI BUGS
+1497,f-droid,4,False,False,False,FEATURE & UI BUGS
+1498,f-droid,4,False,False,False,FEATURE & UI BUGS
+1499,f-droid,3,False,False,False,FEATURE & UI BUGS
+1500,f-droid,8,False,False,False,FEATURE & UI BUGS
+1501,f-droid,2,False,False,False,FEATURE & UI BUGS
+1502,f-droid,9,False,False,False,FEATURE & UI BUGS
+1503,f-droid,1,False,False,False,FEATURE & UI BUGS
+1504,f-droid,4,False,False,False,FEATURE & UI BUGS
+1505,f-droid,4,False,False,False,FEATURE & UI BUGS
+1506,f-droid,10,False,False,False,FEATURE & UI BUGS
+1507,f-droid,7,False,False,False,FEATURE & UI BUGS
+1508,f-droid,9,False,False,False,FEATURE & UI BUGS
+1509,f-droid,1,False,False,False,FEATURE & UI BUGS
+1510,f-droid,7,True,True,True,FEATURE & UI BUGS
+1511,f-droid,7,False,False,False,FEATURE & UI BUGS
+1512,f-droid,5,False,False,False,FEATURE & UI BUGS
+1513,f-droid,5,True,True,True,FEATURE & UI BUGS
+1514,f-droid,2,True,True,True,FEATURE & UI BUGS
+1515,f-droid,1,False,False,False,FEATURE & UI BUGS
+1516,f-droid,7,False,False,False,FEATURE & UI BUGS
+1517,f-droid,3,False,False,False,FEATURE & UI BUGS
+1518,f-droid,2,False,False,False,FEATURE & UI BUGS
+1519,f-droid,3,False,False,False,FEATURE & UI BUGS
+1520,f-droid,5,False,False,False,FEATURE & UI BUGS
+1521,f-droid,7,False,False,False,FEATURE & UI BUGS
+1522,f-droid,8,False,False,False,FEATURE & UI BUGS
+1523,f-droid,4,False,False,False,FEATURE & UI BUGS
+1524,f-droid,5,False,False,True,FEATURE & UI BUGS
+1525,f-droid,2,False,False,False,FEATURE & UI BUGS
+1526,f-droid,1,True,True,True,FEATURE & UI BUGS
+1527,f-droid,3,False,False,False,FEATURE & UI BUGS
+1528,f-droid,6,True,True,True,FEATURE & UI BUGS
+1529,f-droid,2,False,False,False,FEATURE & UI BUGS
+1530,f-droid,7,False,False,False,FEATURE & UI BUGS
+1531,f-droid,7,False,False,False,FEATURE & UI BUGS
+1532,f-droid,5,False,False,False,FEATURE & UI BUGS
+1533,f-droid,6,True,True,True,FEATURE & UI BUGS
+1534,f-droid,4,False,False,False,FEATURE & UI BUGS
+1535,f-droid,9,False,False,False,FEATURE & UI BUGS
+1536,f-droid,5,False,False,False,FEATURE & UI BUGS
+1537,f-droid,2,False,False,False,FEATURE & UI BUGS
+1538,f-droid,2,False,False,False,FEATURE & UI BUGS
+1539,f-droid,1,False,False,False,FEATURE & UI BUGS
+1540,f-droid,5,False,False,False,FEATURE & UI BUGS
+1541,f-droid,10,False,False,False,FEATURE & UI BUGS
+1542,f-droid,4,False,False,False,FEATURE & UI BUGS
+1543,f-droid,2,False,False,False,FEATURE & UI BUGS
+1544,f-droid,7,False,False,False,FEATURE & UI BUGS
+1545,f-droid,8,False,False,False,FEATURE & UI BUGS
+1546,f-droid,6,False,False,False,FEATURE & UI BUGS
+1547,f-droid,2,False,False,False,FEATURE & UI BUGS
+1548,f-droid,4,False,False,False,FEATURE & UI BUGS
+1549,f-droid,1,False,False,False,FEATURE & UI BUGS
+1550,f-droid,9,False,False,False,FEATURE & UI BUGS
+1551,f-droid,2,False,False,False,FEATURE & UI BUGS
+1552,f-droid,5,False,False,False,FEATURE & UI BUGS
+1553,f-droid,4,False,False,False,FEATURE & UI BUGS
+1554,f-droid,3,False,False,False,FEATURE & UI BUGS
+1555,f-droid,1,False,False,False,FEATURE & UI BUGS
+1556,f-droid,7,False,False,False,FEATURE & UI BUGS
+1557,f-droid,3,False,False,False,FEATURE & UI BUGS
+1558,f-droid,5,False,False,False,FEATURE & UI BUGS
+1559,f-droid,7,False,False,False,FEATURE & UI BUGS
+1560,f-droid,8,False,False,False,FEATURE & UI BUGS
+1561,f-droid,3,False,False,False,FEATURE & UI BUGS
+1562,f-droid,5,False,False,False,FEATURE & UI BUGS
+1563,f-droid,7,False,False,False,FEATURE & UI BUGS
+1564,f-droid,7,False,False,False,FEATURE & UI BUGS
+1565,f-droid,8,False,False,False,FEATURE & UI BUGS
+1566,f-droid,9,False,False,False,FEATURE & UI BUGS
+1567,f-droid,6,False,False,False,FEATURE & UI BUGS
+1568,f-droid,5,False,False,False,FEATURE & UI BUGS
+1569,f-droid,8,False,False,False,FEATURE & UI BUGS
+1570,f-droid,2,False,False,False,FEATURE & UI BUGS
+1571,f-droid,1,False,False,False,FEATURE & UI BUGS
+1572,f-droid,2,False,False,False,FEATURE & UI BUGS
+1573,f-droid,3,False,False,False,FEATURE & UI BUGS
+1574,f-droid,9,False,False,False,FEATURE & UI BUGS
+1575,f-droid,7,False,False,False,FEATURE & UI BUGS
+1576,f-droid,4,False,False,False,FEATURE & UI BUGS
+1577,f-droid,1,False,False,False,FEATURE & UI BUGS
+1578,f-droid,3,False,False,False,FEATURE & UI BUGS
+1579,f-droid,3,False,False,False,FEATURE & UI BUGS
+1580,f-droid,9,False,False,False,FEATURE & UI BUGS
+1581,f-droid,1,False,False,False,FEATURE & UI BUGS
+1582,f-droid,4,False,False,False,FEATURE & UI BUGS
+1583,f-droid,7,False,False,False,FEATURE & UI BUGS
+1584,f-droid,3,False,False,False,FEATURE & UI BUGS
+1585,f-droid,3,False,False,False,FEATURE & UI BUGS
+1586,f-droid,7,False,False,False,FEATURE & UI BUGS
+1587,f-droid,3,False,False,False,FEATURE & UI BUGS
+1588,f-droid,7,False,False,False,FEATURE & UI BUGS
+1589,f-droid,6,False,False,False,FEATURE & UI BUGS
+1590,f-droid,10,False,False,False,FEATURE & UI BUGS
+1591,f-droid,5,False,False,False,FEATURE & UI BUGS
+1592,f-droid,5,False,False,False,FEATURE & UI BUGS
+1593,f-droid,8,False,False,False,FEATURE & UI BUGS
+1594,f-droid,2,False,False,False,FEATURE & UI BUGS
+1595,f-droid,10,False,False,False,FEATURE & UI BUGS
+1596,f-droid,4,False,False,False,FEATURE & UI BUGS
+1597,f-droid,2,False,False,False,FEATURE & UI BUGS
+1598,f-droid,2,False,False,False,FEATURE & UI BUGS
+1599,f-droid,2,True,True,True,FEATURE & UI BUGS
+1600,f-droid,9,False,False,False,FEATURE & UI BUGS
+1601,f-droid,7,False,False,False,FEATURE & UI BUGS
+1602,f-droid,5,False,False,False,FEATURE & UI BUGS
+1603,f-droid,8,False,False,False,FEATURE & UI BUGS
+1604,f-droid,8,False,False,False,FEATURE & UI BUGS
+1605,f-droid,5,False,False,False,FEATURE & UI BUGS
+1606,f-droid,6,False,False,False,FEATURE & UI BUGS
+1607,f-droid,8,False,False,False,FEATURE & UI BUGS
+1608,f-droid,1,False,False,False,FEATURE & UI BUGS
+1609,f-droid,4,False,False,False,FEATURE & UI BUGS
+1610,f-droid,7,False,False,False,FEATURE & UI BUGS
+1611,f-droid,8,False,False,False,FEATURE & UI BUGS
+1612,f-droid,10,True,True,True,FEATURE & UI BUGS
+1613,f-droid,1,False,False,False,FEATURE & UI BUGS
+1614,f-droid,8,False,False,False,FEATURE & UI BUGS
+1615,f-droid,8,False,False,False,FEATURE & UI BUGS
+1616,f-droid,1,False,False,False,FEATURE & UI BUGS
+1617,f-droid,1,False,False,False,FEATURE & UI BUGS
+1618,f-droid,5,False,False,False,FEATURE & UI BUGS
+1619,f-droid,10,False,False,False,FEATURE & UI BUGS
+1620,f-droid,5,False,False,False,FEATURE & UI BUGS
+1621,f-droid,4,False,False,False,FEATURE & UI BUGS
+1622,f-droid,3,False,False,False,FEATURE & UI BUGS
+1623,f-droid,8,False,False,False,FEATURE & UI BUGS
+1624,f-droid,2,False,False,False,FEATURE & UI BUGS
+1625,f-droid,2,False,False,False,FEATURE & UI BUGS
+1626,f-droid,2,False,False,False,FEATURE & UI BUGS
+1627,f-droid,8,False,False,False,FEATURE & UI BUGS
+1628,f-droid,6,False,False,False,FEATURE & UI BUGS
+1629,f-droid,1,False,False,False,FEATURE & UI BUGS
+1630,f-droid,1,False,False,False,FEATURE & UI BUGS
+1631,f-droid,10,False,False,False,FEATURE & UI BUGS
+1632,f-droid,6,False,False,False,FEATURE & UI BUGS
+1633,f-droid,7,False,False,False,FEATURE & UI BUGS
+1634,f-droid,10,True,True,True,FEATURE & UI BUGS
+1635,f-droid,3,False,False,False,FEATURE & UI BUGS
+1636,f-droid,8,False,False,False,FEATURE & UI BUGS
+1637,f-droid,4,False,False,False,FEATURE & UI BUGS
+1638,f-droid,4,False,False,False,FEATURE & UI BUGS
+1639,f-droid,3,False,False,False,FEATURE & UI BUGS
+1640,f-droid,6,False,False,False,FEATURE & UI BUGS
+1641,f-droid,10,False,False,False,FEATURE & UI BUGS
+1642,f-droid,4,False,False,False,FEATURE & UI BUGS
+1643,f-droid,6,True,True,True,FEATURE & UI BUGS
+1644,f-droid,4,True,True,True,FEATURE & UI BUGS
+1645,f-droid,7,False,False,False,FEATURE & UI BUGS
+1646,f-droid,2,False,False,False,FEATURE & UI BUGS
+1647,f-droid,8,False,False,False,FEATURE & UI BUGS
+1648,f-droid,5,False,False,False,FEATURE & UI BUGS
+1649,f-droid,2,False,False,False,FEATURE & UI BUGS
+1650,f-droid,1,False,False,False,FEATURE & UI BUGS
+1651,f-droid,5,False,False,False,FEATURE & UI BUGS
+1652,f-droid,9,False,False,False,FEATURE & UI BUGS
+1653,f-droid,3,False,False,False,FEATURE & UI BUGS
+1654,f-droid,9,False,False,False,FEATURE & UI BUGS
+1655,f-droid,2,False,False,False,FEATURE & UI BUGS
+1656,f-droid,1,False,False,False,FEATURE & UI BUGS
+1657,f-droid,9,False,False,False,FEATURE & UI BUGS
+1658,f-droid,4,False,False,False,FEATURE & UI BUGS
+1659,f-droid,8,False,False,False,FEATURE & UI BUGS
+1660,f-droid,7,False,False,False,FEATURE & UI BUGS
+1661,f-droid,7,False,False,False,FEATURE & UI BUGS
+1662,f-droid,2,False,False,False,FEATURE & UI BUGS
+1663,f-droid,8,False,False,False,FEATURE & UI BUGS
+1664,f-droid,7,False,False,False,FEATURE & UI BUGS
+1665,f-droid,10,False,False,False,FEATURE & UI BUGS
+1666,f-droid,5,False,False,False,FEATURE & UI BUGS
+1667,f-droid,6,False,False,False,FEATURE & UI BUGS
+1668,f-droid,6,False,False,False,FEATURE & UI BUGS
+1669,f-droid,5,False,False,False,FEATURE & UI BUGS
+1670,f-droid,9,False,False,False,FEATURE & UI BUGS
+1671,f-droid,4,False,False,False,FEATURE & UI BUGS
+1672,f-droid,1,False,False,False,FEATURE & UI BUGS
+1673,f-droid,9,False,False,False,FEATURE & UI BUGS
+1674,f-droid,2,False,False,False,FEATURE & UI BUGS
+1675,f-droid,10,False,False,False,FEATURE & UI BUGS
+1676,f-droid,8,False,False,False,FEATURE & UI BUGS
+1677,f-droid,4,False,False,False,FEATURE & UI BUGS
+1678,f-droid,1,False,False,False,FEATURE & UI BUGS
+1679,f-droid,9,False,False,False,FEATURE & UI BUGS
+1680,f-droid,9,False,False,False,FEATURE & UI BUGS
+1681,f-droid,8,False,False,False,FEATURE & UI BUGS
+1682,f-droid,10,False,False,False,FEATURE & UI BUGS
+1683,f-droid,10,False,False,False,FEATURE & UI BUGS
+1684,f-droid,6,False,False,False,FEATURE & UI BUGS
+1685,f-droid,5,False,False,False,FEATURE & UI BUGS
+1686,f-droid,6,False,False,False,FEATURE & UI BUGS
+1687,f-droid,3,False,False,False,FEATURE & UI BUGS
+1688,f-droid,3,False,False,False,FEATURE & UI BUGS
+1689,f-droid,4,False,False,False,FEATURE & UI BUGS
+1690,f-droid,2,False,False,False,FEATURE & UI BUGS
+1691,f-droid,9,False,False,False,FEATURE & UI BUGS
+1692,f-droid,1,False,False,False,FEATURE & UI BUGS
+1693,f-droid,9,False,False,False,FEATURE & UI BUGS
+1694,f-droid,2,False,False,False,FEATURE & UI BUGS
+1695,f-droid,1,False,False,False,FEATURE & UI BUGS
+1696,f-droid,2,False,False,False,FEATURE & UI BUGS
+1697,f-droid,4,False,False,False,FEATURE & UI BUGS
+1698,f-droid,1,False,False,False,FEATURE & UI BUGS
+1699,f-droid,5,False,False,False,FEATURE & UI BUGS
+1700,f-droid,10,False,False,False,FEATURE & UI BUGS
+1701,f-droid,5,False,False,False,FEATURE & UI BUGS
+1702,f-droid,2,False,False,False,FEATURE & UI BUGS
+1703,f-droid,6,False,False,False,FEATURE & UI BUGS
+1704,f-droid,8,False,False,False,FEATURE & UI BUGS
+1705,f-droid,6,False,False,False,FEATURE & UI BUGS
+1706,f-droid,1,False,False,False,FEATURE & UI BUGS
+1707,f-droid,3,False,False,False,FEATURE & UI BUGS
+1708,f-droid,1,False,False,False,FEATURE & UI BUGS
+1709,f-droid,4,False,False,False,FEATURE & UI BUGS
+1710,f-droid,3,False,False,False,FEATURE & UI BUGS
+1711,f-droid,3,False,False,False,FEATURE & UI BUGS
+1712,f-droid,1,False,False,False,FEATURE & UI BUGS
+1713,f-droid,3,False,False,False,FEATURE & UI BUGS
+1714,f-droid,4,False,False,False,FEATURE & UI BUGS
+1715,f-droid,3,False,False,False,FEATURE & UI BUGS
+1716,f-droid,7,False,False,False,FEATURE & UI BUGS
+1717,f-droid,4,False,False,False,FEATURE & UI BUGS
+1718,f-droid,4,False,False,False,FEATURE & UI BUGS
+1719,f-droid,8,False,False,False,FEATURE & UI BUGS
+1720,f-droid,8,False,False,False,FEATURE & UI BUGS
+1721,f-droid,7,False,False,False,FEATURE & UI BUGS
+1722,f-droid,5,False,False,False,FEATURE & UI BUGS
+1723,f-droid,5,False,False,False,FEATURE & UI BUGS
+1724,f-droid,3,False,False,False,FEATURE & UI BUGS
+1725,f-droid,3,False,False,False,FEATURE & UI BUGS
+1726,f-droid,7,False,False,False,FEATURE & UI BUGS
+1727,f-droid,10,False,False,False,FEATURE & UI BUGS
+1728,f-droid,4,False,False,False,FEATURE & UI BUGS
+1729,f-droid,2,False,False,False,FEATURE & UI BUGS
+1730,f-droid,8,False,False,False,FEATURE & UI BUGS
+1731,f-droid,3,False,False,False,FEATURE & UI BUGS
+1732,f-droid,5,False,False,False,FEATURE & UI BUGS
+1733,f-droid,10,False,False,False,FEATURE & UI BUGS
+1734,f-droid,9,False,False,False,FEATURE & UI BUGS
+1735,f-droid,5,False,False,False,FEATURE & UI BUGS
+1736,f-droid,3,False,False,False,FEATURE & UI BUGS
+1737,f-droid,4,False,False,False,FEATURE & UI BUGS
+1738,f-droid,2,False,False,False,FEATURE & UI BUGS
+1739,f-droid,9,False,False,False,FEATURE & UI BUGS
+1740,f-droid,1,False,False,False,FEATURE & UI BUGS
+1741,f-droid,1,False,False,False,FEATURE & UI BUGS
+1742,f-droid,1,False,False,False,FEATURE & UI BUGS
+1743,f-droid,2,False,False,False,FEATURE & UI BUGS
+1744,f-droid,2,False,False,False,FEATURE & UI BUGS
+1745,f-droid,4,False,False,False,FEATURE & UI BUGS
+1746,f-droid,9,False,False,False,FEATURE & UI BUGS
+1747,f-droid,7,False,False,False,FEATURE & UI BUGS
+1748,f-droid,4,False,False,False,FEATURE & UI BUGS
+1749,f-droid,10,False,False,False,FEATURE & UI BUGS
+1750,f-droid,3,False,False,False,FEATURE & UI BUGS
+1751,f-droid,5,False,False,False,FEATURE & UI BUGS
+1752,f-droid,4,False,False,False,FEATURE & UI BUGS
+1753,f-droid,7,False,False,False,FEATURE & UI BUGS
+1754,f-droid,7,False,False,False,FEATURE & UI BUGS
+1755,f-droid,4,False,False,False,FEATURE & UI BUGS
+1756,f-droid,1,False,False,False,FEATURE & UI BUGS
+1757,f-droid,3,False,False,False,FEATURE & UI BUGS
+1758,f-droid,6,True,True,True,FEATURE & UI BUGS
+1759,f-droid,1,False,False,False,FEATURE & UI BUGS
+1760,f-droid,3,False,False,False,FEATURE & UI BUGS
+1761,f-droid,9,False,False,False,FEATURE & UI BUGS
+1762,f-droid,4,False,False,False,FEATURE & UI BUGS
+1763,f-droid,2,False,False,False,FEATURE & UI BUGS
+1764,f-droid,7,False,False,False,FEATURE & UI BUGS
+1765,f-droid,7,False,False,False,FEATURE & UI BUGS
+1766,f-droid,2,False,False,False,FEATURE & UI BUGS
+1767,f-droid,1,False,False,False,FEATURE & UI BUGS
+1768,f-droid,2,False,False,False,FEATURE & UI BUGS
+1769,f-droid,4,False,False,False,FEATURE & UI BUGS
+1770,f-droid,5,False,False,False,FEATURE & UI BUGS
+1771,f-droid,10,False,False,False,FEATURE & UI BUGS
+1772,f-droid,8,False,False,False,FEATURE & UI BUGS
+1773,f-droid,2,False,False,False,FEATURE & UI BUGS
+1774,f-droid,4,False,False,False,FEATURE & UI BUGS
+1775,f-droid,9,False,False,False,FEATURE & UI BUGS
+1776,f-droid,2,False,False,False,FEATURE & UI BUGS
+1777,f-droid,8,False,False,False,FEATURE & UI BUGS
+1778,f-droid,2,False,False,False,FEATURE & UI BUGS
+1779,f-droid,6,False,False,False,FEATURE & UI BUGS
+1780,f-droid,6,False,False,False,FEATURE & UI BUGS
+1781,f-droid,6,True,True,True,FEATURE & UI BUGS
+1782,f-droid,7,False,False,False,FEATURE & UI BUGS
+1783,f-droid,6,False,False,False,FEATURE & UI BUGS
+1784,f-droid,3,False,False,False,FEATURE & UI BUGS
+1785,f-droid,5,False,False,False,FEATURE & UI BUGS
+1786,f-droid,4,False,False,False,FEATURE & UI BUGS
+1787,f-droid,4,False,False,False,FEATURE & UI BUGS
+1788,f-droid,6,False,False,False,FEATURE & UI BUGS
+1789,f-droid,6,False,False,False,FEATURE & UI BUGS
+1790,f-droid,3,False,False,False,FEATURE & UI BUGS
+1791,f-droid,10,False,False,False,FEATURE & UI BUGS
+1792,f-droid,5,False,False,False,FEATURE & UI BUGS
+1793,f-droid,8,False,False,False,FEATURE & UI BUGS
+1794,f-droid,2,False,False,False,FEATURE & UI BUGS
+1795,f-droid,2,False,False,False,FEATURE & UI BUGS
+1796,f-droid,5,False,False,False,FEATURE & UI BUGS
+1797,f-droid,2,False,False,False,FEATURE & UI BUGS
+1798,f-droid,7,False,False,False,FEATURE & UI BUGS
+1799,f-droid,1,False,False,False,FEATURE & UI BUGS
+1800,f-droid,3,False,False,False,FEATURE & UI BUGS
+1801,f-droid,10,False,False,False,FEATURE & UI BUGS
+1802,f-droid,7,False,False,False,FEATURE & UI BUGS
+1803,f-droid,4,False,False,False,FEATURE & UI BUGS
+1804,f-droid,7,False,False,False,FEATURE & UI BUGS
+1805,f-droid,3,True,True,True,FEATURE & UI BUGS
+1806,f-droid,7,False,False,False,FEATURE & UI BUGS
+1807,f-droid,10,False,False,False,FEATURE & UI BUGS
+1808,f-droid,3,False,False,False,FEATURE & UI BUGS
+1809,f-droid,7,False,False,False,FEATURE & UI BUGS
+1810,f-droid,6,False,False,False,FEATURE & UI BUGS
+1811,f-droid,9,False,False,False,FEATURE & UI BUGS
+1812,f-droid,6,False,False,False,FEATURE & UI BUGS
+1813,f-droid,9,False,False,False,FEATURE & UI BUGS
+1814,f-droid,3,False,False,False,FEATURE & UI BUGS
+1815,f-droid,4,False,False,False,FEATURE & UI BUGS
+1816,f-droid,10,False,False,False,FEATURE & UI BUGS
+1817,f-droid,2,False,False,False,FEATURE & UI BUGS
+1818,f-droid,7,False,False,False,FEATURE & UI BUGS
+1819,f-droid,10,False,False,False,FEATURE & UI BUGS
+1820,f-droid,3,False,False,False,FEATURE & UI BUGS
+1821,f-droid,2,False,False,False,FEATURE & UI BUGS
+1822,f-droid,6,False,False,False,FEATURE & UI BUGS
+1823,f-droid,7,False,False,False,FEATURE & UI BUGS
+1824,f-droid,6,False,False,False,FEATURE & UI BUGS
+1825,f-droid,10,True,True,True,FEATURE & UI BUGS
+1826,f-droid,9,False,False,False,FEATURE & UI BUGS
+1827,f-droid,1,False,False,False,FEATURE & UI BUGS
+1828,f-droid,9,False,False,False,FEATURE & UI BUGS
+1829,f-droid,1,False,False,False,FEATURE & UI BUGS
+1830,f-droid,4,False,False,False,FEATURE & UI BUGS
+1831,f-droid,2,False,False,False,FEATURE & UI BUGS
+1832,f-droid,10,False,False,False,FEATURE & UI BUGS
+1833,f-droid,5,False,False,False,FEATURE & UI BUGS
+1834,f-droid,7,False,False,False,FEATURE & UI BUGS
+1835,f-droid,6,False,False,False,FEATURE & UI BUGS
+1836,f-droid,6,False,False,False,FEATURE & UI BUGS
+1837,f-droid,5,False,False,False,FEATURE & UI BUGS
+1838,f-droid,3,False,False,False,FEATURE & UI BUGS
+1839,f-droid,1,False,False,False,FEATURE & UI BUGS
+1840,f-droid,5,False,False,False,FEATURE & UI BUGS
+1841,f-droid,9,False,False,False,FEATURE & UI BUGS
+1842,f-droid,7,False,False,False,FEATURE & UI BUGS
+1843,f-droid,5,False,False,False,FEATURE & UI BUGS
+1844,f-droid,4,False,False,False,FEATURE & UI BUGS
+1845,f-droid,6,False,False,False,FEATURE & UI BUGS
+1846,f-droid,7,False,False,False,FEATURE & UI BUGS
+1847,f-droid,5,False,False,False,FEATURE & UI BUGS
+1848,f-droid,5,False,False,False,FEATURE & UI BUGS
+1849,f-droid,10,False,False,False,FEATURE & UI BUGS
+1850,f-droid,6,False,False,False,FEATURE & UI BUGS
+1851,f-droid,10,False,False,False,FEATURE & UI BUGS
+1852,f-droid,2,False,False,False,FEATURE & UI BUGS
+1853,f-droid,2,False,False,False,FEATURE & UI BUGS
+1854,f-droid,5,False,False,False,FEATURE & UI BUGS
+1855,f-droid,9,False,False,False,FEATURE & UI BUGS
+1856,f-droid,8,False,False,False,FEATURE & UI BUGS
+1857,f-droid,9,False,False,False,FEATURE & UI BUGS
+1858,f-droid,4,False,False,False,FEATURE & UI BUGS
+1859,f-droid,4,False,False,False,FEATURE & UI BUGS
+1860,f-droid,7,False,False,False,FEATURE & UI BUGS
+1861,f-droid,2,False,False,False,FEATURE & UI BUGS
+1862,f-droid,2,False,False,False,FEATURE & UI BUGS
+1863,f-droid,3,False,False,False,FEATURE & UI BUGS
+1864,f-droid,4,False,False,False,FEATURE & UI BUGS
+1865,f-droid,1,False,False,False,FEATURE & UI BUGS
+1866,f-droid,4,False,False,False,FEATURE & UI BUGS
+1867,f-droid,4,False,False,False,FEATURE & UI BUGS
+1868,f-droid,4,False,False,False,FEATURE & UI BUGS
+1869,f-droid,10,False,False,False,FEATURE & UI BUGS
+1870,f-droid,6,False,False,False,FEATURE & UI BUGS
+1871,f-droid,9,False,False,False,FEATURE & UI BUGS
+1872,f-droid,5,False,False,False,FEATURE & UI BUGS
+1873,f-droid,9,False,False,False,FEATURE & UI BUGS
+1874,f-droid,7,False,False,False,FEATURE & UI BUGS
+1875,f-droid,10,False,False,False,FEATURE & UI BUGS
+1876,f-droid,4,False,False,False,FEATURE & UI BUGS
+1877,f-droid,9,False,False,False,FEATURE & UI BUGS
+1878,f-droid,9,False,False,False,FEATURE & UI BUGS
+1879,f-droid,10,False,False,False,FEATURE & UI BUGS
+1880,f-droid,3,False,False,False,FEATURE & UI BUGS
+1881,f-droid,4,False,False,True,FEATURE & UI BUGS
+1882,f-droid,4,False,False,False,FEATURE & UI BUGS
+1883,f-droid,6,False,False,False,FEATURE & UI BUGS
+1884,f-droid,3,False,False,False,FEATURE & UI BUGS
+1885,f-droid,9,False,False,False,FEATURE & UI BUGS
+1886,f-droid,9,False,False,False,FEATURE & UI BUGS
+1887,f-droid,2,False,False,False,FEATURE & UI BUGS
+1888,f-droid,2,True,True,True,FEATURE & UI BUGS
+1889,f-droid,1,False,False,False,FEATURE & UI BUGS
+1890,f-droid,4,False,False,False,FEATURE & UI BUGS
+1891,f-droid,4,False,False,False,FEATURE & UI BUGS
+1892,f-droid,10,False,False,False,FEATURE & UI BUGS
+1893,f-droid,1,False,False,False,FEATURE & UI BUGS
+1894,f-droid,8,False,False,False,FEATURE & UI BUGS
+1895,f-droid,5,False,False,False,FEATURE & UI BUGS
+1896,f-droid,6,False,False,False,FEATURE & UI BUGS
+1897,f-droid,1,False,False,False,FEATURE & UI BUGS
+1898,f-droid,7,False,False,False,FEATURE & UI BUGS
+1899,f-droid,7,False,False,False,FEATURE & UI BUGS
+1900,f-droid,5,False,False,False,FEATURE & UI BUGS
+1901,f-droid,9,False,False,False,FEATURE & UI BUGS
+1902,f-droid,4,False,False,False,FEATURE & UI BUGS
+1903,f-droid,7,False,False,False,FEATURE & UI BUGS
+1904,f-droid,9,False,False,False,FEATURE & UI BUGS
+1905,f-droid,7,False,False,False,FEATURE & UI BUGS
+1906,f-droid,1,False,False,False,FEATURE & UI BUGS
+1907,f-droid,10,False,False,False,FEATURE & UI BUGS
+1908,f-droid,2,False,False,False,FEATURE & UI BUGS
+1909,f-droid,1,False,False,False,FEATURE & UI BUGS
+1910,f-droid,7,False,False,False,FEATURE & UI BUGS
+1911,f-droid,4,False,False,False,FEATURE & UI BUGS
+1912,f-droid,3,False,False,False,FEATURE & UI BUGS
+1913,f-droid,8,False,False,False,FEATURE & UI BUGS
+1914,f-droid,9,False,False,False,FEATURE & UI BUGS
+1915,f-droid,9,False,False,False,FEATURE & UI BUGS
+1916,f-droid,3,False,False,False,FEATURE & UI BUGS
+1917,f-droid,10,False,False,False,FEATURE & UI BUGS
+1918,f-droid,6,False,False,False,FEATURE & UI BUGS
+1919,f-droid,1,False,False,False,FEATURE & UI BUGS
+1920,f-droid,10,False,False,False,FEATURE & UI BUGS
+1921,f-droid,10,False,False,False,FEATURE & UI BUGS
+1922,f-droid,2,False,False,False,FEATURE & UI BUGS
+1923,f-droid,7,False,False,False,FEATURE & UI BUGS
+1924,f-droid,4,False,False,False,FEATURE & UI BUGS
+1925,f-droid,10,False,False,False,FEATURE & UI BUGS
+1926,f-droid,6,False,False,False,FEATURE & UI BUGS
+1927,f-droid,8,False,False,False,FEATURE & UI BUGS
+1928,f-droid,9,False,False,False,FEATURE & UI BUGS
+1929,f-droid,3,False,False,False,FEATURE & UI BUGS
+1930,f-droid,2,False,False,False,FEATURE & UI BUGS
+1931,f-droid,10,False,False,False,FEATURE & UI BUGS
+1932,f-droid,3,False,False,False,FEATURE & UI BUGS
+1933,f-droid,6,False,False,False,FEATURE & UI BUGS
+1934,f-droid,7,False,False,False,FEATURE & UI BUGS
+1935,f-droid,6,False,False,False,FEATURE & UI BUGS
+1936,f-droid,6,False,False,False,FEATURE & UI BUGS
+1937,f-droid,7,False,False,False,FEATURE & UI BUGS
+1938,f-droid,5,False,False,False,FEATURE & UI BUGS
+1939,f-droid,5,False,False,False,FEATURE & UI BUGS
+1940,f-droid,7,False,False,False,FEATURE & UI BUGS
+1941,f-droid,7,False,False,False,FEATURE & UI BUGS
+1942,f-droid,1,False,False,False,FEATURE & UI BUGS
+1943,f-droid,8,False,False,False,FEATURE & UI BUGS
+1944,f-droid,5,False,False,False,FEATURE & UI BUGS
+1945,f-droid,6,False,False,False,FEATURE & UI BUGS
+1946,f-droid,7,False,False,False,FEATURE & UI BUGS
+1947,f-droid,4,False,False,False,FEATURE & UI BUGS
+1948,f-droid,10,False,False,False,FEATURE & UI BUGS
+1949,f-droid,9,False,False,False,FEATURE & UI BUGS
+1950,f-droid,3,False,False,False,FEATURE & UI BUGS
+1951,f-droid,6,False,False,False,FEATURE & UI BUGS
+1952,f-droid,3,False,False,False,FEATURE & UI BUGS
+1953,f-droid,1,False,False,False,FEATURE & UI BUGS
+1954,f-droid,10,False,False,False,FEATURE & UI BUGS
+1955,f-droid,1,False,False,False,FEATURE & UI BUGS
+1956,f-droid,5,False,False,False,FEATURE & UI BUGS
+1957,f-droid,9,False,False,False,FEATURE & UI BUGS
+1958,f-droid,1,False,False,False,FEATURE & UI BUGS
+1959,f-droid,7,False,False,False,FEATURE & UI BUGS
+1960,f-droid,7,False,False,False,FEATURE & UI BUGS
+1961,f-droid,4,False,False,False,FEATURE & UI BUGS
+1962,f-droid,3,False,False,False,FEATURE & UI BUGS
+1963,f-droid,8,False,False,False,FEATURE & UI BUGS
+1964,f-droid,6,False,False,False,FEATURE & UI BUGS
+1965,f-droid,9,False,False,False,FEATURE & UI BUGS
+1966,f-droid,4,False,False,False,FEATURE & UI BUGS
+1967,f-droid,2,False,False,False,FEATURE & UI BUGS
+1968,f-droid,3,False,False,False,FEATURE & UI BUGS
+1969,f-droid,1,False,False,False,FEATURE & UI BUGS
+1970,f-droid,5,False,False,False,FEATURE & UI BUGS
+1971,f-droid,2,False,False,False,FEATURE & UI BUGS
+1972,f-droid,8,False,False,False,FEATURE & UI BUGS
+1973,f-droid,10,False,False,False,FEATURE & UI BUGS
+1974,f-droid,7,False,False,False,FEATURE & UI BUGS
+1975,f-droid,6,False,False,False,FEATURE & UI BUGS
+1976,f-droid,5,False,False,False,FEATURE & UI BUGS
+1977,f-droid,9,False,False,False,FEATURE & UI BUGS
+1978,f-droid,2,False,False,False,FEATURE & UI BUGS
+1979,f-droid,9,False,False,False,FEATURE & UI BUGS
+1980,f-droid,9,False,False,False,FEATURE & UI BUGS
+1981,f-droid,3,False,False,False,FEATURE & UI BUGS
+1982,f-droid,8,False,False,False,FEATURE & UI BUGS
+1983,f-droid,1,False,False,False,FEATURE & UI BUGS
+1984,f-droid,8,False,False,False,FEATURE & UI BUGS
+1985,f-droid,5,False,False,False,FEATURE & UI BUGS
+1986,f-droid,4,False,False,False,FEATURE & UI BUGS
+1987,f-droid,2,False,False,False,FEATURE & UI BUGS
+1988,f-droid,8,False,False,False,FEATURE & UI BUGS
+1989,f-droid,2,False,False,False,FEATURE & UI BUGS
+1990,f-droid,6,False,False,False,FEATURE & UI BUGS
+1991,f-droid,10,False,False,False,FEATURE & UI BUGS
+1992,f-droid,7,False,False,False,FEATURE & UI BUGS
+1993,f-droid,3,False,False,False,FEATURE & UI BUGS
+1994,f-droid,3,False,False,False,FEATURE & UI BUGS
+1995,f-droid,6,False,False,False,FEATURE & UI BUGS
+1996,f-droid,7,False,False,False,FEATURE & UI BUGS
+1997,f-droid,9,False,False,False,FEATURE & UI BUGS
+1998,f-droid,1,False,False,False,FEATURE & UI BUGS
+1999,f-droid,1,False,False,False,FEATURE & UI BUGS
+2000,f-droid,4,False,False,False,FEATURE & UI BUGS
+2001,f-droid,5,False,False,False,FEATURE & UI BUGS
+2002,f-droid,4,False,False,False,FEATURE & UI BUGS
+2003,f-droid,7,False,False,False,FEATURE & UI BUGS
+2004,f-droid,3,False,False,False,FEATURE & UI BUGS
+2005,f-droid,4,False,False,False,FEATURE & UI BUGS
+2006,f-droid,3,False,False,False,FEATURE & UI BUGS
+2007,f-droid,9,False,False,False,FEATURE & UI BUGS
+2008,f-droid,2,False,False,False,FEATURE & UI BUGS
+2009,f-droid,9,False,False,False,FEATURE & UI BUGS
+2010,f-droid,10,False,False,False,FEATURE & UI BUGS
+2011,f-droid,9,False,False,False,FEATURE & UI BUGS
+2012,f-droid,8,False,False,False,FEATURE & UI BUGS
+2013,f-droid,1,False,False,False,FEATURE & UI BUGS
+2014,f-droid,4,False,False,False,FEATURE & UI BUGS
+2015,f-droid,4,False,False,False,FEATURE & UI BUGS
+2016,f-droid,10,False,False,False,FEATURE & UI BUGS
+2017,f-droid,7,False,False,False,FEATURE & UI BUGS
+2018,f-droid,8,False,False,False,FEATURE & UI BUGS
+2019,f-droid,10,False,False,False,FEATURE & UI BUGS
+2020,f-droid,9,False,False,False,FEATURE & UI BUGS
+2021,f-droid,9,False,False,False,FEATURE & UI BUGS
+2022,f-droid,7,False,False,False,FEATURE & UI BUGS
+2023,f-droid,7,False,False,False,FEATURE & UI BUGS
+2024,f-droid,8,False,False,False,FEATURE & UI BUGS
+2025,f-droid,6,False,False,False,FEATURE & UI BUGS
+2026,f-droid,8,False,False,False,FEATURE & UI BUGS
+2027,f-droid,9,False,False,False,FEATURE & UI BUGS
+2028,f-droid,1,False,False,False,FEATURE & UI BUGS
+2029,f-droid,5,False,False,False,FEATURE & UI BUGS
+2030,f-droid,6,False,False,False,FEATURE & UI BUGS
+2031,f-droid,9,False,False,False,FEATURE & UI BUGS
+2032,f-droid,4,False,False,False,FEATURE & UI BUGS
+2033,f-droid,8,False,False,False,FEATURE & UI BUGS
+2034,f-droid,2,False,False,False,FEATURE & UI BUGS
+2035,f-droid,4,False,False,False,FEATURE & UI BUGS
+2036,f-droid,9,False,False,False,FEATURE & UI BUGS
+2037,f-droid,10,False,False,False,FEATURE & UI BUGS
+2038,f-droid,2,False,False,False,FEATURE & UI BUGS
+2039,f-droid,1,False,False,False,FEATURE & UI BUGS
+2040,f-droid,4,False,False,False,FEATURE & UI BUGS
+2041,f-droid,10,False,False,False,FEATURE & UI BUGS
+2042,f-droid,10,False,False,False,FEATURE & UI BUGS
+2043,f-droid,6,False,False,False,FEATURE & UI BUGS
+2044,f-droid,10,False,False,False,FEATURE & UI BUGS
+2045,f-droid,9,False,False,False,FEATURE & UI BUGS
+2046,f-droid,3,False,False,False,FEATURE & UI BUGS
+2047,f-droid,6,False,False,False,FEATURE & UI BUGS
+2048,f-droid,10,False,False,False,FEATURE & UI BUGS
+2049,f-droid,10,False,False,False,FEATURE & UI BUGS
+2050,f-droid,6,False,False,False,FEATURE & UI BUGS
+2051,f-droid,4,False,False,False,FEATURE & UI BUGS
+2052,f-droid,4,True,True,True,FEATURE & UI BUGS
+2053,f-droid,9,False,False,False,FEATURE & UI BUGS
+2054,f-droid,1,False,False,False,FEATURE & UI BUGS
+2055,f-droid,8,False,False,False,FEATURE & UI BUGS
+2056,f-droid,8,False,False,False,FEATURE & UI BUGS
+2057,f-droid,9,False,False,False,FEATURE & UI BUGS
+2058,f-droid,10,False,False,False,FEATURE & UI BUGS
+2059,f-droid,9,False,False,False,FEATURE & UI BUGS
+2060,f-droid,2,False,False,False,FEATURE & UI BUGS
+2061,f-droid,5,False,False,False,FEATURE & UI BUGS
+2062,f-droid,2,False,False,False,FEATURE & UI BUGS
+2063,f-droid,1,False,False,False,FEATURE & UI BUGS
+2064,f-droid,9,False,False,False,FEATURE & UI BUGS
+2065,f-droid,4,False,False,False,FEATURE & UI BUGS
+2066,f-droid,3,False,False,False,FEATURE & UI BUGS
+2067,f-droid,3,False,False,False,FEATURE & UI BUGS
+2068,f-droid,5,False,False,False,FEATURE & UI BUGS
+2069,f-droid,6,False,False,False,FEATURE & UI BUGS
+2070,f-droid,1,False,False,False,FEATURE & UI BUGS
+2071,f-droid,3,False,False,False,FEATURE & UI BUGS
+2072,f-droid,1,True,True,True,FEATURE & UI BUGS
+2073,f-droid,7,False,False,False,FEATURE & UI BUGS
+2074,f-droid,10,True,True,True,FEATURE & UI BUGS
+2075,f-droid,8,False,False,False,FEATURE & UI BUGS
+2076,f-droid,2,False,False,False,FEATURE & UI BUGS
+2077,f-droid,5,False,False,False,FEATURE & UI BUGS
+2078,f-droid,4,False,False,False,FEATURE & UI BUGS
+2079,f-droid,3,False,False,False,FEATURE & UI BUGS
+2080,f-droid,10,False,False,False,FEATURE & UI BUGS
+2081,f-droid,6,False,False,False,FEATURE & UI BUGS
+2082,f-droid,2,False,False,False,FEATURE & UI BUGS
+2083,f-droid,7,False,False,False,FEATURE & UI BUGS
+2084,f-droid,2,False,False,False,FEATURE & UI BUGS
+2085,f-droid,3,False,False,False,FEATURE & UI BUGS
+2086,f-droid,4,False,False,False,FEATURE & UI BUGS
+2087,f-droid,2,False,False,False,FEATURE & UI BUGS
+2088,f-droid,7,False,False,False,FEATURE & UI BUGS
+2089,f-droid,10,False,False,False,FEATURE & UI BUGS
+2090,f-droid,2,False,False,False,FEATURE & UI BUGS
+2091,f-droid,6,False,False,False,FEATURE & UI BUGS
+2092,f-droid,8,False,False,False,FEATURE & UI BUGS
+2093,f-droid,2,False,False,False,FEATURE & UI BUGS
+2094,f-droid,1,False,False,False,FEATURE & UI BUGS
+2095,f-droid,5,False,False,False,FEATURE & UI BUGS
+2096,f-droid,10,False,False,False,FEATURE & UI BUGS
+2097,f-droid,8,False,False,False,FEATURE & UI BUGS
+2098,f-droid,10,False,False,False,FEATURE & UI BUGS
+2099,f-droid,7,False,False,False,FEATURE & UI BUGS
+2100,f-droid,6,False,False,False,FEATURE & UI BUGS
+2101,f-droid,3,False,False,False,FEATURE & UI BUGS
+2102,f-droid,9,False,False,False,FEATURE & UI BUGS
+2103,f-droid,7,False,False,False,FEATURE & UI BUGS
+2104,f-droid,5,False,False,False,FEATURE & UI BUGS
+2105,f-droid,1,False,False,False,FEATURE & UI BUGS
+2106,f-droid,7,False,False,False,FEATURE & UI BUGS
+2107,f-droid,10,False,False,False,FEATURE & UI BUGS
+2108,f-droid,5,False,False,False,FEATURE & UI BUGS
+2109,f-droid,3,False,False,False,FEATURE & UI BUGS
+2110,f-droid,2,False,False,False,FEATURE & UI BUGS
+2111,f-droid,7,False,False,False,FEATURE & UI BUGS
+2112,f-droid,1,False,False,False,FEATURE & UI BUGS
+2113,f-droid,1,False,False,False,FEATURE & UI BUGS
+2114,f-droid,8,False,False,False,FEATURE & UI BUGS
+2115,f-droid,2,True,True,True,FEATURE & UI BUGS
+2116,f-droid,1,False,False,False,FEATURE & UI BUGS
+2117,f-droid,7,False,False,False,FEATURE & UI BUGS
+2118,f-droid,4,False,False,False,FEATURE & UI BUGS
+2119,f-droid,4,False,False,False,FEATURE & UI BUGS
+2120,f-droid,10,False,False,False,FEATURE & UI BUGS
+2121,f-droid,6,False,False,False,FEATURE & UI BUGS
+2122,f-droid,10,False,False,False,FEATURE & UI BUGS
+2123,f-droid,10,False,False,False,FEATURE & UI BUGS
+2124,f-droid,9,False,False,False,FEATURE & UI BUGS
+2125,f-droid,6,False,False,False,FEATURE & UI BUGS
+2126,f-droid,5,False,False,False,FEATURE & UI BUGS
+2127,f-droid,3,False,False,False,FEATURE & UI BUGS
+2128,f-droid,1,False,False,False,FEATURE & UI BUGS
+2129,f-droid,6,False,False,False,FEATURE & UI BUGS
+2130,f-droid,4,False,False,False,FEATURE & UI BUGS
+2131,f-droid,10,False,False,False,FEATURE & UI BUGS
+2132,f-droid,9,False,False,False,FEATURE & UI BUGS
+2133,f-droid,2,False,False,False,FEATURE & UI BUGS
+2134,f-droid,10,False,False,False,FEATURE & UI BUGS
+2135,f-droid,2,False,False,False,FEATURE & UI BUGS
+2136,f-droid,8,False,False,False,FEATURE & UI BUGS
+2137,f-droid,6,False,False,False,FEATURE & UI BUGS
+2138,f-droid,1,False,False,False,FEATURE & UI BUGS
+2139,f-droid,1,False,False,False,FEATURE & UI BUGS
+2140,f-droid,2,False,False,False,FEATURE & UI BUGS
+2141,f-droid,8,False,False,False,FEATURE & UI BUGS
+2142,f-droid,4,False,False,False,FEATURE & UI BUGS
+2143,f-droid,10,False,False,False,FEATURE & UI BUGS
+2144,f-droid,4,False,False,False,FEATURE & UI BUGS
+2145,f-droid,5,False,False,False,FEATURE & UI BUGS
+2146,f-droid,5,False,False,False,FEATURE & UI BUGS
+2147,f-droid,2,False,False,False,FEATURE & UI BUGS
+2148,f-droid,8,False,False,False,FEATURE & UI BUGS
+2149,f-droid,2,False,False,False,FEATURE & UI BUGS
+2150,f-droid,3,False,False,False,FEATURE & UI BUGS
+2151,f-droid,9,False,False,False,FEATURE & UI BUGS
+2152,f-droid,6,False,False,False,FEATURE & UI BUGS
+2153,f-droid,9,False,False,False,FEATURE & UI BUGS
+2154,f-droid,4,False,False,False,FEATURE & UI BUGS
+2155,f-droid,7,False,False,False,FEATURE & UI BUGS
+2156,f-droid,2,False,False,False,FEATURE & UI BUGS
+2157,f-droid,4,False,False,False,FEATURE & UI BUGS
+2158,f-droid,10,False,False,False,FEATURE & UI BUGS
+2159,f-droid,1,False,False,False,FEATURE & UI BUGS
+2160,f-droid,7,False,False,False,FEATURE & UI BUGS
+2161,f-droid,2,False,False,False,FEATURE & UI BUGS
+2162,f-droid,8,False,False,False,FEATURE & UI BUGS
+2163,f-droid,6,False,False,False,FEATURE & UI BUGS
+2164,f-droid,2,False,False,False,FEATURE & UI BUGS
+2165,f-droid,10,False,False,False,FEATURE & UI BUGS
+2166,f-droid,9,False,False,False,FEATURE & UI BUGS
+2167,f-droid,8,False,False,False,FEATURE & UI BUGS
+2168,f-droid,3,False,False,False,FEATURE & UI BUGS
+2169,f-droid,3,False,False,False,FEATURE & UI BUGS
+2170,f-droid,10,False,False,False,FEATURE & UI BUGS
+2171,f-droid,2,False,False,False,FEATURE & UI BUGS
+2172,f-droid,1,False,False,False,FEATURE & UI BUGS
+2173,f-droid,1,False,False,False,FEATURE & UI BUGS
+2174,f-droid,1,False,False,False,FEATURE & UI BUGS
+2175,f-droid,6,False,False,False,FEATURE & UI BUGS
+2176,f-droid,6,False,False,False,FEATURE & UI BUGS
+2177,f-droid,1,False,False,False,FEATURE & UI BUGS
+2178,f-droid,10,False,False,False,FEATURE & UI BUGS
+2179,f-droid,5,False,False,False,FEATURE & UI BUGS
+2180,f-droid,10,False,False,False,FEATURE & UI BUGS
+2181,f-droid,8,False,False,False,FEATURE & UI BUGS
+2182,f-droid,2,False,False,False,FEATURE & UI BUGS
+2183,f-droid,4,False,False,False,FEATURE & UI BUGS
+2184,f-droid,7,False,False,False,FEATURE & UI BUGS
+2185,f-droid,10,False,False,False,FEATURE & UI BUGS
+2186,f-droid,8,False,False,False,FEATURE & UI BUGS
+2187,f-droid,6,True,True,True,FEATURE & UI BUGS
+2188,f-droid,4,False,False,False,FEATURE & UI BUGS
+2189,f-droid,9,False,False,False,FEATURE & UI BUGS
+2190,f-droid,7,False,False,False,FEATURE & UI BUGS
+2191,f-droid,8,False,False,False,FEATURE & UI BUGS
+2192,f-droid,6,False,False,False,FEATURE & UI BUGS
+2193,f-droid,9,False,False,False,FEATURE & UI BUGS
+2194,f-droid,3,False,False,False,FEATURE & UI BUGS
+2195,f-droid,7,False,False,False,FEATURE & UI BUGS
+2196,f-droid,3,False,False,False,FEATURE & UI BUGS
+2197,f-droid,10,False,False,False,FEATURE & UI BUGS
+2198,f-droid,10,False,False,False,FEATURE & UI BUGS
+2199,f-droid,2,False,False,False,FEATURE & UI BUGS
+2200,f-droid,4,False,False,False,FEATURE & UI BUGS
+2201,f-droid,3,False,False,False,FEATURE & UI BUGS
+2202,f-droid,5,False,False,False,FEATURE & UI BUGS
+2203,f-droid,1,False,False,False,FEATURE & UI BUGS
+2204,f-droid,8,False,False,False,FEATURE & UI BUGS
+2205,f-droid,10,False,False,False,FEATURE & UI BUGS
+2206,f-droid,6,False,False,False,FEATURE & UI BUGS
+2207,f-droid,5,False,False,False,FEATURE & UI BUGS
+2208,f-droid,6,False,False,False,FEATURE & UI BUGS
+2209,f-droid,8,False,False,False,FEATURE & UI BUGS
+2210,f-droid,10,False,False,False,FEATURE & UI BUGS
+2211,f-droid,4,False,False,False,FEATURE & UI BUGS
+2212,f-droid,10,False,False,False,FEATURE & UI BUGS
+2213,f-droid,4,False,False,False,FEATURE & UI BUGS
+2214,f-droid,10,False,False,False,FEATURE & UI BUGS
+2215,f-droid,4,False,False,False,FEATURE & UI BUGS
+2216,f-droid,2,False,False,False,FEATURE & UI BUGS
+2217,f-droid,2,False,False,False,FEATURE & UI BUGS
+2218,f-droid,3,False,False,False,FEATURE & UI BUGS
+2219,f-droid,8,False,False,False,FEATURE & UI BUGS
+2220,f-droid,6,False,False,False,FEATURE & UI BUGS
+2221,f-droid,10,False,False,False,FEATURE & UI BUGS
+2222,f-droid,7,False,False,False,FEATURE & UI BUGS
+2223,f-droid,6,False,False,False,FEATURE & UI BUGS
+2224,f-droid,3,False,False,False,FEATURE & UI BUGS
+2225,f-droid,8,False,False,False,FEATURE & UI BUGS
+2226,f-droid,4,False,False,False,FEATURE & UI BUGS
+2227,f-droid,8,False,False,False,FEATURE & UI BUGS
+2228,f-droid,3,False,False,False,FEATURE & UI BUGS
+2229,f-droid,4,False,False,False,FEATURE & UI BUGS
+2230,f-droid,9,False,False,False,FEATURE & UI BUGS
+2231,f-droid,1,False,False,False,FEATURE & UI BUGS
+2232,f-droid,10,False,False,False,FEATURE & UI BUGS
+2233,f-droid,4,False,False,False,FEATURE & UI BUGS
+2234,f-droid,5,False,False,False,FEATURE & UI BUGS
+2235,f-droid,8,False,False,False,FEATURE & UI BUGS
+2236,f-droid,9,False,False,False,FEATURE & UI BUGS
+2237,f-droid,3,False,False,False,FEATURE & UI BUGS
+2238,f-droid,1,False,False,False,FEATURE & UI BUGS
+2239,f-droid,9,False,False,False,FEATURE & UI BUGS
+2240,f-droid,1,False,False,False,FEATURE & UI BUGS
+2241,f-droid,6,False,False,False,FEATURE & UI BUGS
+2242,f-droid,6,False,False,False,FEATURE & UI BUGS
+2243,f-droid,8,False,False,False,FEATURE & UI BUGS
+2244,f-droid,1,False,False,False,FEATURE & UI BUGS
+2245,f-droid,3,False,False,False,FEATURE & UI BUGS
+2246,f-droid,1,False,False,False,FEATURE & UI BUGS
+2247,f-droid,5,False,False,False,FEATURE & UI BUGS
+2248,f-droid,6,False,False,False,FEATURE & UI BUGS
+2249,f-droid,6,False,False,False,FEATURE & UI BUGS
+2250,f-droid,2,False,False,False,FEATURE & UI BUGS
+2251,f-droid,4,False,False,False,FEATURE & UI BUGS
+2252,f-droid,5,False,False,False,FEATURE & UI BUGS
+2253,f-droid,8,False,False,False,FEATURE & UI BUGS
+2254,f-droid,2,False,False,False,FEATURE & UI BUGS
+2255,f-droid,2,False,False,False,FEATURE & UI BUGS
+2256,f-droid,5,False,False,False,FEATURE & UI BUGS
+2257,f-droid,2,False,False,False,FEATURE & UI BUGS
+2258,f-droid,5,False,False,False,FEATURE & UI BUGS
+2259,f-droid,5,False,False,False,FEATURE & UI BUGS
+2260,f-droid,7,False,False,False,FEATURE & UI BUGS
+2261,f-droid,6,False,False,False,FEATURE & UI BUGS
+2262,f-droid,10,False,False,False,FEATURE & UI BUGS
+2263,f-droid,7,False,False,False,FEATURE & UI BUGS
+2264,f-droid,7,False,False,False,FEATURE & UI BUGS
+2265,f-droid,6,False,False,False,FEATURE & UI BUGS
+2266,f-droid,6,False,False,False,FEATURE & UI BUGS
+2267,f-droid,1,False,False,False,FEATURE & UI BUGS
+2268,f-droid,6,False,False,False,FEATURE & UI BUGS
+2269,f-droid,5,False,False,False,FEATURE & UI BUGS
+2270,f-droid,4,False,False,False,FEATURE & UI BUGS
+2271,f-droid,6,False,False,False,FEATURE & UI BUGS
+2272,f-droid,3,False,False,False,FEATURE & UI BUGS
+2273,f-droid,10,False,False,False,FEATURE & UI BUGS
+2274,f-droid,6,False,False,False,FEATURE & UI BUGS
+2275,f-droid,8,True,False,True,FEATURE & UI BUGS
+2276,f-droid,10,False,False,False,FEATURE & UI BUGS
+2277,f-droid,8,False,False,False,FEATURE & UI BUGS
+2278,f-droid,3,False,False,False,FEATURE & UI BUGS
+2279,f-droid,9,False,False,False,FEATURE & UI BUGS
+2280,f-droid,1,False,False,False,FEATURE & UI BUGS
+2281,f-droid,10,False,False,False,FEATURE & UI BUGS
+2282,f-droid,4,False,False,False,FEATURE & UI BUGS
+2283,f-droid,2,False,False,False,FEATURE & UI BUGS
+2284,f-droid,5,False,False,False,FEATURE & UI BUGS
+2285,f-droid,1,False,False,False,FEATURE & UI BUGS
+2286,f-droid,8,False,False,False,FEATURE & UI BUGS
+2287,f-droid,2,False,False,False,FEATURE & UI BUGS
+2288,f-droid,3,False,False,False,FEATURE & UI BUGS
+2289,f-droid,8,False,False,False,FEATURE & UI BUGS
+2290,f-droid,1,False,False,False,FEATURE & UI BUGS
+2291,f-droid,8,False,False,False,FEATURE & UI BUGS
+2292,f-droid,1,False,False,False,FEATURE & UI BUGS
+2293,f-droid,1,False,False,False,FEATURE & UI BUGS
+2294,f-droid,1,False,False,False,FEATURE & UI BUGS
+2295,f-droid,6,False,False,False,FEATURE & UI BUGS
+2296,f-droid,2,False,False,False,FEATURE & UI BUGS
+2297,f-droid,8,False,False,False,FEATURE & UI BUGS
+2298,f-droid,1,False,False,False,FEATURE & UI BUGS
+2299,f-droid,8,False,False,False,FEATURE & UI BUGS
+2300,f-droid,7,False,False,False,FEATURE & UI BUGS
+2301,f-droid,2,False,False,False,FEATURE & UI BUGS
+2302,f-droid,1,False,False,False,FEATURE & UI BUGS
+2303,f-droid,2,False,False,False,FEATURE & UI BUGS
+2304,f-droid,9,False,False,False,FEATURE & UI BUGS
+2305,f-droid,10,False,False,False,FEATURE & UI BUGS
+2306,f-droid,5,False,False,False,FEATURE & UI BUGS
+2307,f-droid,8,False,False,False,FEATURE & UI BUGS
+2308,f-droid,4,False,False,False,FEATURE & UI BUGS
+2309,f-droid,8,False,False,False,FEATURE & UI BUGS
+2310,f-droid,6,False,False,False,FEATURE & UI BUGS
+2311,f-droid,10,False,False,False,FEATURE & UI BUGS
+2312,f-droid,8,False,False,False,FEATURE & UI BUGS
+2313,f-droid,2,False,False,False,FEATURE & UI BUGS
+2314,f-droid,5,False,False,False,FEATURE & UI BUGS
+2315,f-droid,9,False,False,False,FEATURE & UI BUGS
+2316,f-droid,5,False,False,False,FEATURE & UI BUGS
+2317,f-droid,5,False,False,False,FEATURE & UI BUGS
+2318,f-droid,10,False,False,False,FEATURE & UI BUGS
+2319,f-droid,2,False,False,False,FEATURE & UI BUGS
+2320,f-droid,4,False,False,False,FEATURE & UI BUGS
+2321,f-droid,3,False,False,False,FEATURE & UI BUGS
+2322,f-droid,2,False,False,False,FEATURE & UI BUGS
+2323,f-droid,1,False,False,False,FEATURE & UI BUGS
+2324,f-droid,10,False,False,False,FEATURE & UI BUGS
+2325,f-droid,7,False,False,False,FEATURE & UI BUGS
+2326,f-droid,3,False,False,False,FEATURE & UI BUGS
+2327,f-droid,4,False,False,False,FEATURE & UI BUGS
+2328,f-droid,3,False,False,False,FEATURE & UI BUGS
+2329,f-droid,1,False,False,False,FEATURE & UI BUGS
+2330,f-droid,4,False,False,False,FEATURE & UI BUGS
+2331,f-droid,7,False,False,False,FEATURE & UI BUGS
+2332,f-droid,5,False,False,False,FEATURE & UI BUGS
+2333,f-droid,6,False,False,False,FEATURE & UI BUGS
+2334,f-droid,7,False,False,False,FEATURE & UI BUGS
+2335,f-droid,8,False,False,False,FEATURE & UI BUGS
+2336,f-droid,10,False,False,False,FEATURE & UI BUGS
+2337,f-droid,2,False,False,False,FEATURE & UI BUGS
+2338,f-droid,5,False,False,False,FEATURE & UI BUGS
+2339,f-droid,4,False,False,False,FEATURE & UI BUGS
+2340,f-droid,8,False,False,False,FEATURE & UI BUGS
+2341,f-droid,6,False,False,False,FEATURE & UI BUGS
+2342,f-droid,3,False,False,False,FEATURE & UI BUGS
+2343,f-droid,10,False,False,False,FEATURE & UI BUGS
+2344,f-droid,6,False,False,False,FEATURE & UI BUGS
+2345,f-droid,9,False,False,False,FEATURE & UI BUGS
+2346,f-droid,3,True,False,True,FEATURE & UI BUGS
+2347,f-droid,2,False,False,False,FEATURE & UI BUGS
+2348,f-droid,7,True,True,True,FEATURE & UI BUGS
+2349,f-droid,4,False,False,False,FEATURE & UI BUGS
+2350,f-droid,4,True,False,True,FEATURE & UI BUGS
+2351,f-droid,7,True,True,True,FEATURE & UI BUGS
+2352,f-droid,3,False,False,False,FEATURE & UI BUGS
+2353,f-droid,7,False,False,False,FEATURE & UI BUGS
+2354,f-droid,2,False,False,False,FEATURE & UI BUGS
+2355,f-droid,4,False,False,False,FEATURE & UI BUGS
+2356,f-droid,5,False,False,False,FEATURE & UI BUGS
+2357,f-droid,5,False,False,False,FEATURE & UI BUGS
+2358,f-droid,7,True,True,True,FEATURE & UI BUGS
+2359,f-droid,10,False,False,False,FEATURE & UI BUGS
+2360,f-droid,8,False,False,False,FEATURE & UI BUGS
+2361,f-droid,1,False,False,False,FEATURE & UI BUGS
+2362,f-droid,6,False,False,False,FEATURE & UI BUGS
+2363,f-droid,2,False,False,False,FEATURE & UI BUGS
+2364,f-droid,1,False,False,False,FEATURE & UI BUGS
+2365,f-droid,8,False,False,False,FEATURE & UI BUGS
+2366,f-droid,9,False,False,False,FEATURE & UI BUGS
+2367,f-droid,6,False,False,False,FEATURE & UI BUGS
+2368,f-droid,7,False,False,False,FEATURE & UI BUGS
+2369,f-droid,7,False,False,False,FEATURE & UI BUGS
+2370,f-droid,6,False,False,False,FEATURE & UI BUGS
+2371,f-droid,8,False,False,False,FEATURE & UI BUGS
+2372,f-droid,6,False,False,False,FEATURE & UI BUGS
+2373,f-droid,7,False,False,False,FEATURE & UI BUGS
+2374,f-droid,1,False,False,False,FEATURE & UI BUGS
+2375,f-droid,5,False,False,False,FEATURE & UI BUGS
+2376,f-droid,6,False,False,False,FEATURE & UI BUGS
+2377,f-droid,9,False,False,False,FEATURE & UI BUGS
+2378,f-droid,3,False,False,False,FEATURE & UI BUGS
+2379,f-droid,9,False,False,False,FEATURE & UI BUGS
+2380,f-droid,4,False,False,False,FEATURE & UI BUGS
+2381,f-droid,9,False,False,False,FEATURE & UI BUGS
+2382,f-droid,4,False,False,False,FEATURE & UI BUGS
+2383,f-droid,3,False,False,False,FEATURE & UI BUGS
+2384,f-droid,6,False,False,False,FEATURE & UI BUGS
+2385,f-droid,1,False,False,False,FEATURE & UI BUGS
+2386,f-droid,6,False,False,False,FEATURE & UI BUGS
+2387,f-droid,7,False,False,False,FEATURE & UI BUGS
+2388,f-droid,6,False,False,False,FEATURE & UI BUGS
+2389,f-droid,9,False,False,False,FEATURE & UI BUGS
+2390,f-droid,7,True,True,True,FEATURE & UI BUGS
+2391,f-droid,3,False,False,False,FEATURE & UI BUGS
+2392,f-droid,3,False,False,False,FEATURE & UI BUGS
+2393,f-droid,6,False,False,False,FEATURE & UI BUGS
+2394,f-droid,5,False,False,False,FEATURE & UI BUGS
+2395,f-droid,5,False,False,False,FEATURE & UI BUGS
+2396,f-droid,2,False,False,False,FEATURE & UI BUGS
+2397,f-droid,5,False,False,False,FEATURE & UI BUGS
+2398,f-droid,5,True,True,True,FEATURE & UI BUGS
+2399,f-droid,2,True,True,True,FEATURE & UI BUGS
+2400,f-droid,2,False,False,False,FEATURE & UI BUGS
+2401,f-droid,8,True,True,True,FEATURE & UI BUGS
+2402,f-droid,3,False,False,False,FEATURE & UI BUGS
+2403,f-droid,1,True,True,True,FEATURE & UI BUGS
+2404,f-droid,9,False,False,False,FEATURE & UI BUGS
+2405,f-droid,6,False,False,False,FEATURE & UI BUGS
+2406,f-droid,9,False,False,False,FEATURE & UI BUGS
+2407,f-droid,6,False,False,False,FEATURE & UI BUGS
+2408,f-droid,9,False,False,False,FEATURE & UI BUGS
+2409,f-droid,9,False,False,False,FEATURE & UI BUGS
+2410,f-droid,2,False,False,False,FEATURE & UI BUGS
+2411,f-droid,10,False,False,False,FEATURE & UI BUGS
+2412,f-droid,3,False,False,False,FEATURE & UI BUGS
+2413,f-droid,6,False,False,False,FEATURE & UI BUGS
+2414,f-droid,2,True,True,True,FEATURE & UI BUGS
+2415,f-droid,7,False,False,False,FEATURE & UI BUGS
+2416,f-droid,8,False,False,False,FEATURE & UI BUGS
+2417,f-droid,9,True,True,True,FEATURE & UI BUGS
+2418,f-droid,4,False,False,False,FEATURE & UI BUGS
+2419,f-droid,7,False,False,False,FEATURE & UI BUGS
+2420,f-droid,4,False,False,False,FEATURE & UI BUGS
+2421,f-droid,9,False,False,False,FEATURE & UI BUGS
+2422,f-droid,3,False,False,False,FEATURE & UI BUGS
+2423,f-droid,7,False,False,False,FEATURE & UI BUGS
+2424,f-droid,5,False,False,False,FEATURE & UI BUGS
+2425,f-droid,9,False,False,False,FEATURE & UI BUGS
+2426,f-droid,6,False,False,False,FEATURE & UI BUGS
+2427,f-droid,3,False,False,False,FEATURE & UI BUGS
+2428,f-droid,9,False,False,False,FEATURE & UI BUGS
+2429,f-droid,9,False,False,False,FEATURE & UI BUGS
+2430,f-droid,3,False,False,False,FEATURE & UI BUGS
+2431,f-droid,1,False,False,False,FEATURE & UI BUGS
+2432,f-droid,10,False,False,False,FEATURE & UI BUGS
+2433,f-droid,7,False,False,False,FEATURE & UI BUGS
+2434,f-droid,2,False,False,False,FEATURE & UI BUGS
+2435,f-droid,4,False,False,False,FEATURE & UI BUGS
+2436,f-droid,8,False,False,False,FEATURE & UI BUGS
+2437,f-droid,10,False,False,False,FEATURE & UI BUGS
+2438,f-droid,9,False,False,False,FEATURE & UI BUGS
+2439,f-droid,5,False,False,False,FEATURE & UI BUGS
+2440,f-droid,3,False,False,False,FEATURE & UI BUGS
+2441,f-droid,4,True,False,True,FEATURE & UI BUGS
+2442,f-droid,7,False,False,False,FEATURE & UI BUGS
+2443,f-droid,10,False,False,False,FEATURE & UI BUGS
+2444,f-droid,6,True,True,True,FEATURE & UI BUGS
+2445,f-droid,8,False,False,False,FEATURE & UI BUGS
+2446,f-droid,1,False,False,False,FEATURE & UI BUGS
+2447,f-droid,10,False,False,False,FEATURE & UI BUGS
+2448,f-droid,10,False,False,False,FEATURE & UI BUGS
+2449,f-droid,3,False,False,False,FEATURE & UI BUGS
+2450,f-droid,2,True,True,True,FEATURE & UI BUGS
+2451,f-droid,3,False,False,False,FEATURE & UI BUGS
+2452,f-droid,9,False,False,False,FEATURE & UI BUGS
+2453,f-droid,4,True,True,True,FEATURE & UI BUGS
+2454,f-droid,3,False,False,False,FEATURE & UI BUGS
+2455,f-droid,10,True,True,True,FEATURE & UI BUGS
+2456,f-droid,5,False,False,False,FEATURE & UI BUGS
+2457,f-droid,4,False,False,False,FEATURE & UI BUGS
+2458,f-droid,3,False,False,False,FEATURE & UI BUGS
+2459,f-droid,1,False,False,False,FEATURE & UI BUGS
+2460,f-droid,8,False,False,False,FEATURE & UI BUGS
+2461,f-droid,3,False,False,False,FEATURE & UI BUGS
+2462,f-droid,8,False,False,False,FEATURE & UI BUGS
+2463,f-droid,8,False,False,False,FEATURE & UI BUGS
+2464,f-droid,8,False,False,False,FEATURE & UI BUGS
+2465,f-droid,8,True,True,True,FEATURE & UI BUGS
+2466,f-droid,5,True,True,True,FEATURE & UI BUGS
+2467,f-droid,1,True,True,True,FEATURE & UI BUGS
+2468,f-droid,3,False,False,False,FEATURE & UI BUGS
+2469,f-droid,9,False,False,False,FEATURE & UI BUGS
+2470,f-droid,2,False,False,False,FEATURE & UI BUGS
+2471,f-droid,7,False,False,False,FEATURE & UI BUGS
+2472,f-droid,7,True,True,True,FEATURE & UI BUGS
+2473,f-droid,10,False,False,False,FEATURE & UI BUGS
+2474,f-droid,10,True,True,True,FEATURE & UI BUGS
+2475,f-droid,5,False,False,False,FEATURE & UI BUGS
+2476,f-droid,6,False,False,False,FEATURE & UI BUGS
+2477,f-droid,1,False,False,False,FEATURE & UI BUGS
+2478,f-droid,3,False,False,False,FEATURE & UI BUGS
+2479,f-droid,6,False,False,False,FEATURE & UI BUGS
+2480,f-droid,8,False,False,False,FEATURE & UI BUGS
+2481,f-droid,8,False,False,False,FEATURE & UI BUGS
+2482,f-droid,10,False,False,False,FEATURE & UI BUGS
+2483,f-droid,1,True,True,True,FEATURE & UI BUGS
+2484,f-droid,6,False,False,False,FEATURE & UI BUGS
+2485,f-droid,8,False,False,False,FEATURE & UI BUGS
+2486,f-droid,7,False,False,False,FEATURE & UI BUGS
+2487,f-droid,10,False,False,False,FEATURE & UI BUGS
+2488,f-droid,6,False,False,False,FEATURE & UI BUGS
+2489,f-droid,8,False,False,False,FEATURE & UI BUGS
+2490,f-droid,1,False,False,False,FEATURE & UI BUGS
+2491,f-droid,10,False,False,False,FEATURE & UI BUGS
+2492,f-droid,2,False,False,False,FEATURE & UI BUGS
+2493,f-droid,5,False,False,False,FEATURE & UI BUGS
+2494,f-droid,9,True,True,True,FEATURE & UI BUGS
+2495,f-droid,8,False,False,False,FEATURE & UI BUGS
+2496,f-droid,7,False,False,False,FEATURE & UI BUGS
+2497,f-droid,4,True,True,True,FEATURE & UI BUGS
+2498,f-droid,6,False,False,False,FEATURE & UI BUGS
+2499,f-droid,8,False,False,False,FEATURE & UI BUGS
+2500,f-droid,4,False,False,False,FEATURE & UI BUGS
+2501,f-droid,3,False,False,False,FEATURE & UI BUGS
+2502,f-droid,9,True,True,True,FEATURE & UI BUGS
+2503,f-droid,6,False,False,False,FEATURE & UI BUGS
+2504,f-droid,10,False,False,False,FEATURE & UI BUGS
+2505,f-droid,5,False,False,False,FEATURE & UI BUGS
+2506,f-droid,1,False,False,False,FEATURE & UI BUGS
+2507,f-droid,9,False,False,False,FEATURE & UI BUGS
+2508,f-droid,9,False,False,False,FEATURE & UI BUGS
+2509,f-droid,8,False,False,False,FEATURE & UI BUGS
+2510,f-droid,1,False,False,False,FEATURE & UI BUGS
+2511,f-droid,6,False,False,False,FEATURE & UI BUGS
+2512,f-droid,5,False,False,False,FEATURE & UI BUGS
+2513,f-droid,3,False,False,False,FEATURE & UI BUGS
+2514,f-droid,7,False,False,False,FEATURE & UI BUGS
+2515,f-droid,7,False,False,False,FEATURE & UI BUGS
+2516,f-droid,5,False,False,False,FEATURE & UI BUGS
+2517,f-droid,9,False,False,False,FEATURE & UI BUGS
+2518,f-droid,7,False,False,False,FEATURE & UI BUGS
+2519,f-droid,1,False,False,False,FEATURE & UI BUGS
+2520,f-droid,2,False,False,False,FEATURE & UI BUGS
+2521,f-droid,4,False,False,False,FEATURE & UI BUGS
+2522,f-droid,5,False,False,False,FEATURE & UI BUGS
+2523,f-droid,6,False,False,False,FEATURE & UI BUGS
+2524,f-droid,2,False,False,False,FEATURE & UI BUGS
+2525,f-droid,6,False,False,False,FEATURE & UI BUGS
+2526,f-droid,9,False,False,False,FEATURE & UI BUGS
+2527,f-droid,7,True,True,True,FEATURE & UI BUGS
+2528,f-droid,8,False,False,False,FEATURE & UI BUGS
+2529,f-droid,6,False,False,False,FEATURE & UI BUGS
+2530,f-droid,5,False,False,False,FEATURE & UI BUGS
+2531,f-droid,4,True,False,True,FEATURE & UI BUGS
+2532,f-droid,10,True,True,True,FEATURE & UI BUGS
+2533,f-droid,2,False,False,False,FEATURE & UI BUGS
+2534,f-droid,7,False,False,False,FEATURE & UI BUGS
+2535,f-droid,10,True,True,True,FEATURE & UI BUGS
+2536,f-droid,9,False,False,False,FEATURE & UI BUGS
+2537,f-droid,10,True,True,True,FEATURE & UI BUGS
+2538,f-droid,9,False,False,False,FEATURE & UI BUGS
+2539,f-droid,9,False,False,False,FEATURE & UI BUGS
+2540,f-droid,9,False,False,False,FEATURE & UI BUGS
+2541,f-droid,10,False,False,False,FEATURE & UI BUGS
+2542,f-droid,8,False,False,False,FEATURE & UI BUGS
+2543,f-droid,6,False,False,False,FEATURE & UI BUGS
+2544,f-droid,9,False,False,False,FEATURE & UI BUGS
+2545,f-droid,3,False,False,False,FEATURE & UI BUGS
+2546,f-droid,4,False,False,False,FEATURE & UI BUGS
+2547,f-droid,6,False,False,False,FEATURE & UI BUGS
+2548,f-droid,5,False,False,False,FEATURE & UI BUGS
+2549,f-droid,3,False,False,False,FEATURE & UI BUGS
+2550,f-droid,2,False,False,False,FEATURE & UI BUGS
+2551,f-droid,1,False,False,False,FEATURE & UI BUGS
+2552,f-droid,2,False,False,False,FEATURE & UI BUGS
+2553,f-droid,3,False,False,False,FEATURE & UI BUGS
+2554,f-droid,8,False,False,False,FEATURE & UI BUGS
+2555,f-droid,1,True,False,True,FEATURE & UI BUGS
+2556,f-droid,4,False,False,False,FEATURE & UI BUGS
+2557,f-droid,3,False,False,False,FEATURE & UI BUGS
+2558,f-droid,3,False,False,False,FEATURE & UI BUGS
+2559,f-droid,10,False,False,False,FEATURE & UI BUGS
+2560,f-droid,6,True,False,True,FEATURE & UI BUGS
+2561,f-droid,2,False,False,False,FEATURE & UI BUGS
+2562,f-droid,3,False,False,False,FEATURE & UI BUGS
+2563,f-droid,10,False,False,False,FEATURE & UI BUGS
+2564,f-droid,2,False,False,False,FEATURE & UI BUGS
+2565,f-droid,5,True,True,True,FEATURE & UI BUGS
+2566,f-droid,5,False,False,False,FEATURE & UI BUGS
+2567,f-droid,2,False,False,False,FEATURE & UI BUGS
+2568,f-droid,2,False,False,False,FEATURE & UI BUGS
+2569,f-droid,3,True,True,True,FEATURE & UI BUGS
+2570,f-droid,9,False,False,False,FEATURE & UI BUGS
+2571,f-droid,10,False,False,False,FEATURE & UI BUGS
+2572,f-droid,10,False,False,False,FEATURE & UI BUGS
+2573,f-droid,9,False,False,False,FEATURE & UI BUGS
+2574,f-droid,8,False,False,False,FEATURE & UI BUGS
+2575,f-droid,8,False,False,False,FEATURE & UI BUGS
+2576,f-droid,10,False,False,False,FEATURE & UI BUGS
+2577,f-droid,2,False,False,False,FEATURE & UI BUGS
+2578,f-droid,3,False,False,False,FEATURE & UI BUGS
+2579,f-droid,4,False,False,False,FEATURE & UI BUGS
+2580,f-droid,8,False,False,False,FEATURE & UI BUGS
+2581,f-droid,5,False,False,False,FEATURE & UI BUGS
+2582,f-droid,2,False,False,False,FEATURE & UI BUGS
+2583,f-droid,6,False,False,False,FEATURE & UI BUGS
+2584,f-droid,7,False,False,False,FEATURE & UI BUGS
+2585,f-droid,4,False,False,False,FEATURE & UI BUGS
+2586,f-droid,1,True,False,True,FEATURE & UI BUGS
+2587,f-droid,8,False,False,False,FEATURE & UI BUGS
+2588,f-droid,5,False,False,False,FEATURE & UI BUGS
+2589,f-droid,6,False,False,False,FEATURE & UI BUGS
+2590,f-droid,6,False,False,False,FEATURE & UI BUGS
+2591,f-droid,10,False,False,False,FEATURE & UI BUGS
+2592,f-droid,4,False,False,False,FEATURE & UI BUGS
+2593,f-droid,1,False,False,False,FEATURE & UI BUGS
+2594,f-droid,3,False,False,False,FEATURE & UI BUGS
+2595,f-droid,6,False,False,False,FEATURE & UI BUGS
+2596,f-droid,2,False,False,False,FEATURE & UI BUGS
+2597,f-droid,7,False,False,False,FEATURE & UI BUGS
+2598,f-droid,6,False,False,False,FEATURE & UI BUGS
+2599,f-droid,8,False,False,False,FEATURE & UI BUGS
+2600,f-droid,10,False,False,False,FEATURE & UI BUGS
+2601,f-droid,9,False,False,False,FEATURE & UI BUGS
+2602,f-droid,7,False,False,False,FEATURE & UI BUGS
+2603,f-droid,2,False,False,False,FEATURE & UI BUGS
+2604,f-droid,4,True,True,True,FEATURE & UI BUGS
+2605,f-droid,10,False,False,False,FEATURE & UI BUGS
+2606,f-droid,8,False,False,False,FEATURE & UI BUGS
+2607,f-droid,8,False,False,False,FEATURE & UI BUGS
+2608,f-droid,8,False,False,False,FEATURE & UI BUGS
+2609,f-droid,4,False,False,False,FEATURE & UI BUGS
+2610,f-droid,3,False,False,False,FEATURE & UI BUGS
+2611,f-droid,7,False,False,False,FEATURE & UI BUGS
+2612,f-droid,6,False,False,False,FEATURE & UI BUGS
+2613,f-droid,3,False,False,False,FEATURE & UI BUGS
+2614,f-droid,7,False,False,False,FEATURE & UI BUGS
+2615,f-droid,8,False,False,False,FEATURE & UI BUGS
+2616,f-droid,4,False,False,False,FEATURE & UI BUGS
+2617,f-droid,5,False,False,False,FEATURE & UI BUGS
+2618,f-droid,6,False,False,False,FEATURE & UI BUGS
+2619,f-droid,5,False,False,False,FEATURE & UI BUGS
+2620,f-droid,6,False,False,False,FEATURE & UI BUGS
+2621,f-droid,1,False,False,True,FEATURE & UI BUGS
+2622,f-droid,4,False,False,False,FEATURE & UI BUGS
+2623,f-droid,3,True,True,True,FEATURE & UI BUGS
+2624,f-droid,3,True,True,True,FEATURE & UI BUGS
+2625,f-droid,2,False,False,False,FEATURE & UI BUGS
+2626,f-droid,7,False,False,False,FEATURE & UI BUGS
+2627,f-droid,10,False,False,False,FEATURE & UI BUGS
+2628,f-droid,3,False,False,False,FEATURE & UI BUGS
+2629,f-droid,5,False,False,False,FEATURE & UI BUGS
+2630,f-droid,7,False,False,False,FEATURE & UI BUGS
+2631,f-droid,5,False,False,False,FEATURE & UI BUGS
+2632,f-droid,10,False,False,False,FEATURE & UI BUGS
+2633,f-droid,1,False,False,False,FEATURE & UI BUGS
+2634,f-droid,3,False,False,False,FEATURE & UI BUGS
+2635,f-droid,8,False,False,False,FEATURE & UI BUGS
+2636,f-droid,7,False,False,False,FEATURE & UI BUGS
+2637,f-droid,3,False,False,False,FEATURE & UI BUGS
+2638,f-droid,8,False,False,False,FEATURE & UI BUGS
+2639,f-droid,5,False,False,False,FEATURE & UI BUGS
+2640,f-droid,6,False,False,False,FEATURE & UI BUGS
+2641,f-droid,3,False,False,False,FEATURE & UI BUGS
+2642,f-droid,7,False,False,False,FEATURE & UI BUGS
+2643,f-droid,5,False,False,False,FEATURE & UI BUGS
+2644,f-droid,3,False,False,False,FEATURE & UI BUGS
+2645,f-droid,2,False,False,False,FEATURE & UI BUGS
+2646,f-droid,9,False,False,False,FEATURE & UI BUGS
+2647,f-droid,1,False,False,False,FEATURE & UI BUGS
+2648,f-droid,10,False,False,False,FEATURE & UI BUGS
+2649,f-droid,9,False,False,False,FEATURE & UI BUGS
+2650,f-droid,6,True,True,True,FEATURE & UI BUGS
+2651,f-droid,5,False,False,False,FEATURE & UI BUGS
+2652,f-droid,7,False,False,False,FEATURE & UI BUGS
+2653,f-droid,2,False,False,False,FEATURE & UI BUGS
+2654,f-droid,4,False,False,False,FEATURE & UI BUGS
+2655,f-droid,6,False,False,False,FEATURE & UI BUGS
+2656,f-droid,1,False,False,False,FEATURE & UI BUGS
+2657,f-droid,2,False,False,False,FEATURE & UI BUGS
+2658,f-droid,1,False,False,False,FEATURE & UI BUGS
+2659,f-droid,10,False,False,False,FEATURE & UI BUGS
+2660,f-droid,1,False,False,False,FEATURE & UI BUGS
+2661,f-droid,7,False,False,False,FEATURE & UI BUGS
+2662,f-droid,1,False,False,False,FEATURE & UI BUGS
+2663,f-droid,10,False,False,False,FEATURE & UI BUGS
+2664,f-droid,6,False,False,False,FEATURE & UI BUGS
+2665,f-droid,1,True,True,True,FEATURE & UI BUGS
+2666,f-droid,8,False,False,False,FEATURE & UI BUGS
+2667,f-droid,10,False,False,False,FEATURE & UI BUGS
+2668,f-droid,2,False,False,False,FEATURE & UI BUGS
+2669,f-droid,5,False,False,False,FEATURE & UI BUGS
+2670,f-droid,1,False,False,False,FEATURE & UI BUGS
+2671,f-droid,1,False,False,False,FEATURE & UI BUGS
+2672,f-droid,2,False,False,True,FEATURE & UI BUGS
+2673,f-droid,3,False,False,False,FEATURE & UI BUGS
+2674,f-droid,3,False,False,False,FEATURE & UI BUGS
+2675,f-droid,6,False,False,False,FEATURE & UI BUGS
+2676,f-droid,8,False,False,False,FEATURE & UI BUGS
+2677,f-droid,8,False,False,False,FEATURE & UI BUGS
+2678,f-droid,5,False,False,False,FEATURE & UI BUGS
+2679,f-droid,9,False,False,False,FEATURE & UI BUGS
+2680,f-droid,9,False,False,False,FEATURE & UI BUGS
+2681,f-droid,1,False,False,False,FEATURE & UI BUGS
+2682,f-droid,3,False,False,False,FEATURE & UI BUGS
+2683,f-droid,5,False,False,False,FEATURE & UI BUGS
+2684,f-droid,5,False,False,False,FEATURE & UI BUGS
+2685,f-droid,4,False,False,False,FEATURE & UI BUGS
+2686,f-droid,10,False,False,False,FEATURE & UI BUGS
+2687,f-droid,1,False,False,False,FEATURE & UI BUGS
+2688,f-droid,9,False,False,False,FEATURE & UI BUGS
+2689,f-droid,8,False,False,False,FEATURE & UI BUGS
+2690,f-droid,5,False,False,False,FEATURE & UI BUGS
+2691,f-droid,5,False,False,False,FEATURE & UI BUGS
+2692,f-droid,2,True,True,True,FEATURE & UI BUGS
+2693,f-droid,7,False,False,False,FEATURE & UI BUGS
+2694,f-droid,5,False,False,False,FEATURE & UI BUGS
+2695,f-droid,1,False,False,False,FEATURE & UI BUGS
+2696,f-droid,9,False,False,False,FEATURE & UI BUGS
+2697,f-droid,1,False,False,False,FEATURE & UI BUGS
+2698,f-droid,10,False,False,False,FEATURE & UI BUGS
+2699,f-droid,5,False,False,False,FEATURE & UI BUGS
+2700,f-droid,9,False,False,False,FEATURE & UI BUGS
+2701,f-droid,9,False,False,False,FEATURE & UI BUGS
+2702,f-droid,5,False,False,False,FEATURE & UI BUGS
+2703,f-droid,5,False,False,False,FEATURE & UI BUGS
+2704,f-droid,9,False,False,False,FEATURE & UI BUGS
+2705,f-droid,7,False,False,False,FEATURE & UI BUGS
+2706,f-droid,1,False,False,False,FEATURE & UI BUGS
+2707,f-droid,4,False,False,False,FEATURE & UI BUGS
+2708,f-droid,5,False,False,False,FEATURE & UI BUGS
+2709,f-droid,10,False,False,False,FEATURE & UI BUGS
+2710,f-droid,6,False,False,False,FEATURE & UI BUGS
+2711,f-droid,6,False,False,False,FEATURE & UI BUGS
+2712,f-droid,9,False,False,False,FEATURE & UI BUGS
+2713,f-droid,6,False,False,False,FEATURE & UI BUGS
+2714,f-droid,3,False,False,False,FEATURE & UI BUGS
+2715,f-droid,6,False,False,True,FEATURE & UI BUGS
+2716,f-droid,2,False,False,False,FEATURE & UI BUGS
+2717,f-droid,10,False,False,False,FEATURE & UI BUGS
+2718,f-droid,2,False,False,False,FEATURE & UI BUGS
+2719,f-droid,5,False,False,False,FEATURE & UI BUGS
+2720,f-droid,4,False,False,False,FEATURE & UI BUGS
+2721,f-droid,8,False,False,False,FEATURE & UI BUGS
+2722,f-droid,1,False,False,False,FEATURE & UI BUGS
+2723,f-droid,3,False,False,False,FEATURE & UI BUGS
+2724,f-droid,4,False,False,False,FEATURE & UI BUGS
+2725,f-droid,9,False,False,False,FEATURE & UI BUGS
+2726,f-droid,7,False,False,False,FEATURE & UI BUGS
+2727,f-droid,8,False,False,False,FEATURE & UI BUGS
+2728,f-droid,7,False,False,False,FEATURE & UI BUGS
+2729,f-droid,1,False,False,False,FEATURE & UI BUGS
+2730,f-droid,10,False,False,False,FEATURE & UI BUGS
+2731,f-droid,1,False,False,False,FEATURE & UI BUGS
+2732,f-droid,9,False,False,False,FEATURE & UI BUGS
+2733,f-droid,1,False,False,False,FEATURE & UI BUGS
+2734,f-droid,10,False,False,False,FEATURE & UI BUGS
+2735,f-droid,8,False,False,False,FEATURE & UI BUGS
+2736,f-droid,6,False,False,False,FEATURE & UI BUGS
+2737,f-droid,1,False,False,False,FEATURE & UI BUGS
+2738,f-droid,10,False,False,False,FEATURE & UI BUGS
+2739,f-droid,4,False,False,False,FEATURE & UI BUGS
+2740,f-droid,7,True,False,True,FEATURE & UI BUGS
+2741,f-droid,1,False,False,False,FEATURE & UI BUGS
+2742,f-droid,3,False,False,False,FEATURE & UI BUGS
+2743,f-droid,5,False,False,False,FEATURE & UI BUGS
+2744,f-droid,1,False,False,False,FEATURE & UI BUGS
+2745,f-droid,4,False,False,False,FEATURE & UI BUGS
+2746,f-droid,8,False,False,False,FEATURE & UI BUGS
+2747,f-droid,8,False,False,False,FEATURE & UI BUGS
+2748,f-droid,8,True,False,True,FEATURE & UI BUGS
+2749,f-droid,9,False,False,False,FEATURE & UI BUGS
+2750,f-droid,8,True,True,True,FEATURE & UI BUGS
+2751,f-droid,2,False,False,False,FEATURE & UI BUGS
+2752,f-droid,4,True,True,True,FEATURE & UI BUGS
+2753,f-droid,4,False,False,False,FEATURE & UI BUGS
+2754,f-droid,4,False,False,False,FEATURE & UI BUGS
+2755,f-droid,8,False,False,False,FEATURE & UI BUGS
+2756,f-droid,7,False,False,False,FEATURE & UI BUGS
+2757,f-droid,5,False,False,False,FEATURE & UI BUGS
+2758,f-droid,5,False,False,False,FEATURE & UI BUGS
+2759,f-droid,1,False,False,False,FEATURE & UI BUGS
+2760,f-droid,1,False,False,False,FEATURE & UI BUGS
+2761,f-droid,4,False,False,False,FEATURE & UI BUGS
+2762,f-droid,8,False,False,False,FEATURE & UI BUGS
+2763,f-droid,5,True,True,True,FEATURE & UI BUGS
+2764,f-droid,4,False,False,False,FEATURE & UI BUGS
+2765,f-droid,8,False,False,False,FEATURE & UI BUGS
+2766,f-droid,9,False,False,False,FEATURE & UI BUGS
+2767,f-droid,6,False,False,False,FEATURE & UI BUGS
+2768,f-droid,10,False,False,False,FEATURE & UI BUGS
+2769,f-droid,10,False,False,False,FEATURE & UI BUGS
+2770,f-droid,6,False,False,False,FEATURE & UI BUGS
+2771,f-droid,7,False,False,False,FEATURE & UI BUGS
+2772,f-droid,8,False,False,True,FEATURE & UI BUGS
+2773,f-droid,6,False,False,False,FEATURE & UI BUGS
+2774,f-droid,8,False,False,False,FEATURE & UI BUGS
+2775,f-droid,6,False,False,False,FEATURE & UI BUGS
+2776,f-droid,5,False,False,False,FEATURE & UI BUGS
+2777,f-droid,2,False,False,False,FEATURE & UI BUGS
+2778,f-droid,10,False,False,False,FEATURE & UI BUGS
+2779,f-droid,3,False,False,False,FEATURE & UI BUGS
+2780,f-droid,7,False,False,False,FEATURE & UI BUGS
+2781,f-droid,3,False,False,False,FEATURE & UI BUGS
+2782,f-droid,5,False,False,False,FEATURE & UI BUGS
+2783,f-droid,9,False,False,False,FEATURE & UI BUGS
+2784,f-droid,7,False,False,False,FEATURE & UI BUGS
+2785,f-droid,5,False,False,False,FEATURE & UI BUGS
+2786,f-droid,10,False,False,False,FEATURE & UI BUGS
+2787,f-droid,5,False,False,False,FEATURE & UI BUGS
+2788,f-droid,5,False,False,False,FEATURE & UI BUGS
+2789,f-droid,4,False,False,False,FEATURE & UI BUGS
+2790,f-droid,1,False,False,False,FEATURE & UI BUGS
+2791,f-droid,5,False,False,False,FEATURE & UI BUGS
+2792,f-droid,8,False,False,False,FEATURE & UI BUGS
+2793,f-droid,10,False,False,False,FEATURE & UI BUGS
+2794,f-droid,6,False,False,False,FEATURE & UI BUGS
+2795,f-droid,9,False,False,False,FEATURE & UI BUGS
+2796,f-droid,1,False,False,False,FEATURE & UI BUGS
+2797,f-droid,7,False,False,False,FEATURE & UI BUGS
+2798,f-droid,1,False,False,False,FEATURE & UI BUGS
+2799,f-droid,5,False,False,False,FEATURE & UI BUGS
+2800,f-droid,3,False,False,False,FEATURE & UI BUGS
+2801,f-droid,1,False,False,False,FEATURE & UI BUGS
+2802,f-droid,6,True,True,True,FEATURE & UI BUGS
+2803,f-droid,6,False,False,False,FEATURE & UI BUGS
+2804,f-droid,5,False,False,False,FEATURE & UI BUGS
+2805,f-droid,6,False,False,False,FEATURE & UI BUGS
+2806,f-droid,3,True,True,True,FEATURE & UI BUGS
+2807,f-droid,2,False,False,False,FEATURE & UI BUGS
+2808,f-droid,2,False,False,False,FEATURE & UI BUGS
+2809,f-droid,10,False,False,False,FEATURE & UI BUGS
+2810,f-droid,3,False,False,False,FEATURE & UI BUGS
+2811,f-droid,3,False,False,False,FEATURE & UI BUGS
+2812,f-droid,5,False,False,False,FEATURE & UI BUGS
+2813,f-droid,7,False,False,False,FEATURE & UI BUGS
+2814,f-droid,9,False,False,False,FEATURE & UI BUGS
+2815,f-droid,7,False,False,False,FEATURE & UI BUGS
+2816,f-droid,7,False,False,False,FEATURE & UI BUGS
+2817,f-droid,1,False,False,False,FEATURE & UI BUGS
+2818,f-droid,9,False,False,False,FEATURE & UI BUGS
+2819,f-droid,8,False,False,False,FEATURE & UI BUGS
+2820,f-droid,7,False,False,False,FEATURE & UI BUGS
+2821,f-droid,7,False,False,False,FEATURE & UI BUGS
+2822,f-droid,4,False,False,False,FEATURE & UI BUGS
+2823,f-droid,8,False,False,False,FEATURE & UI BUGS
+2824,f-droid,8,False,False,False,FEATURE & UI BUGS
+2825,f-droid,5,False,False,False,FEATURE & UI BUGS
+2826,f-droid,7,False,False,False,FEATURE & UI BUGS
+2827,f-droid,3,False,False,False,FEATURE & UI BUGS
+2828,f-droid,3,False,False,False,FEATURE & UI BUGS
+2829,f-droid,5,False,False,False,FEATURE & UI BUGS
+2830,f-droid,2,False,False,False,FEATURE & UI BUGS
+2831,f-droid,6,True,False,True,FEATURE & UI BUGS
+2832,f-droid,7,False,False,False,FEATURE & UI BUGS
+2833,f-droid,9,False,False,False,FEATURE & UI BUGS
+2834,f-droid,9,False,False,False,FEATURE & UI BUGS
+2835,f-droid,8,False,False,False,FEATURE & UI BUGS
+2836,f-droid,10,False,False,False,FEATURE & UI BUGS
+2837,f-droid,1,False,False,False,FEATURE & UI BUGS
+2838,f-droid,1,False,False,False,FEATURE & UI BUGS
+2839,f-droid,9,False,False,False,FEATURE & UI BUGS
+2840,f-droid,1,True,True,True,FEATURE & UI BUGS

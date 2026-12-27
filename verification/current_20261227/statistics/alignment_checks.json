@@ -1,0 +1,258 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "dataset": "f-droid",
+      "column": "LLAMA_zeroshot",
+      "n": 2841,
+      "path": "02_Zero_Shot/outputs/LLM/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_zeroshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "f-droid",
+      "column": "LLAMA_fewshot",
+      "n": 2841,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_fewshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "f-droid",
+      "column": "LLAMA_fewshot_cot",
+      "n": 2841,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_fewshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "f-droid",
+      "column": "LLAMA_persona_fewshot",
+      "n": 2841,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_persona_fewshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "f-droid",
+      "column": "LLAMA_persona_fewshot_cot",
+      "n": 2841,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_persona_fewshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "f-droid",
+      "column": "LLAMA_persona_zeroshot",
+      "n": 2841,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_persona_zeroshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "f-droid",
+      "column": "LLAMA_persona_zeroshot_cot",
+      "n": 2841,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_persona_zeroshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "f-droid",
+      "column": "LLAMA_zeroshot_cot",
+      "n": 2841,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_zeroshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "f-droid",
+      "column": "PEFT_dora_sparse-ON",
+      "n": 2841,
+      "path": "04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_dora_sparse-ON_f-droid/results/all_folds_predictions.xlsx",
+      "alignment": "unique source row, exact text/gold/prediction"
+    },
+    {
+      "dataset": "f-droid",
+      "column": "PEFT_dora_sparse-OFF",
+      "n": 2841,
+      "path": "04_PEFT/outputs/only Dora/finetune_outputs_dora_sparse-OFF_f-droid/results/all_folds_predictions.xlsx",
+      "alignment": "audited occurrence alignment retained; exact text/gold/prediction multiplicities"
+    },
+    {
+      "dataset": "f-droid",
+      "column": "PEFT_lora_sparse-ON",
+      "n": 2841,
+      "path": "04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_lora_sparse-ON_f-droid/results/all_folds_predictions.xlsx",
+      "alignment": "unique source row, exact text/gold/prediction"
+    },
+    {
+      "dataset": "f-droid",
+      "column": "PEFT_lora_sparse-OFF",
+      "n": 2841,
+      "path": "04_PEFT/outputs/only lora/finetune_outputs_lora_sparse-OFF_f-droid/results/all_folds_predictions.xlsx",
+      "alignment": "audited occurrence alignment retained; exact text/gold/prediction multiplicities"
+    },
+    {
+      "dataset": "clap",
+      "column": "LLAMA_zeroshot",
+      "n": 3000,
+      "path": "02_Zero_Shot/outputs/LLM/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_zeroshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "clap",
+      "column": "LLAMA_fewshot",
+      "n": 3000,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_fewshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "clap",
+      "column": "LLAMA_fewshot_cot",
+      "n": 3000,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_fewshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "clap",
+      "column": "LLAMA_persona_fewshot",
+      "n": 3000,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_persona_fewshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "clap",
+      "column": "LLAMA_persona_fewshot_cot",
+      "n": 3000,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_persona_fewshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "clap",
+      "column": "LLAMA_persona_zeroshot",
+      "n": 3000,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_persona_zeroshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "clap",
+      "column": "LLAMA_persona_zeroshot_cot",
+      "n": 3000,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_persona_zeroshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "clap",
+      "column": "LLAMA_zeroshot_cot",
+      "n": 3000,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_zeroshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "clap",
+      "column": "PEFT_dora_sparse-ON",
+      "n": 3000,
+      "path": "04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_dora_sparse-ON_clap/results/all_folds_predictions.xlsx",
+      "alignment": "unique source row, exact text/gold/prediction"
+    },
+    {
+      "dataset": "clap",
+      "column": "PEFT_dora_sparse-OFF",
+      "n": 3000,
+      "path": "04_PEFT/outputs/only Dora/finetune_outputs_dora_sparse-OFF_clap/results/all_folds_predictions.xlsx",
+      "alignment": "audited occurrence alignment retained; exact text/gold/prediction multiplicities"
+    },
+    {
+      "dataset": "clap",
+      "column": "PEFT_lora_sparse-ON",
+      "n": 3000,
+      "path": "04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_lora_sparse-ON_clap/results/all_folds_predictions.xlsx",
+      "alignment": "unique source row, exact text/gold/prediction"
+    },
+    {
+      "dataset": "clap",
+      "column": "PEFT_lora_sparse-OFF",
+      "n": 3000,
+      "path": "04_PEFT/outputs/only lora/finetune_outputs_lora_sparse-OFF_clap/results/all_folds_predictions.xlsx",
+      "alignment": "audited occurrence alignment retained; exact text/gold/prediction multiplicities"
+    },
+    {
+      "dataset": "pan",
+      "column": "LLAMA_zeroshot",
+      "n": 1390,
+      "path": "02_Zero_Shot/outputs/LLM/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_zeroshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "pan",
+      "column": "LLAMA_fewshot",
+      "n": 1390,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_fewshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "pan",
+      "column": "LLAMA_fewshot_cot",
+      "n": 1390,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_fewshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "pan",
+      "column": "LLAMA_persona_fewshot",
+      "n": 1390,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_persona_fewshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "pan",
+      "column": "LLAMA_persona_fewshot_cot",
+      "n": 1390,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_persona_fewshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "pan",
+      "column": "LLAMA_persona_zeroshot",
+      "n": 1390,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_persona_zeroshot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "pan",
+      "column": "LLAMA_persona_zeroshot_cot",
+      "n": 1390,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_persona_zeroshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "pan",
+      "column": "LLAMA_zeroshot_cot",
+      "n": 1390,
+      "path": "03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_zeroshot_cot.xlsx",
+      "alignment": "source order and exact text/gold/prediction"
+    },
+    {
+      "dataset": "pan",
+      "column": "PEFT_dora_sparse-ON",
+      "n": 1390,
+      "path": "04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_dora_sparse-ON_pan/results/all_folds_predictions.xlsx",
+      "alignment": "unique source row, exact text/gold/prediction"
+    },
+    {
+      "dataset": "pan",
+      "column": "PEFT_dora_sparse-OFF",
+      "n": 1390,
+      "path": "04_PEFT/outputs/only Dora/finetune_outputs_dora_sparse-OFF_pan/results/all_folds_predictions.xlsx",
+      "alignment": "audited occurrence alignment retained; exact text/gold/prediction multiplicities"
+    },
+    {
+      "dataset": "pan",
+      "column": "PEFT_lora_sparse-ON",
+      "n": 1390,
+      "path": "04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_lora_sparse-ON_pan/results/all_folds_predictions.xlsx",
+      "alignment": "unique source row, exact text/gold/prediction"
+    },
+    {
+      "dataset": "pan",
+      "column": "PEFT_lora_sparse-OFF",
+      "n": 1390,
+      "path": "04_PEFT/outputs/only lora/finetune_outputs_lora_sparse-OFF_pan/results/all_folds_predictions.xlsx",
+      "alignment": "audited occurrence alignment retained; exact text/gold/prediction multiplicities"
+    }
+  ],
+  "limitation": "Original Sparse OFF row identity relies on archived occurrence alignment; raw OFF exports do not carry source-row IDs."
+}

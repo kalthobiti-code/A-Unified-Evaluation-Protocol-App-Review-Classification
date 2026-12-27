@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "n": 118,
+  "peft_n": 39,
+  "independent_n": 30,
+  "agreements": 24,
+  "agreement": 0.8,
+  "expected_agreement": 0.22333333333333333,
+  "cohen_kappa": 0.7424892703862661,
+  "double_coded_coverage": 0.2542372881355932,
+  "prediction_controls": [
+    {
+      "dataset": "f-droid",
+      "paradigm": "Zero-Shot",
+      "total_rows": 2841,
+      "total_errors": 870,
+      "qualitative_n": 13
+    },
+    {
+      "dataset": "f-droid",
+      "paradigm": "Prompting",
+      "total_rows": 2841,
+      "total_errors": 1224,
+      "qualitative_n": 14
+    },
+    {
+      "dataset": "f-droid",
+      "paradigm": "PEFT",
+      "total_rows": 2841,
+      "total_errors": 252,
+      "qualitative_n": 4
+    },
+    {
+      "dataset": "clap",
+      "paradigm": "Zero-Shot",
+      "total_rows": 3000,
+      "total_errors": 1764,
+      "qualitative_n": 13
+    },
+    {
+      "dataset": "clap",
+      "paradigm": "Prompting",
+      "total_rows": 3000,
+      "total_errors": 2050,
+      "qualitative_n": 13
+    },
+    {
+      "dataset": "clap",
+      "paradigm": "PEFT",
+      "total_rows": 3000,
+      "total_errors": 355,
+      "qualitative_n": 22
+    },
+    {
+      "dataset": "pan",
+      "paradigm": "Zero-Shot",
+      "total_rows": 1390,
+      "total_errors": 486,
+      "qualitative_n": 13
+    },
+    {
+      "dataset": "pan",
+      "paradigm": "Prompting",
+      "total_rows": 1390,
+      "total_errors": 835,
+      "qualitative_n": 13
+    },
+    {
+      "dataset": "pan",
+      "paradigm": "PEFT",
+      "total_rows": 1390,
+      "total_errors": 290,
+      "qualitative_n": 13
+    }
+  ],
+  "scope": "Final coded sample and supplied prediction evidence. No new coding, sampling, training or semantic saturation verification.",
+  "independent_subset_note": "Eligibility-filtered historical independent subset; not a new random sample of the final118 cases."
+}

@@ -1,0 +1,66 @@
+{
+  "registry": {
+    "albert-base-v2": {
+      "hf_id": "albert-base-v2",
+      "family": "embedding",
+      "style": "mean_pool"
+    },
+    "all-mpnet-base-v2": {
+      "hf_id": "sentence-transformers/all-mpnet-base-v2",
+      "family": "embedding",
+      "style": "sbert"
+    },
+    "bert-base-uncased": {
+      "hf_id": "bert-base-uncased",
+      "family": "embedding",
+      "style": "mean_pool"
+    },
+    "distilbert-base-uncased": {
+      "hf_id": "distilbert-base-uncased",
+      "family": "embedding",
+      "style": "mean_pool"
+    },
+    "minilm": {
+      "hf_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "family": "embedding",
+      "style": "sbert"
+    },
+    "roberta-base": {
+      "hf_id": "roberta-base",
+      "family": "embedding",
+      "style": "mean_pool"
+    },
+    "xlnet-base-cased": {
+      "hf_id": "xlnet-base-cased",
+      "family": "embedding",
+      "style": "mean_pool"
+    },
+    "cross-encoder-deberta": {
+      "hf_id": "cross-encoder/nli-deberta-v3-base",
+      "family": "nli"
+    },
+    "deberta-v3-large": {
+      "hf_id": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+      "family": "nli"
+    },
+    "roberta-large-mnli": {
+      "hf_id": "roberta-large-mnli",
+      "family": "nli"
+    },
+    "bart-large-mnli": {
+      "hf_id": "facebook/bart-large-mnli",
+      "family": "nli"
+    },
+    "meta-llama-3-8b-instruct": {
+      "hf_id": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "family": "llm",
+      "provider": "local"
+    },
+    "gpt-4o": {
+      "hf_id": null,
+      "family": "llm",
+      "provider": "openai"
+    }
+  },
+  "historical_revision_note": "The inference script does not pin immutable HF revisions or a dated GPT-4o snapshot. Identifiers are retained exactly; missing historical revisions cannot be inferred from current provider state."
+}

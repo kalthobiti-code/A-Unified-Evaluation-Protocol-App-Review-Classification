@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "evaluations": 81,
+  "scope": "Stored predictions and metric exports only; no inference/API calls or historical model revision recovery."
+}

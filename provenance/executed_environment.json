@@ -1,0 +1,75 @@
+{
+  "created_utc": "2026-12-20T07:08:00.662343+00:00",
+  "evaluations": 6,
+  "training_folds": 60,
+  "jobs": [
+    {
+      "dataset": "pan",
+      "method": "dora",
+      "sparse_on": true
+    },
+    {
+      "dataset": "pan",
+      "method": "lora",
+      "sparse_on": true
+    },
+    {
+      "dataset": "f-droid",
+      "method": "dora",
+      "sparse_on": true
+    },
+    {
+      "dataset": "f-droid",
+      "method": "lora",
+      "sparse_on": true
+    },
+    {
+      "dataset": "clap",
+      "method": "dora",
+      "sparse_on": true
+    },
+    {
+      "dataset": "clap",
+      "method": "lora",
+      "sparse_on": true
+    }
+  ],
+  "original_archive_md5": "30951a84c7f4f4db4397290620fbe2d3",
+  "original_source_sha256": "835bb56b09833c69485c0133f608dc5c70821e18fc71da1991a28c02872d5fae",
+  "corrected_module_sha256": "41be541391c5ddf89e8139ff715bcc53ab8c5af41d3bfaf1a043cc3672474354",
+  "corrected_engine_sha256": "4d71b77adfd4cb03f17e3c371699583efd49546649a1b341ddc405915bcb9df0",
+  "python": "3.12.3",
+  "versions": {
+    "torch": "2.14.0",
+    "transformers": "5.17.0",
+    "peft": "0.20.0",
+    "accelerate": "1.15.0",
+    "bitsandbytes": "0.51.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0"
+  },
+  "hyperparameters": {
+    "SEED": 42,
+    "USE_4BIT": true,
+    "LORA_R": 8,
+    "LORA_ALPHA": 16,
+    "LORA_DROPOUT": 0.05,
+    "BAND_WIDTH": 32,
+    "N_SPLITS": 10,
+    "VALID_RATIO": 0.1,
+    "MAX_LENGTH": 256,
+    "LEARNING_RATE": 5e-05,
+    "NUM_EPOCHS": 3,
+    "TRAIN_BATCH_SIZE": 4,
+    "EVAL_BATCH_SIZE": 16,
+    "GRAD_ACCUM": 1,
+    "WEIGHT_DECAY": 0.01,
+    "WARMUP_RATIO": 0.1,
+    "EARLY_STOPPING_PATIENCE": 2
+  },
+  "split_policy": "original record-level StratifiedKFold, seed 42; internal stratified 10% validation, then original oversampling",
+  "distinction": "separate corrective Sparse experiment; not the completed grouped-split DoRA sensitivity analysis",
+  "changes": "corrected attention pipeline and precision; model/tokenizer revision pinned; row provenance, activation audit, incremental metrics",
+  "limits": "dense masked implementation; no optimized sparse-kernel speedup claim; current environment recorded; do not attribute differences solely to sparsity without considering implementation changes"
+}

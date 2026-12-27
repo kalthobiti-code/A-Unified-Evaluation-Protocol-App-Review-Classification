@@ -1,0 +1,5 @@
+FILE VERIFY PASS: 1250 files; pinned PEFT engine and attention module.
+CHECK PASS: f-droid, 10 folds, 2841 OOF rows; saved hashes and group separation verified.
+CHECK PASS: clap, 10 folds, 3000 OOF rows; saved hashes and group separation verified.
+CHECK PASS: pan, 10 folds, 1390 OOF rows; saved hashes and group separation verified.
+GROUPED SPLITS PASS: 30 outer folds; group separation and training-only oversampling.

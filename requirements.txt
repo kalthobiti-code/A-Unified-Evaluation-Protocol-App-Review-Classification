@@ -1,35 +1,17 @@
-# Core scientific stack
-numpy
-pandas
-scikit-learn
-openpyxl
-
-# Deep learning
+# Exact versions from the verified Lambda environment. Python 3.12.3; CUDA runtime recorded in provenance.
 torch==2.14.0
 transformers==5.17.0
 peft==0.20.0
 accelerate==1.15.0
-bitsandbytes
-datasets
-
-# Sentence embeddings (Experiment 1 - Embedding models)
-sentence-transformers
-
-# OpenAI GPT-4o (Experiment 1 - LLM, Experiment 2 - Prompting)
-openai
-
-# Statistical analysis
-statsmodels
-scipy
-
-# Resource monitoring
-psutil
-nvidia-ml-py
-
-# Keyword extraction (Experiment 3 - Compound Sparse Attention)
-gensim
-spacy
-# After installing: python -m spacy download en_core_web_sm
-
-# Excel support
-XlsxWriter
+bitsandbytes==0.51.0
+datasets==5.2.0
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+scipy==1.18.1
+openpyxl==3.1.5
+psutil==7.2.2
+nvidia-ml-py==13.620.70
+safetensors==0.8.0
+tokenizers==0.23.3
+huggingface-hub==1.33.0

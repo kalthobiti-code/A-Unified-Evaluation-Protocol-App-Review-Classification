@@ -1,0 +1,17 @@
+{
+  "train": {
+    "n": 1948,
+    "keyword_matched": 58,
+    "native_fallback": 1890
+  },
+  "validation": {
+    "n": 126,
+    "keyword_matched": 8,
+    "native_fallback": 118
+  },
+  "test": {
+    "n": 139,
+    "keyword_matched": 5,
+    "native_fallback": 134
+  }
+}

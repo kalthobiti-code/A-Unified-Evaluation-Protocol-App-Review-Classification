@@ -1,0 +1,236 @@
+[
+  {
+    "dataset": "clap",
+    "cosine": 0.9157679080963135,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      1290
+    ],
+    "rows_b_zero_based": [
+      1310
+    ],
+    "text_a": "it sucked on galaxy phone tester pack sucks and i cant even use it any more.",
+    "text_b": "it sucked on galaxy phone texter pack sucks and i cant even use it any more."
+  },
+  {
+    "dataset": "clap",
+    "cosine": 0.9180704951286316,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      2118
+    ],
+    "rows_b_zero_based": [
+      2202
+    ],
+    "text_a": "please fix the bug please fix the bug",
+    "text_b": "bug please fix the bugs"
+  },
+  {
+    "dataset": "clap",
+    "cosine": 0.9557387232780457,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      2555
+    ],
+    "rows_b_zero_based": [
+      2556
+    ],
+    "text_a": "great  despite some bugs it has all functionality you need. you ll never miss an alarm again. i would ask for some extra features such as : nap alarms should be editable as nap  not just as absolute and. a system option could control if dismissed nap alarms are deleted automatically. note that nap alarms are usually not regular alarms and  so not due to reuse.   steger creating some alarms out does not update home screen. developer  attention to tix minor bug.",
+    "text_b": "some bugs it has all functionality you need. you ll never miss an alarm again. i would ask for some extra features such as : nap alarms should be editable as nap  not just as absolute and. a system option could control if dismissed nap alarms are deleted automatically. note that nap alarms are usually not regular alarms and  so not due to reuse.   strangely  creating some alarms  does not update home screen. developer  attention to this minor bugs"
+  },
+  {
+    "dataset": "clap",
+    "cosine": 0.9792289137840271,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      2629
+    ],
+    "rows_b_zero_based": [
+      2630
+    ],
+    "text_a": "nice features with some ugly creepers some of the art well technically improved is very ugly.  call me shallow  i want to watch pretty pictures.  some of the sounds like the tat spin are grating.  thankfully the expanding wilds are randomly unlocked frequently for those who are seasoned veteran time wasters. otherwise  the slots themes are varied  facebook  and i like the auto spin.  lack of cute  jackpot and faster losses make this my less played app.",
+    "text_b": "nice features with some ugly creepers some of the art while technically improved is very ugly.  call me shallow  i want to watch pretty pictures.  some of the sounds like the tat spin are grating.  thankfully the expanding wilds are randomly unlocked frequently for those who are not seasoned veteran time wasters. otherwise  the slots themes are varied  facebook  and i like the auto spin.  lack of cute  jackpot and faster losses make this my less played app."
+  },
+  {
+    "dataset": "clap",
+    "cosine": 0.9094827771186829,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      2763
+    ],
+    "rows_b_zero_based": [
+      2872
+    ],
+    "text_a": "lack of common sense you gave away go launcher prime free for 24h back in december 2013. you said it is free  but now all features disappeared and i am prompted to buy it again.  what happens?",
+    "text_b": "poor support and lack of common sense you gave away go launcher prime free for 24h back in december 2013. you said it is free  but now all features disappeared and i am prompted to buy it again since latest update.  what happens?"
+  },
+  {
+    "dataset": "clap",
+    "cosine": 0.9691846370697021,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      2776
+    ],
+    "rows_b_zero_based": [
+      2777
+    ],
+    "text_a": "not user friendly not user friendly anymore i really miss being able to swipe over to my notifications from my timeline can you please restore this feature also tweet button > tweet bar the  i also have a constant unread bubble on my notification timeline  button with 1 unread even though i have clearly read all my notifications. can you change it back to when it worked and flowed  twitter? don't ruin what you had its even worse with ever update -_- what happened twitter",
+    "text_b": "not user friendly not user friendly anymore i really miss being able to swipe over to my notifications from my timeline can you please restore this feature also tweet button > tweet bar the  i also have a constant unread bubble on my notification timeline  button with 1 unread even though i have clearly read all my notifications. can you change it back to when it worked and flowed  twitter? don't ruin what you had its even worse with ever update -_- what happened twitter  i have been forced to rollback 5.0.4"
+  },
+  {
+    "dataset": "f-droid",
+    "cosine": 0.985375702381134,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      1237
+    ],
+    "rows_b_zero_based": [
+      1317
+    ],
+    "text_a": "Could you please add the option for Color font_Ñ_ Please add the direct option to color font (ex. &lt; font color=\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" size=\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" &gt;Word &lt; /font &gt;) it'll help us directly to change font color. Otherwise app was good however it's RAM usage is little bit large but it's worth it. I LOVE WP Thanks!",
+    "text_b": "Could you please add the option for Color font_ Please add the direct option to color font (ex. &lt; font color=\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" size=\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" &gt;Word &lt; /font &gt;) it'll help us directly to change font color. Otherwise app was good however it's RAM usage is little bit large but it's worth it. I LOVE WP Thanks!"
+  },
+  {
+    "dataset": "f-droid",
+    "cosine": 0.9950729608535767,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      1265
+    ],
+    "rows_b_zero_based": [
+      1327
+    ],
+    "text_a": "Could you please add the option for Color font_Ñ_ Please add the direct option to color font (ex. &lt; font color=\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" size=\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" &gt;Word &lt; /font &gt;) it'll help us directly to change font color. Thanks!",
+    "text_b": "Could you please add the option for Color font_ Please add the direct option to color font (ex. &lt; font color=\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" size=\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" &gt;Word &lt; /font &gt;) it'll help us directly to change font color. Thanks!"
+  },
+  {
+    "dataset": "f-droid",
+    "cosine": 0.9619511365890503,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      1524
+    ],
+    "rows_b_zero_based": [
+      2672
+    ],
+    "text_a": "It's cool Still needs improvement tho. A bit of lag when locking the phone  it takes a couple of seconds to responde even with the \"\"\"\"no delay\"\"\"\" option. Plus I like the sound when the phone locks and with this app that won't happen. NEEDS PASSWORD. I don't like keeping the secure pattern of Android because it's like having two lock screens and that's just not the point. Other than that it is a great app! Lol.",
+    "text_b": " It's cool Still needs improvement tho. A bit of lag when locking the phone  it takes a couple of seconds to responde even with the \\\\\"\"\"\"\"no delay\"\"\"\"\"\"\"\" option. Plus I like the sound when the phone locks and with this app that won't happen. NEEDS PASSWORD. I don't like keeping the secure pattern of Android because it's like having two lock screens and that's just not the point. Other than that it is a great app! Lol.\""
+  },
+  {
+    "dataset": "f-droid",
+    "cosine": 0.9090241193771362,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      1881
+    ],
+    "rows_b_zero_based": [
+      2772
+    ],
+    "text_a": "Great simple calendar widget Please add ability to change \"\"\"\"shading\"\"\"\" of day headers. They are set to default gray  and lack contrast no matter what color background",
+    "text_b": " Great simple calendar widget Please add ability to change \\\\\"\"\"\"\"shading\"\"\"\"\"\"\"\" of day headers. They are set to default gray  and lack contrast no matter what color background\""
+  },
+  {
+    "dataset": "f-droid",
+    "cosine": 0.9866132736206055,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      2621
+    ],
+    "rows_b_zero_based": [
+      2715
+    ],
+    "text_a": "It's great.. but It would be better of there would be an option to start the app on boot cuz once I reboot into my OS... it takes about a minute or 2 for ac display to start up again. otherwise... no issues _??_??__",
+    "text_b": "It's great.. but It would be better if there would be an option to start the app on boot cuz once I reboot into my OS... it takes about a minute or 2 for ac display to start up again. otherwise... no issues _??_??__"
+  },
+  {
+    "dataset": "pan",
+    "cosine": 0.9291114807128906,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      173
+    ],
+    "rows_b_zero_based": [
+      367
+    ],
+    "text_a": "Please fix the bugs!!",
+    "text_b": "Please fix the bugs!"
+  },
+  {
+    "dataset": "pan",
+    "cosine": 0.9351226091384888,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      313
+    ],
+    "rows_b_zero_based": [
+      951
+    ],
+    "text_a": "The only problem is I spend too much time on it!!!",
+    "text_b": "The only problem is I spend too much time on it."
+  },
+  {
+    "dataset": "pan",
+    "cosine": 0.9253780841827393,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      549
+    ],
+    "rows_b_zero_based": [
+      983
+    ],
+    "text_a": "I highly recommend this app!",
+    "text_b": "Highly recommend this app!"
+  },
+  {
+    "dataset": "pan",
+    "cosine": 0.9008371233940125,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      552
+    ],
+    "rows_b_zero_based": [
+      1125
+    ],
+    "text_a": "What did we do before Pinterest!?",
+    "text_b": "What did we do before Pinterest?"
+  },
+  {
+    "dataset": "pan",
+    "cosine": 0.9390661120414734,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      560
+    ],
+    "rows_b_zero_based": [
+      983
+    ],
+    "text_a": "Highly recommend this app.",
+    "text_b": "Highly recommend this app!"
+  },
+  {
+    "dataset": "pan",
+    "cosine": 0.9150139689445496,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      1068
+    ],
+    "rows_b_zero_based": [
+      1150
+    ],
+    "text_a": "Highly recommend it!",
+    "text_b": "I highly recommend it!"
+  },
+  {
+    "dataset": "pan",
+    "cosine": 0.9194391369819641,
+    "cross_fold": true,
+    "rows_a_zero_based": [
+      1116
+    ],
+    "rows_b_zero_based": [
+      1125
+    ],
+    "text_a": "What did we do before Pinterest?!?",
+    "text_b": "What did we do before Pinterest?"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "dataset": "pan",
+  "method": "lora",
+  "fold": 1,
+  "n": 139,
+  "checkpoint": "/home/ubuntu/uep-sparse-six/jobs/pan_lora_sparse_ON/corrected_sparse_finetune_outputs_lora_sparse-ON_pan/models/fold1_lora/checkpoint-1464",
+  "checkpoint_sha256": "ba1fa1f30437be4e8fc0045d25a1c6513b70142035bfd18a3b8a1e837181f24f",
+  "stored_predictions_sha256": "a1f63dc3d062d4f323b42c3f2f48d3eaa2347e7089da372201285c1ba0322e7a",
+  "saved_adapter_and_head_loaded_exactly": true,
+  "predictions_different": 0,
+  "predictions_identical": true,
+  "mismatch_source_rows": [],
+  "metrics": {
+    "test_loss": 1.4326927661895752,
+    "test_model_preparation_time": 0.0273,
+    "test_accuracy": 0.7410071942446043,
+    "test_precision_macro": 0.7484138914585261,
+    "test_recall_macro": 0.6855442176870747,
+    "test_f1_macro": 0.7108550203026947,
+    "test_precision_weighted": 0.7408324958904292,
+    "test_recall_weighted": 0.7410071942446043,
+    "test_f1_weighted": 0.7369536264675965,
+    "test_runtime": 1.9542,
+    "test_samples_per_second": 71.13,
+    "test_steps_per_second": 4.606
+  },
+  "scope": "Saved-checkpoint inference only; no training and no claim of multi-seed robustness."
+}

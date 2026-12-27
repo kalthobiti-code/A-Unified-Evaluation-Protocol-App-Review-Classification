@@ -1,0 +1,13 @@
+dataset,model,series,configuration,macro_f1,score_aggregation
+F-Droid,Meta-Llama-3-8B-Instruct,Instruction-only Zero-Shot,Instruction-only,0.6186,Full dataset
+F-Droid,Meta-Llama-3-8B-Instruct,Selected Few-Shot prompting,Few-Shot,0.5679,Full dataset
+F-Droid,Meta-Llama-3-8B-Instruct,Best observed prompting,Persona+FS,0.6219,Full dataset
+F-Droid,Meta-Llama-3-8B-Instruct,Best observed PEFT,DoRA + Sparse OFF,0.9149,Mean of ten folds
+CLAP,Meta-Llama-3-8B-Instruct,Instruction-only Zero-Shot,Instruction-only,0.3994,Full dataset
+CLAP,Meta-Llama-3-8B-Instruct,Selected Few-Shot prompting,Few-Shot,0.3187,Full dataset
+CLAP,Meta-Llama-3-8B-Instruct,Best observed prompting,Persona+CoT+FS,0.6724,Full dataset
+CLAP,Meta-Llama-3-8B-Instruct,Best observed PEFT,LoRA + Sparse OFF,0.8355,Mean of ten folds
+Pan,Meta-Llama-3-8B-Instruct,Instruction-only Zero-Shot,Instruction-only,0.5268,Full dataset
+Pan,Meta-Llama-3-8B-Instruct,Selected Few-Shot prompting,Few-Shot,0.3676,Full dataset
+Pan,Meta-Llama-3-8B-Instruct,Best observed prompting,CoT+FS,0.6564,Full dataset
+Pan,Meta-Llama-3-8B-Instruct,Best observed PEFT,LoRA + Sparse OFF,0.7663,Mean of ten folds

@@ -1,0 +1,183 @@
+{
+  "data": {
+    "id": "10.5281/zenodo.24129407",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.5281/zenodo.24129407",
+      "prefix": "10.5281",
+      "suffix": "zenodo.24129407",
+      "identifiers": [
+        {
+          "identifier": "oai:zenodo.org:24129407",
+          "identifierType": "oai"
+        }
+      ],
+      "alternateIdentifiers": [
+        {
+          "alternateIdentifierType": "oai",
+          "alternateIdentifier": "oai:zenodo.org:24129407"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Althabaiti, khalid",
+          "nameType": "Personal",
+          "givenName": "khalid",
+          "familyName": "Althabaiti",
+          "nameIdentifiers": [],
+          "affiliation": []
+        },
+        {
+          "name": "Al-Hashimi, Hussein Ali Abdullah",
+          "nameType": "Personal",
+          "givenName": "Hussein Ali Abdullah",
+          "familyName": "Al-Hashimi",
+          "nameIdentifiers": [],
+          "affiliation": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "Replication Package: A Unified Evaluation Protocol for Cross-Paradigm Mobile App Review Classification"
+        }
+      ],
+      "publisher": "Zenodo",
+      "container": {},
+      "publicationYear": 2026,
+      "subjects": [
+        {
+          "subject": "App Review Classification"
+        },
+        {
+          "subject": "Zero-Shot Learning"
+        },
+        {
+          "subject": "Prompting"
+        },
+        {
+          "subject": "Parameter-Efficient Fine-Tuning"
+        },
+        {
+          "subject": "PEFT"
+        },
+        {
+          "subject": "Large Language Models"
+        },
+        {
+          "subject": "Reproducibility"
+        }
+      ],
+      "contributors": [],
+      "dates": [
+        {
+          "date": "2026-11-11",
+          "dateType": "Issued"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "COMP",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "SoftwareSourceCode",
+        "resourceType": "",
+        "resourceTypeGeneral": "Software"
+      },
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.22936965",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": "1.0.3",
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "This replication package contains the datasets, experimental code, outputs, prompt materials, PEFT configurations, reproducibility rerun materials, and analysis files associated with the study \u201cA Unified Evaluation Protocol for Cross-Paradigm Mobile App Review Classification.\u201d The study evaluates Zero-Shot, Prompting, and Parameter-Efficient Fine-Tuning (PEFT) approaches across the F-Droid, CLAP, and Pan app-review datasets under a unified evaluation protocol. The package is provided to support transparency, reproducibility, and independent verification of the reported experiments and analyses",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTI4MS9aRU5PRE8uMjQxMjk0MDc8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkFsdGhhYmFpdGksIGtoYWxpZDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+a2hhbGlkPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkFsdGhhYmFpdGk8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+QWwtSGFzaGltaSwgSHVzc2VpbiBBbGkgQWJkdWxsYWg8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkh1c3NlaW4gQWxpIEFiZHVsbGFoPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkFsLUhhc2hpbWk8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPlJlcGxpY2F0aW9uIFBhY2thZ2U6IEEgVW5pZmllZCBFdmFsdWF0aW9uIFByb3RvY29sIGZvciBDcm9zcy1QYXJhZGlnbSBNb2JpbGUgQXBwIFJldmlldyBDbGFzc2lmaWNhdGlvbjwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5aZW5vZG88L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjY8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlNvZnR3YXJlIi8+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Q+QXBwIFJldmlldyBDbGFzc2lmaWNhdGlvbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0Plplcm8tU2hvdCBMZWFybmluZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0PlByb21wdGluZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0PlBhcmFtZXRlci1FZmZpY2llbnQgRmluZS1UdW5pbmc8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5QRUZUPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+TGFyZ2UgTGFuZ3VhZ2UgTW9kZWxzPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+UmVwcm9kdWNpYmlsaXR5PC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9Iklzc3VlZCI+MjAyNi0xMS0xMTwvZGF0ZT4KICA8L2RhdGVzPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJvYWkiPm9haTp6ZW5vZG8ub3JnOjI0MTI5NDA3PC9hbHRlcm5hdGVJZGVudGlmaWVyPgogIDwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1ZlcnNpb25PZiI+MTAuNTI4MS96ZW5vZG8uMjI5MzY5NjU8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDxzaXplcy8+CiAgPGZvcm1hdHMvPgogIDx2ZXJzaW9uPjEuMC4zPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvbGVnYWxjb2RlIiByaWdodHNJZGVudGlmaWVyPSJjYy1ieS00LjAiIHJpZ2h0c0lkZW50aWZpZXJTY2hlbWU9IlNQRFgiIHNjaGVtZVVSST0iaHR0cHM6Ly9zcGR4Lm9yZy9saWNlbnNlcy8iPkNyZWF0aXZlIENvbW1vbnMgQXR0cmlidXRpb24gNC4wIEludGVybmF0aW9uYWw8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5UaGlzIHJlcGxpY2F0aW9uIHBhY2thZ2UgY29udGFpbnMgdGhlIGRhdGFzZXRzLCBleHBlcmltZW50YWwgY29kZSwgb3V0cHV0cywgcHJvbXB0IG1hdGVyaWFscywgUEVGVCBjb25maWd1cmF0aW9ucywgcmVwcm9kdWNpYmlsaXR5IHJlcnVuIG1hdGVyaWFscywgYW5kIGFuYWx5c2lzIGZpbGVzIGFzc29jaWF0ZWQgd2l0aCB0aGUgc3R1ZHkg4oCcQSBVbmlmaWVkIEV2YWx1YXRpb24gUHJvdG9jb2wgZm9yIENyb3NzLVBhcmFkaWdtIE1vYmlsZSBBcHAgUmV2aWV3IENsYXNzaWZpY2F0aW9uLuKAnSBUaGUgc3R1ZHkgZXZhbHVhdGVzIFplcm8tU2hvdCwgUHJvbXB0aW5nLCBhbmQgUGFyYW1ldGVyLUVmZmljaWVudCBGaW5lLVR1bmluZyAoUEVGVCkgYXBwcm9hY2hlcyBhY3Jvc3MgdGhlIEYtRHJvaWQsIENMQVAsIGFuZCBQYW4gYXBwLXJldmlldyBkYXRhc2V0cyB1bmRlciBhIHVuaWZpZWQgZXZhbHVhdGlvbiBwcm90b2NvbC4gVGhlIHBhY2thZ2UgaXMgcHJvdmlkZWQgdG8gc3VwcG9ydCB0cmFuc3BhcmVuY3ksIHJlcHJvZHVjaWJpbGl0eSwgYW5kIGluZGVwZW5kZW50IHZlcmlmaWNhdGlvbiBvZiB0aGUgcmVwb3J0ZWQgZXhwZXJpbWVudHMgYW5kIGFuYWx5c2VzPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4K",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.24129407",
+      "contentUrl": null,
+      "metadataVersion": 0,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "api",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 0,
+      "viewsOverTime": [],
+      "downloadCount": 0,
+      "downloadsOverTime": [],
+      "referenceCount": 0,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 1,
+      "created": "2026-11-11T08:43:44.000Z",
+      "registered": "2026-11-11T08:43:44.000Z",
+      "published": "2026",
+      "updated": "2026-11-11T08:43:44.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "cern.zenodo",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "cern",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.5281/zenodo.24129407",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": [
+          {
+            "id": "10.5281/zenodo.22936965",
+            "type": "dois"
+          }
+        ]
+      }
+    }
+  }
+}

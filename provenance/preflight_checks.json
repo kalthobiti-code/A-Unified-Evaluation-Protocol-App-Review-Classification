@@ -1,0 +1,242 @@
+[
+  {
+    "dataset": "pan",
+    "fold": 1,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 1952,
+    "validation": 126,
+    "test": 139
+  },
+  {
+    "dataset": "pan",
+    "fold": 2,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 1952,
+    "validation": 126,
+    "test": 139
+  },
+  {
+    "dataset": "pan",
+    "fold": 3,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 1948,
+    "validation": 126,
+    "test": 139
+  },
+  {
+    "dataset": "pan",
+    "fold": 4,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 1948,
+    "validation": 126,
+    "test": 139
+  },
+  {
+    "dataset": "pan",
+    "fold": 5,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 1948,
+    "validation": 126,
+    "test": 139
+  },
+  {
+    "dataset": "pan",
+    "fold": 6,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 1952,
+    "validation": 126,
+    "test": 139
+  },
+  {
+    "dataset": "pan",
+    "fold": 7,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 1952,
+    "validation": 126,
+    "test": 139
+  },
+  {
+    "dataset": "pan",
+    "fold": 8,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 1952,
+    "validation": 126,
+    "test": 139
+  },
+  {
+    "dataset": "pan",
+    "fold": 9,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 1952,
+    "validation": 126,
+    "test": 139
+  },
+  {
+    "dataset": "pan",
+    "fold": 10,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 1952,
+    "validation": 126,
+    "test": 139
+  },
+  {
+    "dataset": "f-droid",
+    "fold": 1,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 2654,
+    "validation": 256,
+    "test": 285
+  },
+  {
+    "dataset": "f-droid",
+    "fold": 2,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 2656,
+    "validation": 256,
+    "test": 284
+  },
+  {
+    "dataset": "f-droid",
+    "fold": 3,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 2654,
+    "validation": 256,
+    "test": 284
+  },
+  {
+    "dataset": "f-droid",
+    "fold": 4,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 2654,
+    "validation": 256,
+    "test": 284
+  },
+  {
+    "dataset": "f-droid",
+    "fold": 5,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 2654,
+    "validation": 256,
+    "test": 284
+  },
+  {
+    "dataset": "f-droid",
+    "fold": 6,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 2654,
+    "validation": 256,
+    "test": 284
+  },
+  {
+    "dataset": "f-droid",
+    "fold": 7,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 2654,
+    "validation": 256,
+    "test": 284
+  },
+  {
+    "dataset": "f-droid",
+    "fold": 8,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 2654,
+    "validation": 256,
+    "test": 284
+  },
+  {
+    "dataset": "f-droid",
+    "fold": 9,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 2654,
+    "validation": 256,
+    "test": 284
+  },
+  {
+    "dataset": "f-droid",
+    "fold": 10,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 2654,
+    "validation": 256,
+    "test": 284
+  },
+  {
+    "dataset": "clap",
+    "fold": 1,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 8533,
+    "validation": 270,
+    "test": 300
+  },
+  {
+    "dataset": "clap",
+    "fold": 2,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 8533,
+    "validation": 270,
+    "test": 300
+  },
+  {
+    "dataset": "clap",
+    "fold": 3,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 8533,
+    "validation": 270,
+    "test": 300
+  },
+  {
+    "dataset": "clap",
+    "fold": 4,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 8533,
+    "validation": 270,
+    "test": 300
+  },
+  {
+    "dataset": "clap",
+    "fold": 5,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 8533,
+    "validation": 270,
+    "test": 300
+  },
+  {
+    "dataset": "clap",
+    "fold": 6,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 8540,
+    "validation": 270,
+    "test": 300
+  },
+  {
+    "dataset": "clap",
+    "fold": 7,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 8540,
+    "validation": 270,
+    "test": 300
+  },
+  {
+    "dataset": "clap",
+    "fold": 8,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 8540,
+    "validation": 270,
+    "test": 300
+  },
+  {
+    "dataset": "clap",
+    "fold": 9,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 8540,
+    "validation": 270,
+    "test": 300
+  },
+  {
+    "dataset": "clap",
+    "fold": 10,
+    "test_alignment_with_archived_rows": true,
+    "train_after_oversampling": 8540,
+    "validation": 270,
+    "test": 300
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "method": "lora",
+  "dataset": "pan",
+  "fold": 1,
+  "n": 139,
+  "predictions_different": 0,
+  "metrics": {
+    "test_loss": 1.4326927661895752,
+    "test_model_preparation_time": 0.0271,
+    "test_accuracy": 0.7410071942446043,
+    "test_precision_macro": 0.7484138914585261,
+    "test_recall_macro": 0.6855442176870747,
+    "test_f1_macro": 0.7108550203026947,
+    "test_precision_weighted": 0.7408324958904292,
+    "test_recall_weighted": 0.7410071942446043,
+    "test_f1_weighted": 0.7369536264675965,
+    "test_runtime": 1.9353,
+    "test_samples_per_second": 71.823,
+    "test_steps_per_second": 4.65
+  },
+  "scope": "Packaged representative research checkpoint inference; no retraining."
+}

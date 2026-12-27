@@ -1,0 +1,19 @@
+test_causal_local_and_global_constraints (__main__.MaskTests.test_causal_local_and_global_constraints) ... ok
+test_invalid_metadata_fails (__main__.MaskTests.test_invalid_metadata_fails) ... ok
+test_no_keyword_fallback_is_full_causal (__main__.MaskTests.test_no_keyword_fallback_is_full_causal) ... ok
+test_padding_and_left_position_mapping (__main__.MaskTests.test_padding_and_left_position_mapping) ... ok
+test_actual_attention_probabilities_and_backward (__main__.PipelineTests.test_actual_attention_probabilities_and_backward) ... ok
+test_bf16_mask_and_model_precision (__main__.PipelineTests.test_bf16_mask_and_model_precision) ... [transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+ok
+test_metadata_and_raw_text_handling (__main__.PipelineTests.test_metadata_and_raw_text_handling) ... ok
+test_mixed_batch_fallback_matches_native (__main__.PipelineTests.test_mixed_batch_fallback_matches_native) ... ok
+test_trainer_eval_unlabelled_predict_and_dora_step (__main__.PipelineTests.test_trainer_eval_unlabelled_predict_and_dora_step) ... [transformers] The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'eos_token_id': None, 'bos_token_id': None}.
+ok
+test_whole_batch_fallback_matches_native_logits (__main__.PipelineTests.test_whole_batch_fallback_matches_native_logits) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.411s
+
+OK
+{'train_runtime': '0.0123', 'train_samples_per_second': '162.8', 'train_steps_per_second': '81.39', 'train_loss': '0.6454', 'epoch': '1'}
+{'eval_loss': '0.6442', 'eval_runtime': '0.0056', 'eval_samples_per_second': '359', 'eval_steps_per_second': '179.5', 'epoch': '1'}

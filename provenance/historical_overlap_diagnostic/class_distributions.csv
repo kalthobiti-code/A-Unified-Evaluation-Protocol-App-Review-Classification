@@ -1,0 +1,154 @@
+dataset,scope,subset,label,n,proportion
+f-droid,exact_outer,all,CRASHES,1202,0.4230904611052446
+f-droid,exact_outer,all,FEATURE & UI BUGS,1639,0.5769095388947554
+f-droid,exact_outer,overlap,CRASHES,45,0.24324324324324326
+f-droid,exact_outer,overlap,FEATURE & UI BUGS,140,0.7567567567567568
+f-droid,exact_outer,nonoverlap,CRASHES,1157,0.43561746987951805
+f-droid,exact_outer,nonoverlap,FEATURE & UI BUGS,1499,0.5643825301204819
+f-droid,exact_gradient,all,CRASHES,1202,0.4230904611052446
+f-droid,exact_gradient,all,FEATURE & UI BUGS,1639,0.5769095388947554
+f-droid,exact_gradient,overlap,CRASHES,42,0.25301204819277107
+f-droid,exact_gradient,overlap,FEATURE & UI BUGS,124,0.7469879518072289
+f-droid,exact_gradient,nonoverlap,CRASHES,1160,0.4336448598130841
+f-droid,exact_gradient,nonoverlap,FEATURE & UI BUGS,1515,0.5663551401869159
+f-droid,near_or_exact_outer,all,CRASHES,1202,0.4230904611052446
+f-droid,near_or_exact_outer,all,FEATURE & UI BUGS,1639,0.5769095388947554
+f-droid,near_or_exact_outer,overlap,CRASHES,45,0.23076923076923078
+f-droid,near_or_exact_outer,overlap,FEATURE & UI BUGS,150,0.7692307692307693
+f-droid,near_or_exact_outer,nonoverlap,CRASHES,1157,0.43726379440665153
+f-droid,near_or_exact_outer,nonoverlap,FEATURE & UI BUGS,1489,0.5627362055933485
+clap,exact_outer,all,BUG,764,0.25466666666666665
+clap,exact_outer,all,ENERGY,106,0.035333333333333335
+clap,exact_outer,all,FEATURE,333,0.111
+clap,exact_outer,all,OTHER,1505,0.5016666666666667
+clap,exact_outer,all,PERFORMANCE,135,0.045
+clap,exact_outer,all,SECURITY,50,0.016666666666666666
+clap,exact_outer,all,USABILITY,107,0.035666666666666666
+clap,exact_outer,overlap,BUG,6,0.2727272727272727
+clap,exact_outer,overlap,ENERGY,2,0.09090909090909091
+clap,exact_outer,overlap,FEATURE,0,0.0
+clap,exact_outer,overlap,OTHER,12,0.5454545454545454
+clap,exact_outer,overlap,PERFORMANCE,2,0.09090909090909091
+clap,exact_outer,overlap,SECURITY,0,0.0
+clap,exact_outer,overlap,USABILITY,0,0.0
+clap,exact_outer,nonoverlap,BUG,758,0.25453324378777703
+clap,exact_outer,nonoverlap,ENERGY,104,0.03492276695768973
+clap,exact_outer,nonoverlap,FEATURE,333,0.11182001343183344
+clap,exact_outer,nonoverlap,OTHER,1493,0.5013431833445265
+clap,exact_outer,nonoverlap,PERFORMANCE,133,0.04466084620550705
+clap,exact_outer,nonoverlap,SECURITY,50,0.0167897918065816
+clap,exact_outer,nonoverlap,USABILITY,107,0.03593015446608462
+clap,exact_gradient,all,BUG,764,0.25466666666666665
+clap,exact_gradient,all,ENERGY,106,0.035333333333333335
+clap,exact_gradient,all,FEATURE,333,0.111
+clap,exact_gradient,all,OTHER,1505,0.5016666666666667
+clap,exact_gradient,all,PERFORMANCE,135,0.045
+clap,exact_gradient,all,SECURITY,50,0.016666666666666666
+clap,exact_gradient,all,USABILITY,107,0.035666666666666666
+clap,exact_gradient,overlap,BUG,4,0.2
+clap,exact_gradient,overlap,ENERGY,2,0.1
+clap,exact_gradient,overlap,FEATURE,0,0.0
+clap,exact_gradient,overlap,OTHER,12,0.6
+clap,exact_gradient,overlap,PERFORMANCE,2,0.1
+clap,exact_gradient,overlap,SECURITY,0,0.0
+clap,exact_gradient,overlap,USABILITY,0,0.0
+clap,exact_gradient,nonoverlap,BUG,760,0.2550335570469799
+clap,exact_gradient,nonoverlap,ENERGY,104,0.0348993288590604
+clap,exact_gradient,nonoverlap,FEATURE,333,0.11174496644295302
+clap,exact_gradient,nonoverlap,OTHER,1493,0.501006711409396
+clap,exact_gradient,nonoverlap,PERFORMANCE,133,0.04463087248322148
+clap,exact_gradient,nonoverlap,SECURITY,50,0.016778523489932886
+clap,exact_gradient,nonoverlap,USABILITY,107,0.035906040268456375
+clap,near_or_exact_outer,all,BUG,764,0.25466666666666665
+clap,near_or_exact_outer,all,ENERGY,106,0.035333333333333335
+clap,near_or_exact_outer,all,FEATURE,333,0.111
+clap,near_or_exact_outer,all,OTHER,1505,0.5016666666666667
+clap,near_or_exact_outer,all,PERFORMANCE,135,0.045
+clap,near_or_exact_outer,all,SECURITY,50,0.016666666666666666
+clap,near_or_exact_outer,all,USABILITY,107,0.035666666666666666
+clap,near_or_exact_outer,overlap,BUG,9,0.2647058823529412
+clap,near_or_exact_outer,overlap,ENERGY,2,0.058823529411764705
+clap,near_or_exact_outer,overlap,FEATURE,4,0.11764705882352941
+clap,near_or_exact_outer,overlap,OTHER,15,0.4411764705882353
+clap,near_or_exact_outer,overlap,PERFORMANCE,2,0.058823529411764705
+clap,near_or_exact_outer,overlap,SECURITY,0,0.0
+clap,near_or_exact_outer,overlap,USABILITY,2,0.058823529411764705
+clap,near_or_exact_outer,nonoverlap,BUG,755,0.2545515846257586
+clap,near_or_exact_outer,nonoverlap,ENERGY,104,0.03506405933917734
+clap,near_or_exact_outer,nonoverlap,FEATURE,329,0.11092380310182064
+clap,near_or_exact_outer,nonoverlap,OTHER,1490,0.50236008091706
+clap,near_or_exact_outer,nonoverlap,PERFORMANCE,133,0.04484153742414026
+clap,near_or_exact_outer,nonoverlap,SECURITY,50,0.016857720836142953
+clap,near_or_exact_outer,nonoverlap,USABILITY,105,0.035401213755900204
+pan,exact_outer,all,feature request,192,0.1381294964028777
+pan,exact_outer,all,information giving,603,0.43381294964028777
+pan,exact_outer,all,information seeking,101,0.07266187050359713
+pan,exact_outer,all,problem discovery,494,0.3553956834532374
+pan,exact_outer,overlap,feature request,0,0.0
+pan,exact_outer,overlap,information giving,8,0.22857142857142856
+pan,exact_outer,overlap,information seeking,5,0.14285714285714285
+pan,exact_outer,overlap,problem discovery,22,0.6285714285714286
+pan,exact_outer,nonoverlap,feature request,192,0.14169741697416974
+pan,exact_outer,nonoverlap,information giving,595,0.43911439114391143
+pan,exact_outer,nonoverlap,information seeking,96,0.07084870848708487
+pan,exact_outer,nonoverlap,problem discovery,472,0.34833948339483395
+pan,exact_gradient,all,feature request,192,0.1381294964028777
+pan,exact_gradient,all,information giving,603,0.43381294964028777
+pan,exact_gradient,all,information seeking,101,0.07266187050359713
+pan,exact_gradient,all,problem discovery,494,0.3553956834532374
+pan,exact_gradient,overlap,feature request,0,0.0
+pan,exact_gradient,overlap,information giving,7,0.21212121212121213
+pan,exact_gradient,overlap,information seeking,5,0.15151515151515152
+pan,exact_gradient,overlap,problem discovery,21,0.6363636363636364
+pan,exact_gradient,nonoverlap,feature request,192,0.1414885777450258
+pan,exact_gradient,nonoverlap,information giving,596,0.4392041267501842
+pan,exact_gradient,nonoverlap,information seeking,96,0.0707442888725129
+pan,exact_gradient,nonoverlap,problem discovery,473,0.3485630066322771
+pan,near_or_exact_outer,all,feature request,192,0.1381294964028777
+pan,near_or_exact_outer,all,information giving,603,0.43381294964028777
+pan,near_or_exact_outer,all,information seeking,101,0.07266187050359713
+pan,near_or_exact_outer,all,problem discovery,494,0.3553956834532374
+pan,near_or_exact_outer,overlap,feature request,0,0.0
+pan,near_or_exact_outer,overlap,information giving,14,0.2978723404255319
+pan,near_or_exact_outer,overlap,information seeking,8,0.1702127659574468
+pan,near_or_exact_outer,overlap,problem discovery,25,0.5319148936170213
+pan,near_or_exact_outer,nonoverlap,feature request,192,0.14296351451973194
+pan,near_or_exact_outer,nonoverlap,information giving,589,0.43857036485480266
+pan,near_or_exact_outer,nonoverlap,information seeking,93,0.06924795234549516
+pan,near_or_exact_outer,nonoverlap,problem discovery,469,0.3492181682799702
+pan,id_outer,all,feature request,192,0.1381294964028777
+pan,id_outer,all,information giving,603,0.43381294964028777
+pan,id_outer,all,information seeking,101,0.07266187050359713
+pan,id_outer,all,problem discovery,494,0.3553956834532374
+pan,id_outer,overlap,feature request,47,0.12947658402203857
+pan,id_outer,overlap,information giving,125,0.3443526170798898
+pan,id_outer,overlap,information seeking,38,0.1046831955922865
+pan,id_outer,overlap,problem discovery,153,0.4214876033057851
+pan,id_outer,nonoverlap,feature request,145,0.14118792599805258
+pan,id_outer,nonoverlap,information giving,478,0.46543330087633883
+pan,id_outer,nonoverlap,information seeking,63,0.06134371957156767
+pan,id_outer,nonoverlap,problem discovery,341,0.3320350535540409
+pan,id_gradient,all,feature request,192,0.1381294964028777
+pan,id_gradient,all,information giving,603,0.43381294964028777
+pan,id_gradient,all,information seeking,101,0.07266187050359713
+pan,id_gradient,all,problem discovery,494,0.3553956834532374
+pan,id_gradient,overlap,feature request,46,0.13569321533923304
+pan,id_gradient,overlap,information giving,113,0.3333333333333333
+pan,id_gradient,overlap,information seeking,35,0.10324483775811209
+pan,id_gradient,overlap,problem discovery,145,0.4277286135693215
+pan,id_gradient,nonoverlap,feature request,146,0.13891531874405327
+pan,id_gradient,nonoverlap,information giving,490,0.46622264509990485
+pan,id_gradient,nonoverlap,information seeking,66,0.06279733587059944
+pan,id_gradient,nonoverlap,problem discovery,349,0.33206470028544244
+pan,exact_or_id_outer,all,feature request,192,0.1381294964028777
+pan,exact_or_id_outer,all,information giving,603,0.43381294964028777
+pan,exact_or_id_outer,all,information seeking,101,0.07266187050359713
+pan,exact_or_id_outer,all,problem discovery,494,0.3553956834532374
+pan,exact_or_id_outer,overlap,feature request,47,0.12144702842377261
+pan,exact_or_id_outer,overlap,information giving,131,0.3385012919896641
+pan,exact_or_id_outer,overlap,information seeking,40,0.10335917312661498
+pan,exact_or_id_outer,overlap,problem discovery,169,0.43669250645994834
+pan,exact_or_id_outer,nonoverlap,feature request,145,0.14456630109670987
+pan,exact_or_id_outer,nonoverlap,information giving,472,0.47058823529411764
+pan,exact_or_id_outer,nonoverlap,information seeking,61,0.06081754735792622
+pan,exact_or_id_outer,nonoverlap,problem discovery,325,0.3240279162512463

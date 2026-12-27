@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "38b1c90d5c2bbd20b09f18bc7d3624ed765e111226b2b335089a2f7ea41d7e33",
+  "analysis": "exploratory fixed-prediction subset diagnostic",
+  "f1": "pooled instance F1, fixed full dataset label set, zero_division=0",
+  "near_screen": "requires supplied near_duplicate_candidates.json at original audit location; candidates are lexical, not verified common-source reviews",
+  "no_training": true,
+  "no_inferential_tests": true,
+  "configs_per_dataset": 12
+}

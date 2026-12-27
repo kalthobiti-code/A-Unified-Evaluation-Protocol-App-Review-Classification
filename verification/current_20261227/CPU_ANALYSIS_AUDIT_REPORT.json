@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "scope": "CPU reproduction of stored classifications, statistics, qualitative evidence, grouped partitions, original leakage audit and five figures. Fresh extracted directory using the available analysis environment; not a clean dependency installation.",
+  "peft_evaluations": 12,
+  "peft_folds": 120,
+  "inference_evaluations": 81,
+  "primary_comparisons": 9,
+  "exploratory_comparisons": 33,
+  "bootstrap_draw_arrays_match_reference_exactly": true,
+  "statistics_csv_match_reference": true,
+  "gee": {
+    "wald_interaction": 319.5285238664614,
+    "df": 4,
+    "p": 6.629063025447186e-68,
+    "instances": 7231,
+    "observations": 21693,
+    "working_correlation": 0.18605827102889025
+  },
+  "qualitative": {
+    "n": 118,
+    "independent_n": 30,
+    "agreements": 24,
+    "cohen_kappa": 0.7424892703862661
+  },
+  "grouped_outer_folds_checked": 30,
+  "gpu_training": "NOT RUN in this audit; see preserved historical reports",
+  "api_inference": "NOT RUN",
+  "attention_unit_tests": "Not rerun by this analysis-only command; require the GPU/PyTorch environment for reviewer-audit. Attention module bytes match the previously tested source.",
+  "limitations": [
+    "Original inference HF revisions and dated GPT-4o snapshot were not recorded.",
+    "Original OFF prediction row identifiers rely on archived occurrence alignment and exact multiplicity checks.",
+    "Training timing and memory are archived measurements, not newly benchmarked.",
+    "Statistics are conditional on stored predictions and do not establish seed robustness or universal superiority."
+  ]
+}

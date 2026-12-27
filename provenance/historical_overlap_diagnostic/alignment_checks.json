@@ -1,0 +1,182 @@
+[
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/02_Zero_Shot/outputs/LLM/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_zeroshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_fewshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_fewshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_persona_fewshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_persona_fewshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_persona_zeroshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_persona_zeroshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_f-droid_meta-llama-3-8b-instruct_zeroshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Dora with spars on/finetune_outputs_dora_sparse-ON_f-droid/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  },
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Lora with spars on/finetune_outputs_lora_sparse-ON_f-droid/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  },
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only Dora/finetune_outputs_dora_sparse-OFF_f-droid/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  },
+  {
+    "dataset": "f-droid",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only lora/finetune_outputs_lora_sparse-OFF_f-droid/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/02_Zero_Shot/outputs/LLM/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_zeroshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_fewshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_fewshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_persona_fewshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_persona_fewshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_persona_zeroshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_persona_zeroshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_clap_meta-llama-3-8b-instruct_zeroshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Dora with spars on/finetune_outputs_dora_sparse-ON_clap/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Lora with spars on/finetune_outputs_lora_sparse-ON_clap/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only Dora/finetune_outputs_dora_sparse-OFF_clap/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  },
+  {
+    "dataset": "clap",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only lora/finetune_outputs_lora_sparse-OFF_clap/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/02_Zero_Shot/outputs/LLM/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_zeroshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_fewshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_fewshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_persona_fewshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_persona_fewshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_persona_zeroshot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_persona_zeroshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/03_Prompting/outputs/LLAMA/RESULT_pan_meta-llama-3-8b-instruct_zeroshot_cot.xlsx",
+    "alignment": "all rows verified in source order"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Dora with spars on/finetune_outputs_dora_sparse-ON_pan/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Lora with spars on/finetune_outputs_lora_sparse-ON_pan/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only Dora/finetune_outputs_dora_sparse-OFF_pan/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  },
+  {
+    "dataset": "pan",
+    "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only lora/finetune_outputs_lora_sparse-OFF_pan/results/all_folds_predictions.xlsx",
+    "alignment": "all fold texts and labels verified against reconstructed source indices"
+  }
+]

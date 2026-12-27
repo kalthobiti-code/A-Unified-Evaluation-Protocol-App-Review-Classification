@@ -15,6 +15,12 @@
 # !pip install -q -U transformers datasets peft accelerate bitsandbytes scikit-learn openpyxl psutil pynvml
 
 import os
+# Explicit standalone corrective experiment; never auto-run alongside current jobs.
+if os.getenv("UEP_ALLOW_CORRECTED_SPARSE_TRAINING") != "1":
+    raise SystemExit(
+        "Training not started. This is a NEW corrected implementation, not a "
+        "replacement for historical results. Read README.md before an explicit run."
+    )
 import re
 import gc
 import json
@@ -81,6 +87,8 @@ DATA_PATH = os.getenv("DATA_PATH", _DATA_FILES.get(DATASET, "HLT_2841_Crashes_Fe
 
 # -------- Model --------
 BASE_MODEL = os.getenv("BASE_MODEL", "meta-llama/Meta-Llama-3-8B-Instruct")
+if BASE_MODEL != "meta-llama/Meta-Llama-3-8B-Instruct":
+    raise ValueError("This corrective copy pins the documented LLaMA-3-8B checkpoint only.")
 USE_4BIT = True
 
 # -------- PEFT --------
@@ -117,7 +125,9 @@ EARLY_STOPPING_PATIENCE = 2
 # Output folder is unique per (method, sparse, dataset) to prevent overwriting
 # when the runner iterates over configurations.
 _sparse_tag = "sparse-ON" if COMPOUND_SPARSE_ON else "sparse-OFF"
-OUTPUT_ROOT = Path(f"finetune_outputs_{PEFT_METHOD}_{_sparse_tag}_{DATASET}")
+OUTPUT_ROOT = Path(f"corrected_sparse_finetune_outputs_{PEFT_METHOD}_{_sparse_tag}_{DATASET}")
+if OUTPUT_ROOT.exists():
+    raise FileExistsError(f"Refusing to overwrite corrective-run output: {OUTPUT_ROOT}")
 FOLDS_DIR = OUTPUT_ROOT / "fold_files"
 RESULTS_DIR = OUTPUT_ROOT / "results"
 MODELS_DIR = OUTPUT_ROOT / "models"
@@ -311,6 +321,8 @@ df = pd.DataFrame({
 })
 
 df = df[df["label"].isin(LABELS)].reset_index(drop=True)
+assert len(df) == len(raw), "Unexpected row removal; stop for review."
+df["source_row_id"] = np.arange(len(df), dtype=np.int64)
 
 log.info("After label normalization: %d rows", len(df))
 log.info("Class distribution:\n%s", df["label"].value_counts())
@@ -409,27 +421,17 @@ except Exception:
 # =========================
 # 9) Tokenizer
 # =========================
-tokenizer = AutoTokenizer.from_pretrained(BASE_MODEL, use_fast=True)
+tokenizer = AutoTokenizer.from_pretrained(BASE_MODEL, use_fast=True, revision="8afb486c1db24fe5011ec46dfbe5b5dccdb575c2")
 if tokenizer.pad_token is None:
     tokenizer.pad_token = tokenizer.eos_token
 
 # =========================
-# 10) Compound sparse attention (REAL implementation)
-#
-# Logic (matches paper Section C):
-#   - Keywords found  -> global attention for keyword tokens
-#                        + local banded attention (BAND_WIDTH) for all others
-#   - No keywords     -> standard full attention (fallback)
-#
-# Implementation:
-#   - During tokenization : detect keyword positions, store as list
-#   - During collation    : build 4D additive attention bias per sample
-#   - SparseTrainer       : inject 4D mask into every forward pass
-#
-# 4D mask format (additive bias, transformers convention):
-#   shape  : (batch, 1, seq_len, seq_len)
-#   attend : 0.0
-#   block  : -1e4  (large negative -> ~0 after softmax)
+# 10) Corrected compound sparse attention
+# Keyword detection and fixed keyword sets are retained from the source.
+# Collation constructs a dense additive mask with causal, padding and sparse
+# constraints. Missing metadata fails explicitly. No-keyword batches use the
+# native 2D padding mask. Mixed batches use a causal fallback per sample.
+# This is dense masked attention, not an optimized sparse-kernel speedup.
 # =========================
 
 # ---------- keyword detection ----------
@@ -468,151 +470,13 @@ def apply_compound_sparse_metadata(batch_encodings, raw_texts, dataset_name):
     return batch_encodings
 
 
-# ---------- build 4D attention mask for one sample ----------
-def build_sparse_mask_single(seq_len: int,
-                              keyword_positions: list,
-                              sparse_flag: int,
-                              band_width: int = BAND_WIDTH) -> torch.Tensor:
-    """
-    Returns float mask of shape (1, seq_len, seq_len).
-      0.0  = token pair CAN attend
-     -1e4  = token pair is BLOCKED
-    """
-    if sparse_flag == 0 or len(keyword_positions) == 0:
-        # Fallback: standard full attention (every token attends to every token)
-        return torch.zeros(1, seq_len, seq_len, dtype=torch.float32)
-
-    # Start with local banded attention (block everything outside the band)
-    mask = torch.full((seq_len, seq_len), -1e4, dtype=torch.float32)
-    for i in range(seq_len):
-        lo = max(0, i - band_width // 2)
-        hi = min(seq_len, i + band_width // 2 + 1)
-        mask[i, lo:hi] = 0.0
-
-    # Global attention for keyword positions:
-    #   keyword token -> attends to ALL tokens   (row = 0.0)
-    #   ALL tokens    -> attend to keyword token (col = 0.0)
-    for kp in keyword_positions:
-        if kp < seq_len:
-            mask[kp, :] = 0.0   # keyword attends to all
-            mask[:, kp] = 0.0   # all attend to keyword
-
-    return mask.unsqueeze(0)    # (1, seq_len, seq_len)
-
-
-# ---------- custom data collator ----------
-class SparseAttentionCollator(DataCollatorWithPadding):
-    """
-    Extends DataCollatorWithPadding to build 4D attention masks
-    when COMPOUND_SPARSE_ON is True.
-
-    Output batch contains:
-      input_ids, attention_mask, labels   (standard)
-      sparse_attention_bias               (4D float tensor, only when sparse ON)
-    """
-
-    def __call__(self, features):
-        # Pop sparse metadata BEFORE standard collation
-        # (DataCollatorWithPadding errors on non-tensor / variable-length fields)
-        sparse_flags      = [f.pop("sparse_flag",       0)  for f in features]
-        keyword_positions = [f.pop("keyword_positions", []) for f in features]
-
-        # Standard padding
-        batch = super().__call__(features)
-
-        if not COMPOUND_SPARSE_ON:
-            return batch
-
-        # Build 4D bias: (batch, 1, seq_len, seq_len)
-        seq_len   = batch["input_ids"].shape[1]
-        bias_list = []
-        for i in range(len(features)):
-            bias_list.append(
-                build_sparse_mask_single(
-                    seq_len=seq_len,
-                    keyword_positions=keyword_positions[i],
-                    sparse_flag=sparse_flags[i],
-                    band_width=BAND_WIDTH
-                )
-            )
-
-        # Stack -> (batch, 1, seq_len, seq_len)
-        batch["sparse_attention_bias"] = torch.stack(bias_list, dim=0)
-        return batch
-
-
-# ---------- custom Trainer ----------
-class SparseTrainer(Trainer):
-    """
-    Injects sparse_attention_bias into the model forward pass as an
-    additive attention bias. When COMPOUND_SPARSE_ON is False or no
-    bias is present, behaves exactly like the standard Trainer.
-
-    Fallback guarantee:
-      sparse_flag == 0  -> build_sparse_mask_single returns all-zeros mask
-                        -> zero additive bias = no change to attention scores
-                        -> identical to standard full attention
-    """
-
-    def compute_loss(self, model, inputs, return_outputs=False, **kwargs):
-        sparse_bias = inputs.pop("sparse_attention_bias", None)
-
-        if COMPOUND_SPARSE_ON and sparse_bias is not None:
-            device      = next(model.parameters()).device
-            sparse_bias = sparse_bias.to(device)   # (batch, 1, seq_len, seq_len)
-
-            # ── Attention bias injection via forward hooks ──────────────────
-            # We keep attention_mask as the standard 2D (batch, seq_len).
-            # A hook on each attention layer adds sparse_bias to the raw
-            # attention scores BEFORE softmax:
-            #   scores = scores + sparse_bias   (broadcast over heads)
-            # Since all-zeros bias = no change, sparse_flag==0 samples are
-            # unaffected → guaranteed fallback to standard full attention.
-            hooks = []
-
-            def make_hook(bias):
-                def hook_fn(module, args, kwargs_fwd):
-                    # LlamaAttention forward signature (transformers >= 4.36):
-                    # args: (hidden_states,)
-                    # kwargs: {attention_mask, position_ids, ...}
-                    # We inject into kwargs["attention_mask"] as a 4D additive bias.
-                    # LLaMA internally checks: if mask.dim() == 4 → treat as additive bias.
-                    if "attention_mask" in kwargs_fwd:
-                        existing = kwargs_fwd["attention_mask"]
-                        if existing is not None and existing.dim() == 4:
-                            # Already a 4D causal mask produced by the model's
-                            # _prepare_4d_causal_attention_mask — add our bias on top
-                            kwargs_fwd["attention_mask"] = existing + bias
-                        else:
-                            # No 4D mask yet; set ours directly
-                            kwargs_fwd["attention_mask"] = bias
-                    return args, kwargs_fwd
-                return hook_fn
-
-            # Register hook on every LlamaAttention layer
-            for module in model.modules():
-                if module.__class__.__name__ in ("LlamaAttention",
-                                                  "LlamaSdpaAttention",
-                                                  "LlamaFlashAttention2"):
-                    hooks.append(
-                        module.register_forward_pre_hook(make_hook(sparse_bias),
-                                                         with_kwargs=True)
-                    )
-
-            try:
-                # Standard forward: attention_mask stays 2D as LLaMA expects
-                outputs = model(**inputs)
-            finally:
-                # Always remove hooks to avoid affecting subsequent batches
-                for h in hooks:
-                    h.remove()
-
-            loss = outputs.loss
-            return (loss, outputs) if return_outputs else loss
-
-        # Standard path: sparse OFF or no bias present
-        return super().compute_loss(model, inputs,
-                                    return_outputs=return_outputs, **kwargs)
+# Corrected sparse path: the collator emits the complete causal+padding+sparse
+# attention mask consumed directly by the model in training and prediction.
+# No attention-layer forward hooks are installed.
+from sparse_attention_fixed import (
+    CorrectedSparseCollator as SparseAttentionCollator,
+    CorrectedSparseTrainer as SparseTrainer,
+)
 
 # =========================
 # 11) Metrics
@@ -652,6 +516,8 @@ def build_model():
 
     model = AutoModelForSequenceClassification.from_pretrained(
         BASE_MODEL,
+        revision="8afb486c1db24fe5011ec46dfbe5b5dccdb575c2",
+        attn_implementation="sdpa",
         num_labels=len(LABELS),
         id2label=id2label,
         label2id=label2id,
@@ -891,6 +757,14 @@ def prepare_fold_datasets(fold: int):
         ds_val.set_format(  type="torch", columns=["input_ids", "attention_mask", "labels"])
         ds_test.set_format( type="torch", columns=["input_ids", "attention_mask", "labels"])
 
+    # Audit metadata in the actual tokenized partitions, without changing them.
+    keyword_audit = {}
+    for part_name, part_ds in [("train",ds_train),("validation",ds_val),("test",ds_test)]:
+        part_flags = [int(x) for x in part_ds["sparse_flag"]] if COMPOUND_SPARSE_ON else [0] * len(part_ds)
+        keyword_audit[part_name] = {"n":len(part_flags),"keyword_matched":sum(part_flags),
+                                   "native_fallback":len(part_flags)-sum(part_flags)}
+    (RESULTS_DIR / f"fold{fold}_keyword_activation.json").write_text(json.dumps(keyword_audit,indent=2))
+
     return train_df, val_df, test_df, ds_train, ds_val, ds_test
 
 # =========================
@@ -899,8 +773,8 @@ def prepare_fold_datasets(fold: int):
 all_fold_rows        = []
 all_predictions_rows = []
 
-# Use SparseAttentionCollator always; it handles both ON and OFF modes
-data_collator = SparseAttentionCollator(tokenizer=tokenizer)
+# Corrected collator handles ON/OFF and filters raw text before tensor padding.
+data_collator = SparseAttentionCollator(tokenizer=tokenizer, sparse_enabled=COMPOUND_SPARSE_ON, band_width=BAND_WIDTH)
 
 for fold in range(1, N_SPLITS + 1):
     log.info("=" * 80)
@@ -930,11 +804,12 @@ for fold in range(1, N_SPLITS + 1):
         greater_is_better=True,
         save_total_limit=1,
         report_to="none",
+        remove_unused_columns=False,
         fp16=False,                                     # FIX: disabled fp16
         bf16=torch.cuda.is_available()                  # FIX: enabled bf16 instead
     )
 
-    # Use SparseTrainer: handles 4D mask injection and fallback transparently
+    # CorrectedSparseTrainer checks column retention and backend compatibility.
     trainer = SparseTrainer(
         model=model,
         args=training_args,
@@ -1043,6 +918,9 @@ for fold in range(1, N_SPLITS + 1):
         "cpu_mem_percent_after":          resource_after["cpu_mem_percent"],
         "cpu_count":                      resource_after["cpu_count"]
     }
+    # Persist each completed fold's metrics even if a later fold fails.
+    (RESULTS_DIR / f"fold{fold}_metrics.json").write_text(
+        json.dumps(row,indent=2,default=lambda x:x.item() if hasattr(x,"item") else str(x)))
     all_fold_rows.append(row)
 
     pred_df["fold"] = fold

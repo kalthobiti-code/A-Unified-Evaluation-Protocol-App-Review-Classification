@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "method": "dora",
+  "optimizer_steps": 2,
+  "actual_training_examples": 8,
+  "internal_validation_examples": 4,
+  "test_examples": 139,
+  "sparse_mask_activated": true,
+  "training_loss": 3.33984375,
+  "exact_training_engine_sha256": "4d71b77adfd4cb03f17e3c371699583efd49546649a1b341ddc405915bcb9df0",
+  "saved_adapter_and_head_loaded_exactly": true,
+  "predictions_different": 0,
+  "runtime_diagnostic_changes": "Only training loop restricted to fold 1, eight train/four validation cases, max_steps=2, warmup_steps=0.",
+  "scope": "Actual engine functional diagnostic only; exported metrics are excluded from research results."
+}

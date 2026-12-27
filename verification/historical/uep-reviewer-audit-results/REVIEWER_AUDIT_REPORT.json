@@ -1,0 +1,128 @@
+{
+  "package": {
+    "status": "PASS",
+    "files_checked": 986,
+    "environment": {
+      "python": "3.12.3",
+      "versions": {
+        "torch": "2.14.0",
+        "transformers": "5.17.0",
+        "peft": "0.20.0",
+        "accelerate": "1.15.0",
+        "bitsandbytes": "0.51.0",
+        "datasets": "5.2.0",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scikit-learn": "1.10.0",
+        "scipy": "1.18.1",
+        "openpyxl": "3.1.5",
+        "safetensors": "0.8.0",
+        "tokenizers": "0.23.3"
+      }
+    }
+  },
+  "metrics": {
+    "status": "PASS",
+    "configuration_datasets": 12,
+    "folds": 120,
+    "scope": "Recomputed classification metrics from packaged predictions; no retraining."
+  },
+  "environment": {
+    "python": "3.12.3",
+    "versions": {
+      "torch": "2.14.0",
+      "transformers": "5.17.0",
+      "peft": "0.20.0",
+      "accelerate": "1.15.0",
+      "bitsandbytes": "0.51.0",
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.10.0",
+      "scipy": "1.18.1",
+      "openpyxl": "3.1.5",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.23.3"
+    }
+  },
+  "attention_unit_tests": "PASS",
+  "dora_smoke": {
+    "status": "PASS",
+    "method": "dora",
+    "optimizer_steps": 2,
+    "actual_training_examples": 8,
+    "internal_validation_examples": 4,
+    "test_examples": 139,
+    "sparse_mask_activated": true,
+    "training_loss": 3.33984375,
+    "exact_training_engine_sha256": "4d71b77adfd4cb03f17e3c371699583efd49546649a1b341ddc405915bcb9df0",
+    "saved_adapter_and_head_loaded_exactly": true,
+    "predictions_different": 0,
+    "runtime_diagnostic_changes": "Only training loop restricted to fold 1, eight train/four validation cases, max_steps=2, warmup_steps=0.",
+    "scope": "Actual engine functional diagnostic only; exported metrics are excluded from research results."
+  },
+  "dora_reload-reference": {
+    "status": "PASS",
+    "method": "dora",
+    "dataset": "pan",
+    "fold": 1,
+    "n": 139,
+    "predictions_different": 0,
+    "metrics": {
+      "test_loss": 1.3782765865325928,
+      "test_model_preparation_time": 0.0293,
+      "test_accuracy": 0.7338129496402878,
+      "test_precision_macro": 0.7379981884057971,
+      "test_recall_macro": 0.6804421768707483,
+      "test_f1_macro": 0.7041037671698627,
+      "test_precision_weighted": 0.7339693462621207,
+      "test_recall_weighted": 0.7338129496402878,
+      "test_f1_weighted": 0.7304143466132846,
+      "test_runtime": 2.5256,
+      "test_samples_per_second": 55.036,
+      "test_steps_per_second": 3.563
+    },
+    "scope": "Packaged representative research checkpoint inference; no retraining."
+  },
+  "lora_smoke": {
+    "status": "PASS",
+    "method": "lora",
+    "optimizer_steps": 2,
+    "actual_training_examples": 8,
+    "internal_validation_examples": 4,
+    "test_examples": 139,
+    "sparse_mask_activated": true,
+    "training_loss": 3.357421875,
+    "exact_training_engine_sha256": "4d71b77adfd4cb03f17e3c371699583efd49546649a1b341ddc405915bcb9df0",
+    "saved_adapter_and_head_loaded_exactly": true,
+    "predictions_different": 0,
+    "runtime_diagnostic_changes": "Only training loop restricted to fold 1, eight train/four validation cases, max_steps=2, warmup_steps=0.",
+    "scope": "Actual engine functional diagnostic only; exported metrics are excluded from research results."
+  },
+  "lora_reload-reference": {
+    "status": "PASS",
+    "method": "lora",
+    "dataset": "pan",
+    "fold": 1,
+    "n": 139,
+    "predictions_different": 0,
+    "metrics": {
+      "test_loss": 1.4326927661895752,
+      "test_model_preparation_time": 0.0271,
+      "test_accuracy": 0.7410071942446043,
+      "test_precision_macro": 0.7484138914585261,
+      "test_recall_macro": 0.6855442176870747,
+      "test_f1_macro": 0.7108550203026947,
+      "test_precision_weighted": 0.7408324958904292,
+      "test_recall_weighted": 0.7410071942446043,
+      "test_f1_weighted": 0.7369536264675965,
+      "test_runtime": 1.9353,
+      "test_samples_per_second": 71.823,
+      "test_steps_per_second": 4.65
+    },
+    "scope": "Packaged representative research checkpoint inference; no retraining."
+  },
+  "status": "PASS",
+  "gpu_checks_requested": true,
+  "scope": "Reviewer audit candidate; stored metrics and functional checks. No full training rerun, API rerun, or revised statistical/qualitative analysis."
+}

@@ -1,0 +1,55 @@
+ALIGNMENT PASS f-droid 2841
+ALIGNMENT PASS clap 3000
+ALIGNMENT PASS pan 1390
+f-droid completed
+clap completed
+pan completed
+dataset              configuration  delta_macro_f1  individual_percentile_ci_low  individual_percentile_ci_high  mcnemar_p_holm_33
+f-droid              LLAMA_fewshot       -0.050725                     -0.075368                      -0.026320       9.832796e-20
+f-droid          LLAMA_fewshot_cot       -0.096312                     -0.114166                      -0.078018       5.773216e-49
+f-droid      LLAMA_persona_fewshot        0.003301                     -0.012757                       0.019709       2.470833e-02
+f-droid  LLAMA_persona_fewshot_cot       -0.071275                     -0.086466                      -0.055682       1.134777e-13
+f-droid     LLAMA_persona_zeroshot       -0.159740                     -0.176764                      -0.143126       3.627070e-45
+f-droid LLAMA_persona_zeroshot_cot       -0.167083                     -0.184779                      -0.150321       3.223557e-45
+f-droid         LLAMA_zeroshot_cot       -0.202260                     -0.220355                      -0.185134       8.216878e-54
+f-droid        PEFT_dora_sparse-ON        0.289930                      0.269293                       0.310389      4.142883e-103
+f-droid        PEFT_lora_sparse-ON        0.292240                      0.271544                       0.312385      8.127352e-104
+f-droid       PEFT_dora_sparse-OFF        0.296378                      0.275319                       0.316975      1.496034e-105
+f-droid       PEFT_lora_sparse-OFF        0.296023                      0.275473                       0.316175      6.445131e-109
+   clap              LLAMA_fewshot       -0.080686                     -0.114242                      -0.047656       1.757002e-34
+   clap          LLAMA_fewshot_cot        0.178331                      0.147963                       0.208633      1.978647e-113
+   clap      LLAMA_persona_fewshot        0.223434                      0.191329                       0.257724      1.635083e-170
+   clap  LLAMA_persona_fewshot_cot        0.272995                      0.239012                       0.305488      3.714926e-237
+   clap     LLAMA_persona_zeroshot        0.128930                      0.098932                       0.158396       1.604878e-05
+   clap LLAMA_persona_zeroshot_cot        0.115134                      0.085987                       0.144748       4.538381e-01
+   clap         LLAMA_zeroshot_cot        0.119918                      0.092377                       0.148690       4.311272e-01
+   clap        PEFT_dora_sparse-ON        0.397098                      0.363439                       0.432617      1.697289e-272
+   clap        PEFT_lora_sparse-ON        0.397560                      0.363140                       0.434468      4.469573e-274
+   clap       PEFT_dora_sparse-OFF        0.439691                      0.407597                       0.473882      9.958862e-297
+   clap       PEFT_lora_sparse-OFF        0.440975                      0.409221                       0.475303      9.477940e-296
+    pan              LLAMA_fewshot       -0.159145                     -0.196619                      -0.118718       2.114638e-47
+    pan          LLAMA_fewshot_cot        0.129605                      0.101088                       0.161676       7.252781e-23
+    pan      LLAMA_persona_fewshot        0.113729                      0.087712                       0.142444       1.669789e-14
+    pan  LLAMA_persona_fewshot_cot        0.116576                      0.088731                       0.145031       4.682723e-18
+    pan     LLAMA_persona_zeroshot        0.010152                     -0.014843                       0.035047       4.538381e-01
+    pan LLAMA_persona_zeroshot_cot        0.035626                      0.007655                       0.063656       1.007486e-01
+    pan         LLAMA_zeroshot_cot        0.038015                      0.013392                       0.062988       3.500148e-01
+    pan        PEFT_dora_sparse-ON        0.224881                      0.189115                       0.263303       1.065449e-21
+    pan        PEFT_lora_sparse-ON        0.229271                      0.195025                       0.267451       2.024048e-23
+    pan       PEFT_dora_sparse-OFF        0.240404                      0.205111                       0.278671       3.285254e-25
+    pan       PEFT_lora_sparse-OFF        0.244506                      0.208449                       0.282947       1.091308e-26
+PRIMARY AND GEE COMPLETE
+dataset            comparison    n  first_only_correct  second_only_correct  mcnemar_p_raw  mcnemar_p_bonferroni_9  significant_bonferroni  delta_macro_f1  individual_ci_low  individual_ci_high
+f-droid Prompting − Zero-Shot 2841                 890                  536   8.938905e-21            8.045015e-20                    True       -0.050725          -0.075368           -0.026320
+f-droid      PEFT − Prompting 2841                 117                 1089  4.907862e-172           4.417075e-171                    True        0.340655           0.320200            0.360844
+f-droid      PEFT − Zero-Shot 2841                  95                  713  1.801253e-104           1.621128e-103                    True        0.289930           0.269293            0.310389
+   clap Prompting − Zero-Shot 3000                 404                  118   1.033531e-35            9.301777e-35                    True       -0.080686          -0.114242           -0.047656
+   clap      PEFT − Prompting 3000                  88                 1783   0.000000e+00            0.000000e+00                    True        0.477784           0.440999            0.513625
+   clap      PEFT − Zero-Shot 3000                  88                 1497  5.657631e-274           5.091868e-273                    True        0.397098           0.363439            0.432617
+    pan Prompting − Zero-Shot 1390                 456                  107   1.057319e-48            9.515871e-48                    True       -0.159145          -0.196619           -0.118718
+    pan      PEFT − Prompting 1390                  90                  635   9.091688e-91            8.182519e-90                    True        0.384026           0.342907            0.421387
+    pan      PEFT − Zero-Shot 1390                  99                  295   8.878739e-23            7.990865e-22                    True        0.224881           0.189115            0.263303
+dataset    n  original_dora_OFF_pooled_macro_f1  grouped_dora_OFF_pooled_macro_f1  difference_grouped_minus_original  grouped_fold_mean_macro_f1  grouped_fold_sd_macro_f1
+f-droid 2841                           0.915016                          0.912495                          -0.002521                    0.912487                  0.020213
+   clap 3000                           0.839117                          0.834815                          -0.004302                    0.834707                  0.028953
+    pan 1390                           0.767194                          0.766934                          -0.000260                    0.766226                  0.041729

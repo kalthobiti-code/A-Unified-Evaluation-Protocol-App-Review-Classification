@@ -1,0 +1,9 @@
+{
+  "previous_engine_sha256": "4d71b77adfd4cb03f17e3c371699583efd49546649a1b341ddc405915bcb9df0",
+  "current_engine_sha256": "e44dc51ebfeb05e743ade330d27e9b1b2409ac88faeebc5ca14193cdb5fc3d87",
+  "attention_module_sha256": "41be541391c5ddf89e8139ff715bcc53ab8c5af41d3bfaf1a043cc3672474354",
+  "only_one_audit_assignment_changed": true,
+  "on_expression_unchanged": true,
+  "scientific_outputs_modified": false,
+  "source": "Exact V2 source hash recorded by prepare_package_v2.py; this rebuild did not run GPU training."
+}

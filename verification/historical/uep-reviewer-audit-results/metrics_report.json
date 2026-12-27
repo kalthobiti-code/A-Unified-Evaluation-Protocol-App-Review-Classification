@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "configuration_datasets": 12,
+  "folds": 120,
+  "scope": "Recomputed classification metrics from packaged predictions; no retraining."
+}

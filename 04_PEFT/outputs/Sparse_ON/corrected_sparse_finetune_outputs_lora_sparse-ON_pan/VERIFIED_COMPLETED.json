@@ -1,0 +1,15 @@
+{
+  "dataset": "pan",
+  "method": "lora",
+  "sparse_on": true,
+  "folds": 10,
+  "n": 1390,
+  "fold_mean_macro_f1": 0.7528240334825478,
+  "fold_sd_macro_f1": 0.03981726788320783,
+  "fold_mean_weighted_f1": 0.7942975950962043,
+  "pooled_macro_f1": 0.7560610910203748,
+  "pooled_weighted_f1": 0.7956212900904779,
+  "pooled_accuracy": 0.7956834532374101,
+  "all_folds_predictions_sha256": "e36382e3fc4f15eaa6e6bc1a3d6ef03b561bec50eecf40ec1c27e02821ceac90",
+  "results_path": "/home/ubuntu/uep-sparse-six/jobs/pan_lora_sparse_ON/corrected_sparse_finetune_outputs_lora_sparse-ON_pan/results"
+}

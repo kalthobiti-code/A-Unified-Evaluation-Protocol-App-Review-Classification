@@ -1,0 +1,14 @@
+dataset method  sparse_on    n  fold_mean_macro_f1  fold_sd_macro_f1  pooled_macro_f1  pooled_weighted_f1
+   clap   dora      False 3000            0.834487          0.041942         0.839117            0.902783
+   clap   lora      False 3000            0.835539          0.050042         0.840401            0.905972
+   clap   dora       True 3000            0.792235          0.045748         0.796524            0.879547
+   clap   lora       True 3000            0.792235          0.046749         0.796986            0.879543
+f-droid   dora      False 2841            0.914922          0.012199         0.915016            0.917151
+f-droid   lora      False 2841            0.914563          0.015531         0.914660            0.916961
+f-droid   dora       True 2841            0.908500          0.012298         0.908568            0.910998
+f-droid   lora       True 2841            0.910799          0.012640         0.910877            0.913189
+    pan   dora      False 1390            0.764136          0.047396         0.767194            0.797845
+    pan   lora      False 1390            0.766273          0.044829         0.771296            0.802756
+    pan   dora       True 1390            0.749896          0.039848         0.751671            0.791241
+    pan   lora       True 1390            0.752824          0.039817         0.756061            0.795621
+METRICS PASS: 120 fold metrics and all six corrected aggregates.

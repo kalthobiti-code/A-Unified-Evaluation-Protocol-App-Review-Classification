@@ -1,0 +1,17 @@
+{
+  "started_utc": "2026-12-20T07:08:00.675621+00:00",
+  "state": "ALL_SIX_COMPLETED",
+  "completed": [
+    "pan_dora_sparse_ON",
+    "pan_lora_sparse_ON",
+    "f-droid_dora_sparse_ON",
+    "f-droid_lora_sparse_ON",
+    "clap_dora_sparse_ON",
+    "clap_lora_sparse_ON"
+  ],
+  "current_job": "clap_lora_sparse_ON",
+  "current_job_started_utc": "2026-12-20T21:19:00.532265+00:00",
+  "log_path": "/home/ubuntu/uep-sparse-six/logs/clap_lora_sparse_ON.log",
+  "completed_count": 6,
+  "finished_utc": "2026-12-21T02:03:08.881283+00:00"
+}

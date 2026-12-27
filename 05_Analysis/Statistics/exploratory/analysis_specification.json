@@ -1,0 +1,18 @@
+{
+  "status": "exploratory, designed after observing original results",
+  "comparisons": 33,
+  "baseline": "instruction-only Meta-Llama-3-8B-Instruct zero-shot",
+  "contrasts": "configuration minus baseline",
+  "peft_metric": "pooled held-out out-of-fold Macro-F1; not mean fold Macro-F1",
+  "resamples": 2000,
+  "seed": 42,
+  "bootstrap_unit": "instance, paired across configurations within dataset",
+  "individual_intervals": "unadjusted 95% percentile",
+  "multiplicity_mcnemar": "Holm across all 33 exploratory paired correctness tests; primary nine comparisons retained separately",
+  "limitations": [
+    "conditional on fixed predictions and evaluated instances",
+    "does not incorporate retraining, seed variation, overlapping CV training sets, or common-source dependence",
+    "does not resolve information leakage or replace grouped refitting",
+    "McNemar tests correctness asymmetry, not Macro-F1 differences"
+  ]
+}

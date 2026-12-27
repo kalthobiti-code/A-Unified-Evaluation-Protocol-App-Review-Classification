@@ -1,0 +1,15 @@
+{
+  "dataset": "f-droid",
+  "method": "lora",
+  "sparse_on": true,
+  "folds": 10,
+  "n": 2841,
+  "fold_mean_macro_f1": 0.9107993044609524,
+  "fold_sd_macro_f1": 0.012639735527099398,
+  "fold_mean_weighted_f1": 0.9131317702407238,
+  "pooled_macro_f1": 0.9108772941044448,
+  "pooled_weighted_f1": 0.9131886288437725,
+  "pooled_accuracy": 0.9134107708553326,
+  "all_folds_predictions_sha256": "b1df99350a5d4504e8fe3ec0ef0644f7a19b7cbdbeb132c7bf4365501f33ad46",
+  "results_path": "/home/ubuntu/uep-sparse-six/jobs/f-droid_lora_sparse_ON/corrected_sparse_finetune_outputs_lora_sparse-ON_f-droid/results"
+}

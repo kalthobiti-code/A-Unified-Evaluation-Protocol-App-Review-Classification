@@ -1,0 +1,53 @@
+{
+  "archive_sha256": "78c0c89ae23875efefe9e6eb4e675cf0e1a082619f46ed2932e05bb4611acb9b",
+  "inputs": [
+    {
+      "member": "UEP_Reviewer_Package/04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_dora_sparse-ON_f-droid/results/all_folds_predictions.xlsx",
+      "sha256": "d1fcc603283a35fc0b451c02da118daee927b3c0f24abd1f5f9ee37ff0495763",
+      "n": 2841,
+      "source_row_text_gold_checks": true
+    },
+    {
+      "member": "UEP_Reviewer_Package/04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_lora_sparse-ON_f-droid/results/all_folds_predictions.xlsx",
+      "sha256": "b1df99350a5d4504e8fe3ec0ef0644f7a19b7cbdbeb132c7bf4365501f33ad46",
+      "n": 2841,
+      "source_row_text_gold_checks": true
+    },
+    {
+      "unchanged_predictions": "outputs/configuration_sensitivity/f-droid_aligned_predictions.csv",
+      "sha256": "4970eb37bdeb9f609ea97c39c1e4cd8a7c8d6c52bd51d07ef386fa7736cd9bac"
+    },
+    {
+      "member": "UEP_Reviewer_Package/04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_dora_sparse-ON_clap/results/all_folds_predictions.xlsx",
+      "sha256": "c458935ea7082dc61bafa29a30a6844f020cef0a81dee65ffcb49bd4e1d6f4cf",
+      "n": 3000,
+      "source_row_text_gold_checks": true
+    },
+    {
+      "member": "UEP_Reviewer_Package/04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_lora_sparse-ON_clap/results/all_folds_predictions.xlsx",
+      "sha256": "c62db158edc7137965cb3763ebfdc732406733a0ae0ef3a8dedf24e91b331268",
+      "n": 3000,
+      "source_row_text_gold_checks": true
+    },
+    {
+      "unchanged_predictions": "outputs/configuration_sensitivity/clap_aligned_predictions.csv",
+      "sha256": "a9b368c732a7ad7f34ce98035647581fa019270f6145b7ceb30119a7dde022ca"
+    },
+    {
+      "member": "UEP_Reviewer_Package/04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_dora_sparse-ON_pan/results/all_folds_predictions.xlsx",
+      "sha256": "cc9d000fb850e345012ee0c2d46501aaca58f4fd427625bda1dd6919a54a4470",
+      "n": 1390,
+      "source_row_text_gold_checks": true
+    },
+    {
+      "member": "UEP_Reviewer_Package/04_PEFT/outputs/Sparse_ON/corrected_sparse_finetune_outputs_lora_sparse-ON_pan/results/all_folds_predictions.xlsx",
+      "sha256": "e36382e3fc4f15eaa6e6bc1a3d6ef03b561bec50eecf40ec1c27e02821ceac90",
+      "n": 1390,
+      "source_row_text_gold_checks": true
+    },
+    {
+      "unchanged_predictions": "outputs/configuration_sensitivity/pan_aligned_predictions.csv",
+      "sha256": "2e8fffa7eae8cc210ba722db0a595e9d2ae3e4f22c93e016b9da06538386b3f8"
+    }
+  ]
+}

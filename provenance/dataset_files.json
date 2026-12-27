@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "path": "01_Datasets/CLAP/3000 review.csv",
+      "bytes": 407431,
+      "sha256": "d5f92d3f8061b54268c8e604ac14676874240df4bbbce3e0204030cd882afcff"
+    },
+    {
+      "path": "01_Datasets/F-Droid/HLT_2841_Crashes_FeatureBugs.xlsx",
+      "bytes": 275711,
+      "sha256": "ee36b16ece720ba26b25390b819e8849cb29bb7df9a18183007e1791e5826652"
+    },
+    {
+      "path": "01_Datasets/Pan/Pan Dataset.xlsx",
+      "bytes": 83232,
+      "sha256": "14dc3b48ccf667c5433021b95c3ec0bc26fa29e07fa7c8e4a9f4ed9838f36293"
+    }
+  ],
+  "original_source_archive_sha256": "38b1c90d5c2bbd20b09f18bc7d3624ed765e111226b2b335089a2f7ea41d7e33",
+  "release_note": "Exact benchmark bytes retained from the audited original release; immutable upstream dataset release tags were not recorded in that archive.",
+  "source_publications_from_supplied_manuscript": {
+    "Pan": "[6] S. Panichella, A. Di Sorbo, E. Guzman, C. A. Visaggio, G. Canfora, and H. C. Gall, \"How can I improve my app? Classifying user reviews for software maintenance and evolution,\" in Proc. IEEE Int. Conf. Softw. Maintenance Evol. (ICSME), 2015, pp. 281\u2013290.",
+    "CLAP": "[26] S. Scalabrino, G. Bavota, B. Russo, M. Di Penta, and R. Oliveto, \u201cListening to the crowd for the release planning of mobile apps,\u201d IEEE Trans. Softw. Eng., vol. 45, no. 1, pp. 68\u201386, Jan. 2019, doi: 10.1109/TSE.2017.2759112.",
+    "F-Droid": "[27] G. Grano, A. Ciurumelea, S. Panichella, F. Palomba, and H. C. Gall, \u201cExploring the integration of user feedback in automated testing of Android applications,\u201d in Proc. IEEE 25th Int. Conf. Software Analysis, Evolution and Reengineering (SANER), 2018, pp. 72\u201383, doi: 10.1109/SANER.2018.8330198."
+  }
+}

@@ -1,0 +1,6 @@
+# Optional original inference branches, not installed or re-executed by the PEFT audit.
+# Core dependencies are pinned separately in requirements.txt.
+sentence-transformers
+sentencepiece
+openai
+

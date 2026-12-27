@@ -1,0 +1,70 @@
+dataset,paradigm,family,model,configuration,macro_f1,score_aggregation,latency_ms
+F-Droid,Zero-Shot,Embedding,ALBERT,ALBERT,0.6126,Full dataset,10.025000
+CLAP,Zero-Shot,Embedding,ALBERT,ALBERT,0.0975,Full dataset,10.151000
+Pan,Zero-Shot,Embedding,ALBERT,ALBERT,0.4107,Full dataset,11.421000
+F-Droid,Zero-Shot,Embedding,MPNet,MPNet,0.4991,Full dataset,14.283000
+CLAP,Zero-Shot,Embedding,MPNet,MPNet,0.2388,Full dataset,14.648000
+Pan,Zero-Shot,Embedding,MPNet,MPNet,0.4613,Full dataset,15.951000
+F-Droid,Zero-Shot,Embedding,BERT,BERT,0.6197,Full dataset,8.920000
+CLAP,Zero-Shot,Embedding,BERT,BERT,0.1688,Full dataset,9.345000
+Pan,Zero-Shot,Embedding,BERT,BERT,0.4242,Full dataset,10.349000
+F-Droid,Zero-Shot,Embedding,DistilBERT,DistilBERT,0.6777,Full dataset,5.424000
+CLAP,Zero-Shot,Embedding,DistilBERT,DistilBERT,0.2193,Full dataset,5.293000
+Pan,Zero-Shot,Embedding,DistilBERT,DistilBERT,0.3513,Full dataset,6.721000
+F-Droid,Zero-Shot,Embedding,MiniLM,MiniLM,0.6572,Full dataset,8.443000
+CLAP,Zero-Shot,Embedding,MiniLM,MiniLM,0.2135,Full dataset,8.579000
+Pan,Zero-Shot,Embedding,MiniLM,MiniLM,0.4900,Full dataset,10.621000
+F-Droid,Zero-Shot,Embedding,RoBERTa,RoBERTa,0.6561,Full dataset,9.107000
+CLAP,Zero-Shot,Embedding,RoBERTa,RoBERTa,0.1170,Full dataset,9.618000
+Pan,Zero-Shot,Embedding,RoBERTa,RoBERTa,0.3801,Full dataset,10.568000
+F-Droid,Zero-Shot,Embedding,XLNet,XLNet,0.3047,Full dataset,17.395000
+CLAP,Zero-Shot,Embedding,XLNet,XLNet,0.0566,Full dataset,18.020000
+Pan,Zero-Shot,Embedding,XLNet,XLNet,0.1987,Full dataset,18.779000
+F-Droid,Zero-Shot,NLI,BART-MNLI,BART-MNLI,0.5154,Full dataset,34.303000
+CLAP,Zero-Shot,NLI,BART-MNLI,BART-MNLI,0.4593,Full dataset,115.906000
+Pan,Zero-Shot,NLI,BART-MNLI,BART-MNLI,0.4542,Full dataset,68.774000
+F-Droid,Zero-Shot,NLI,CE-DeBERTa,CE-DeBERTa,0.4769,Full dataset,40.284000
+CLAP,Zero-Shot,NLI,CE-DeBERTa,CE-DeBERTa,0.2351,Full dataset,136.675000
+Pan,Zero-Shot,NLI,CE-DeBERTa,CE-DeBERTa,0.4604,Full dataset,79.921000
+F-Droid,Zero-Shot,NLI,DeBERTa-v3,DeBERTa-v3,0.5251,Full dataset,81.569000
+CLAP,Zero-Shot,NLI,DeBERTa-v3,DeBERTa-v3,0.4600,Full dataset,279.258000
+Pan,Zero-Shot,NLI,DeBERTa-v3,DeBERTa-v3,0.5369,Full dataset,162.007000
+F-Droid,Zero-Shot,NLI,RoBERTa-MNLI,RoBERTa-MNLI,0.6471,Full dataset,29.844000
+CLAP,Zero-Shot,NLI,RoBERTa-MNLI,RoBERTa-MNLI,0.3063,Full dataset,104.018000
+Pan,Zero-Shot,NLI,RoBERTa-MNLI,RoBERTa-MNLI,0.4842,Full dataset,60.201000
+F-Droid,Zero-Shot,LLM,Meta-Llama-3-8B-Instruct,Instruction-only,0.6186,Full dataset,347.453000
+CLAP,Zero-Shot,LLM,Meta-Llama-3-8B-Instruct,Instruction-only,0.3994,Full dataset,570.114000
+Pan,Zero-Shot,LLM,Meta-Llama-3-8B-Instruct,Instruction-only,0.5268,Full dataset,229.388000
+F-Droid,Prompting,LLM,Meta-Llama-3-8B-Instruct,Few-Shot,0.5679,Full dataset,3809.9000
+CLAP,Prompting,LLM,Meta-Llama-3-8B-Instruct,Few-Shot,0.3187,Full dataset,11074.6000
+Pan,Prompting,LLM,Meta-Llama-3-8B-Instruct,Few-Shot,0.3676,Full dataset,7517.6000
+F-Droid,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+ZS,0.4589,Full dataset,336.1000
+CLAP,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+ZS,0.5284,Full dataset,245.6000
+Pan,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+ZS,0.5369,Full dataset,230.1000
+F-Droid,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+FS,0.6219,Full dataset,1019.3000
+CLAP,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+FS,0.6229,Full dataset,1153.6000
+Pan,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+FS,0.6405,Full dataset,216.2000
+F-Droid,Prompting,LLM,Meta-Llama-3-8B-Instruct,CoT+ZS,0.4164,Full dataset,359.9000
+CLAP,Prompting,LLM,Meta-Llama-3-8B-Instruct,CoT+ZS,0.5193,Full dataset,282.1000
+Pan,Prompting,LLM,Meta-Llama-3-8B-Instruct,CoT+ZS,0.5648,Full dataset,219.0000
+F-Droid,Prompting,LLM,Meta-Llama-3-8B-Instruct,CoT+FS,0.5223,Full dataset,3027.0000
+CLAP,Prompting,LLM,Meta-Llama-3-8B-Instruct,CoT+FS,0.5778,Full dataset,2885.5000
+Pan,Prompting,LLM,Meta-Llama-3-8B-Instruct,CoT+FS,0.6564,Full dataset,215.7000
+F-Droid,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+CoT+ZS,0.4516,Full dataset,301.7000
+CLAP,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+CoT+ZS,0.5146,Full dataset,266.5000
+Pan,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+CoT+ZS,0.5624,Full dataset,210.2000
+F-Droid,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+CoT+FS,0.5474,Full dataset,315.5000
+CLAP,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+CoT+FS,0.6724,Full dataset,214.4000
+Pan,Prompting,LLM,Meta-Llama-3-8B-Instruct,Persona+CoT+FS,0.6434,Full dataset,218.3000
+F-Droid,PEFT,LLM,Meta-Llama-3-8B-Instruct,LoRA + Sparse ON,0.9108,Mean of ten folds,11.43
+CLAP,PEFT,LLM,Meta-Llama-3-8B-Instruct,LoRA + Sparse ON,0.7922,Mean of ten folds,9.52
+Pan,PEFT,LLM,Meta-Llama-3-8B-Instruct,LoRA + Sparse ON,0.7528,Mean of ten folds,6.83
+F-Droid,PEFT,LLM,Meta-Llama-3-8B-Instruct,LoRA + Sparse OFF,0.9146,Mean of ten folds,11.04
+CLAP,PEFT,LLM,Meta-Llama-3-8B-Instruct,LoRA + Sparse OFF,0.8355,Mean of ten folds,9.39
+Pan,PEFT,LLM,Meta-Llama-3-8B-Instruct,LoRA + Sparse OFF,0.7663,Mean of ten folds,6.87
+F-Droid,PEFT,LLM,Meta-Llama-3-8B-Instruct,DoRA + Sparse ON,0.9085,Mean of ten folds,19.00
+CLAP,PEFT,LLM,Meta-Llama-3-8B-Instruct,DoRA + Sparse ON,0.7922,Mean of ten folds,16.05
+Pan,PEFT,LLM,Meta-Llama-3-8B-Instruct,DoRA + Sparse ON,0.7499,Mean of ten folds,11.95
+F-Droid,PEFT,LLM,Meta-Llama-3-8B-Instruct,DoRA + Sparse OFF,0.9149,Mean of ten folds,18.68
+CLAP,PEFT,LLM,Meta-Llama-3-8B-Instruct,DoRA + Sparse OFF,0.8345,Mean of ten folds,15.88
+Pan,PEFT,LLM,Meta-Llama-3-8B-Instruct,DoRA + Sparse OFF,0.7641,Mean of ten folds,11.63

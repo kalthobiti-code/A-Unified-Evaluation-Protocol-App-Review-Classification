@@ -1,0 +1,10 @@
+﻿dataset,paradigm,n
+f-droid,Zero-Shot,13
+f-droid,Prompting,14
+f-droid,PEFT,4
+clap,Zero-Shot,13
+clap,Prompting,13
+clap,PEFT,22
+pan,Zero-Shot,13
+pan,Prompting,13
+pan,PEFT,13

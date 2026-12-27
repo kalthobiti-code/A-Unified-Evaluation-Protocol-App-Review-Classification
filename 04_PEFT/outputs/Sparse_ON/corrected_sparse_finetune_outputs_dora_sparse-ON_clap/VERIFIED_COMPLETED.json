@@ -1,0 +1,15 @@
+{
+  "dataset": "clap",
+  "method": "dora",
+  "sparse_on": true,
+  "folds": 10,
+  "n": 3000,
+  "fold_mean_macro_f1": 0.7922354057326346,
+  "fold_sd_macro_f1": 0.04574827428508382,
+  "fold_mean_weighted_f1": 0.8786882365450545,
+  "pooled_macro_f1": 0.7965244066923283,
+  "pooled_weighted_f1": 0.8795473429840006,
+  "pooled_accuracy": 0.8816666666666667,
+  "all_folds_predictions_sha256": "c458935ea7082dc61bafa29a30a6844f020cef0a81dee65ffcb49bd4e1d6f4cf",
+  "results_path": "/home/ubuntu/uep-sparse-six/jobs/clap_dora_sparse_ON/corrected_sparse_finetune_outputs_dora_sparse-ON_clap/results"
+}

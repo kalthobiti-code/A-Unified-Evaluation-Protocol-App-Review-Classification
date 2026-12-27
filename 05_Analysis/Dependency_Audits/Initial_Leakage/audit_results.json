@@ -1,0 +1,322 @@
+{
+  "archive": "/workspace/scratch/357a65ce9dbe/outputs/release_1_0_3/Replication_Package_v1.0.3.zip",
+  "md5": "30951a84c7f4f4db4397290620fbe2d3",
+  "sha256": "38b1c90d5c2bbd20b09f18bc7d3624ed765e111226b2b335089a2f7ea41d7e33",
+  "datasets": {
+    "clap": {
+      "file": "Replication_Package_v1.0.3/01_Datasets/CLAP/3000 review.csv",
+      "n": 3000,
+      "columns": [
+        "review",
+        "category"
+      ],
+      "class_counts": {
+        "OTHER": 1505,
+        "BUG": 764,
+        "FEATURE": 333,
+        "PERFORMANCE": 135,
+        "USABILITY": 107,
+        "ENERGY": 106,
+        "SECURITY": 50
+      },
+      "exact_duplicate_text_groups": 14,
+      "exact_duplicate_rows_all_members": 28,
+      "exact_duplicate_excess_rows": 14,
+      "normalized_duplicate_groups": 14,
+      "normalized_duplicate_rows_all_members": 28,
+      "test_rows_exact_outer_train_overlap": 22,
+      "test_rows_exact_gradient_train_overlap": 20,
+      "test_rows_normalized_outer_train_overlap": 22,
+      "near_distinct_normalized_text_pairs": 6,
+      "near_cross_fold_pairs": 6,
+      "test_rows_near_other_fold": 12,
+      "stored_prediction_checks": [
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Dora with spars on/finetune_outputs_dora_sparse-ON_clap/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Lora with spars on/finetune_outputs_lora_sparse-ON_clap/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only Dora/finetune_outputs_dora_sparse-OFF_clap/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only lora/finetune_outputs_lora_sparse-OFF_clap/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        }
+      ],
+      "archived_rerun_fold_checks": []
+    },
+    "f-droid": {
+      "file": "Replication_Package_v1.0.3/01_Datasets/F-Droid/HLT_2841_Crashes_FeatureBugs.xlsx",
+      "n": 2841,
+      "columns": [
+        "review",
+        "classification"
+      ],
+      "class_counts": {
+        "FEATURE & UI BUGS": 1639,
+        "CRASHES": 1202
+      },
+      "exact_duplicate_text_groups": 98,
+      "exact_duplicate_rows_all_members": 207,
+      "exact_duplicate_excess_rows": 109,
+      "normalized_duplicate_groups": 98,
+      "normalized_duplicate_rows_all_members": 207,
+      "test_rows_exact_outer_train_overlap": 185,
+      "test_rows_exact_gradient_train_overlap": 166,
+      "test_rows_normalized_outer_train_overlap": 185,
+      "near_distinct_normalized_text_pairs": 5,
+      "near_cross_fold_pairs": 5,
+      "test_rows_near_other_fold": 10,
+      "stored_prediction_checks": [
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Dora with spars on/finetune_outputs_dora_sparse-ON_f-droid/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Lora with spars on/finetune_outputs_lora_sparse-ON_f-droid/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only Dora/finetune_outputs_dora_sparse-OFF_f-droid/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only lora/finetune_outputs_lora_sparse-OFF_f-droid/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        }
+      ],
+      "archived_rerun_fold_checks": [
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold1_train_original.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold1_test.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold1_validation.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold1_train_actual_after_val_split.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold2_train_original.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold2_test.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold2_validation.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold2_train_actual_after_val_split.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold3_train_original.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold3_test.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold3_validation.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold3_train_actual_after_val_split.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold4_train_original.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold4_test.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold4_validation.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold4_train_actual_after_val_split.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold5_train_original.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold5_test.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold5_validation.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold5_train_actual_after_val_split.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold6_train_original.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold6_test.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold6_validation.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold6_train_actual_after_val_split.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold7_train_original.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold7_test.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold7_validation.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold7_train_actual_after_val_split.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold8_train_original.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold8_test.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold8_validation.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold8_train_actual_after_val_split.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold9_train_original.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold9_test.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold9_validation.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold9_train_actual_after_val_split.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold10_train_original.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold10_test.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold10_validation.csv",
+          "matches_reconstructed_order": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/Reproducibility_Rerun/results/finetune_outputs_dora_sparse-ON_f-droid/fold_files/fold10_train_actual_after_val_split.csv",
+          "matches_reconstructed_order": true
+        }
+      ]
+    },
+    "pan": {
+      "file": "Replication_Package_v1.0.3/01_Datasets/Pan/Pan Dataset.xlsx",
+      "n": 1390,
+      "columns": [
+        "id",
+        "review",
+        "class"
+      ],
+      "class_counts": {
+        "information giving": 603,
+        "problem discovery": 494,
+        "feature request": 192,
+        "information seeking": 101
+      },
+      "exact_duplicate_text_groups": 11,
+      "exact_duplicate_rows_all_members": 37,
+      "exact_duplicate_excess_rows": 26,
+      "normalized_duplicate_groups": 11,
+      "normalized_duplicate_rows_all_members": 37,
+      "test_rows_exact_outer_train_overlap": 35,
+      "test_rows_exact_gradient_train_overlap": 33,
+      "test_rows_normalized_outer_train_overlap": 35,
+      "near_distinct_normalized_text_pairs": 7,
+      "near_cross_fold_pairs": 7,
+      "test_rows_near_other_fold": 12,
+      "stored_prediction_checks": [
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Dora with spars on/finetune_outputs_dora_sparse-ON_pan/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/Lora with spars on/finetune_outputs_lora_sparse-ON_pan/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only Dora/finetune_outputs_dora_sparse-OFF_pan/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        },
+        {
+          "file": "Replication_Package_v1.0.3/04_PEFT/outputs/only lora/finetune_outputs_lora_sparse-OFF_pan/results/all_folds_predictions.xlsx",
+          "test_rows_and_labels_match": true,
+          "reported_sizes_match_reconstruction": true
+        }
+      ],
+      "archived_rerun_fold_checks": [],
+      "id_provenance": {
+        "unique_ids": 1176,
+        "repeated_id_groups": 177,
+        "rows_in_repeated_id_groups": 391,
+        "repeated_id_groups_spanning_folds": 163,
+        "test_rows_whose_id_appears_in_outer_train": 363,
+        "interpretation": "The meaning and global uniqueness of id must be verified against the original source; no assumption that these are review IDs."
+      }
+    }
+  }
+}

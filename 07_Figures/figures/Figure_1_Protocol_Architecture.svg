@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504.566929pt" height="428pt" viewBox="0 0 504.566929 428" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Architecture of the Proposed Unified Evaluation Protocol</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Architecture of the Proposed Unified Evaluation Protocol</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 428 
+L 504.566929 428 
+L 504.566929 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 111 4 
+L 394 4 
+L 394 38 
+L 111 38 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #f5f6f7; stroke: #626970; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 5 51 
+L 170 51 
+L 170 110 
+L 5 110 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #f5f6f7; stroke: #626970; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 170 51 
+L 335 51 
+L 335 110 
+L 170 110 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #f5f6f7; stroke: #626970; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 335 51 
+L 500 51 
+L 500 110 
+L 335 110 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #f5f6f7; stroke: #626970; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 5 132 
+L 364 132 
+L 364 309 
+L 5 309 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #ffffff; stroke: #202124; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 13 178 
+L 122 178 
+L 122 245 
+L 13 245 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #f5f6f7; stroke: #595959; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 130 178 
+L 239 178 
+L 239 245 
+L 130 245 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #eaf4fa; stroke: #0072b2; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 247 178 
+L 356 178 
+L 356 245 
+L 247 245 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #fdf0e6; stroke: #d55e00; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 47 263 
+L 322 263 
+L 322 301 
+L 47 301 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #f5f6f7; stroke: #626970; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 386 132 
+L 499 132 
+L 499 215 
+L 386 215 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #f6f0fa; stroke-dasharray: 3.8,2.47; stroke-dashoffset: 0; stroke: #8064a2; stroke-width: 0.95; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 5 343 
+L 124 343 
+L 124 377 
+L 5 377 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #ffffff; stroke: #626970; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 130 343 
+L 249 343 
+L 249 377 
+L 130 377 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #ffffff; stroke: #626970; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 255 343 
+L 374 343 
+L 374 377 
+L 255 377 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #ffffff; stroke: #626970; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 380 343 
+L 499 343 
+L 499 377 
+L 380 377 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #ffffff; stroke: #626970; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 72 396 
+L 433 396 
+L 433 422 
+L 72 422 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #f5f6f7; stroke: #626970; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 252.5 38 
+L 252.5 44 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 87.5 44 
+L 417.5 44 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 87.5 44 
+L 87.5 51 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 252.5 44 
+L 252.5 51 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 417.5 44 
+L 417.5 51 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 87.5 110 
+L 87.5 116 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 252.5 110 
+L 252.5 116 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 417.5 110 
+L 417.5 116 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 87.5 116 
+L 417.5 116 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 252.5 116 
+L 252.5 124 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 184.5 124 
+L 442.5 124 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 184.5 124 
+L 184.5 132 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 442.5 124 
+L 442.5 132 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke-dasharray: 3.32,2.158; stroke-dashoffset: 0; stroke: #8064a2; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 184.5 166 
+L 184.5 171 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 67.5 171 
+L 301.5 171 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 67.5 171 
+L 67.5 178 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 184.5 171 
+L 184.5 178 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 301.5 171 
+L 301.5 178 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 67.5 245 
+L 67.5 253 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 184.5 245 
+L 184.5 253 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 301.5 245 
+L 301.5 253 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 67.5 253 
+L 301.5 253 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 184.5 253 
+L 184.5 263 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 184.5 309 
+L 184.5 318 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 64.5 318 
+L 377 318 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 377 318 
+L 377 330 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 442.5 215 
+L 442.5 330 
+L 377 330 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke-dasharray: 3.32,2.158; stroke-dashoffset: 0; stroke: #8064a2; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 377 330 
+L 377 336 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 314.5 336 
+L 439.5 336 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 64.5 318 
+L 64.5 343 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 189.5 318 
+L 189.5 343 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 314.5 336 
+L 314.5 343 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 439.5 336 
+L 439.5 343 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 64.5 377 
+L 64.5 386 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 189.5 377 
+L 189.5 386 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 314.5 377 
+L 314.5 386 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 439.5 377 
+L 439.5 386 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 64.5 386 
+L 439.5 386 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 252.5 386 
+L 252.5 396 
+" clip-path="url(#p2a21f7b887)" style="fill: none; stroke: #626970; stroke-width: 0.83"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 87.5 51 
+L 85.42 46.4 
+L 89.58 46.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 252.5 51 
+L 250.42 46.4 
+L 254.58 46.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 417.5 51 
+L 415.42 46.4 
+L 419.58 46.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 184.5 132 
+L 182.42 127.4 
+L 186.58 127.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 442.5 132 
+L 440.42 127.4 
+L 444.58 127.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #8064a2"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 67.5 178 
+L 65.42 173.4 
+L 69.58 173.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 184.5 178 
+L 182.42 173.4 
+L 186.58 173.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 301.5 178 
+L 299.42 173.4 
+L 303.58 173.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 184.5 263 
+L 182.42 258.4 
+L 186.58 258.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 377 330 
+L 374.92 325.4 
+L 379.08 325.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 377 330 
+L 381.6 327.92 
+L 381.6 332.08 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #8064a2"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 64.5 343 
+L 62.42 338.4 
+L 66.58 338.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 189.5 343 
+L 187.42 338.4 
+L 191.58 338.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 314.5 343 
+L 312.42 338.4 
+L 316.58 338.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 439.5 343 
+L 437.42 338.4 
+L 441.58 338.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 252.5 396 
+L 250.42 391.4 
+L 254.58 391.4 
+z
+" clip-path="url(#p2a21f7b887)" style="fill: #626970"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="252.5" y="18.215234" transform="rotate(-0 252.5 18.215234)">Common Benchmarks</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.4px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="252.5" y="28.672188" transform="rotate(-0 252.5 28.672188)">F-Droid · CLAP · Pan</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="87.5" y="64.956641" transform="rotate(-0 87.5 64.956641)">Standardized</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.35px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="87.5" y="75.659258" transform="rotate(-0 87.5 75.659258)">Benchmark instances, label taxonomies</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.35px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="87.5" y="86.659258" transform="rotate(-0 87.5 86.659258)">and evaluation metrics</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.35px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="87.5" y="97.659258" transform="rotate(-0 87.5 97.659258)">Shared checkpoint in LLaMA comparison</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="252.5" y="64.956641" transform="rotate(-0 252.5 64.956641)">Controlled</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.35px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="252.5" y="75.659258" transform="rotate(-0 252.5 75.659258)">Random seeds and hardware/software</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.35px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="252.5" y="86.659258" transform="rotate(-0 252.5 86.659258)">conditions where applicable</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="417.5" y="64.935859" transform="rotate(-0 417.5 64.935859)">Paradigm-specific</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.35px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="417.5" y="75.659258" transform="rotate(-0 417.5 75.659258)">Prompt construction, training,</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.35px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="417.5" y="86.659258" transform="rotate(-0 417.5 86.659258)">cross-validation and training-only</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.35px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="417.5" y="97.659258" transform="rotate(-0 417.5 97.659258)">oversampling</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="184.5" y="148.820469" transform="rotate(-0 184.5 148.820469)">Main Cross-Paradigm Comparison</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.9px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="184.5" y="161.301484" transform="rotate(-0 184.5 161.301484)">Shared base checkpoint: Meta-Llama-3-8B-Instruct</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="67.5" y="192.404922" transform="rotate(-0 67.5 192.404922)">Zero-Shot Inference</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.4px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="67.5" y="204.172188" transform="rotate(-0 67.5 204.172188)">Instruction-only</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.4px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="67.5" y="216.172188" transform="rotate(-0 67.5 216.172188)">Single-pass predictions</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="184.5" y="192.435859" transform="rotate(-0 184.5 192.435859)">Prompting</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.4px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="184.5" y="204.172188" transform="rotate(-0 184.5 204.172188)">Seven configurations</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.4px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="184.5" y="216.172188" transform="rotate(-0 184.5 216.172188)">Single-pass predictions</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="301.5" y="192.456641" transform="rotate(-0 301.5 192.456641)">PEFT</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.25px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="301.5" y="202.333398" transform="rotate(-0 301.5 202.333398)">LoRA / DoRA × Compound</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.25px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="301.5" y="212.533398" transform="rotate(-0 301.5 212.533398)">Sparse Attention ON / OFF</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.25px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="301.5" y="222.733398" transform="rotate(-0 301.5 222.733398)">Ten-fold cross-validation</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.25px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="301.5" y="232.933398" transform="rotate(-0 301.5 232.933398)">Out-of-fold predictions</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="184.5" y="275.635859" transform="rotate(-0 184.5 275.635859)">Instance-Level Prediction Alignment</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.4px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="184.5" y="285.772187" transform="rotate(-0 184.5 285.772187)">Common evaluation instances and labels</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.4px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="184.5" y="296.172188" transform="rotate(-0 184.5 296.172188)">One prediction per instance per configuration</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 9.7px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(405.846883 146.846661)">Complementary</text>
+    <text style="font-weight: 700; font-size: 9.7px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(415.280133 156.170058)">Evaluations</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.45px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(399.987258 172.124153)">Embedding-based and</text>
+    <text style="font-size: 8.45px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(408.215445 180.246082)">NLI-based models</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.45px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(411.266027 197.124153)">Additional LLMs,</text>
+    <text style="font-size: 8.45px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(410.091609 205.246082)">including GPT-4o</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(42.534562 357.935458)">Statistical</text>
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(46.147031 366.874386)">analysis</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(165.727602 357.935458)">Qualitative</text>
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(158.999633 366.874386)">error analysis</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(284.268461 357.935458)">Classification</text>
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(286.333352 366.874386)">performance</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(406.954359 357.935458)">Computational</text>
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Liberation Sans', Arial, sans-serif; fill: #202124" transform="translate(418.050422 366.874386)">efficiency</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 9.55px; font-family: 'Liberation Sans', Arial, sans-serif; text-anchor: middle; fill: #202124" x="252.5" y="411.46957" transform="rotate(-0 252.5 411.46957)">Comparative Conclusions Within Explicit Validity Boundaries</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2a21f7b887">
+   <rect x="0" y="0" width="504.566929" height="428"/>
+  </clipPath>
+ </defs>
+</svg>

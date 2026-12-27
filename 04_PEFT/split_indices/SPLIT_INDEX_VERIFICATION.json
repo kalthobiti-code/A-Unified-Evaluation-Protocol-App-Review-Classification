@@ -1,0 +1,279 @@
+{
+  "status": "PASS",
+  "identity": "Zero-based row position in the exact packaged dataset file; no deduplication.",
+  "provenance": "Reconstructed from archived split algorithms; all 120 current held-out exports verified. Not falsely described as saved index files from original training.",
+  "seed": 42,
+  "fold_checks": [
+    {
+      "dataset": "f-droid",
+      "fold": 1,
+      "train": 2300,
+      "validation": 256,
+      "test": 285,
+      "train_oversampled": 2654,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "f-droid",
+      "fold": 2,
+      "train": 2301,
+      "validation": 256,
+      "test": 284,
+      "train_oversampled": 2656,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "f-droid",
+      "fold": 3,
+      "train": 2301,
+      "validation": 256,
+      "test": 284,
+      "train_oversampled": 2654,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "f-droid",
+      "fold": 4,
+      "train": 2301,
+      "validation": 256,
+      "test": 284,
+      "train_oversampled": 2654,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "f-droid",
+      "fold": 5,
+      "train": 2301,
+      "validation": 256,
+      "test": 284,
+      "train_oversampled": 2654,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "f-droid",
+      "fold": 6,
+      "train": 2301,
+      "validation": 256,
+      "test": 284,
+      "train_oversampled": 2654,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "f-droid",
+      "fold": 7,
+      "train": 2301,
+      "validation": 256,
+      "test": 284,
+      "train_oversampled": 2654,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "f-droid",
+      "fold": 8,
+      "train": 2301,
+      "validation": 256,
+      "test": 284,
+      "train_oversampled": 2654,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "f-droid",
+      "fold": 9,
+      "train": 2301,
+      "validation": 256,
+      "test": 284,
+      "train_oversampled": 2654,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "f-droid",
+      "fold": 10,
+      "train": 2301,
+      "validation": 256,
+      "test": 284,
+      "train_oversampled": 2654,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "clap",
+      "fold": 1,
+      "train": 2430,
+      "validation": 270,
+      "test": 300,
+      "train_oversampled": 8533,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "clap",
+      "fold": 2,
+      "train": 2430,
+      "validation": 270,
+      "test": 300,
+      "train_oversampled": 8533,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "clap",
+      "fold": 3,
+      "train": 2430,
+      "validation": 270,
+      "test": 300,
+      "train_oversampled": 8533,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "clap",
+      "fold": 4,
+      "train": 2430,
+      "validation": 270,
+      "test": 300,
+      "train_oversampled": 8533,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "clap",
+      "fold": 5,
+      "train": 2430,
+      "validation": 270,
+      "test": 300,
+      "train_oversampled": 8533,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "clap",
+      "fold": 6,
+      "train": 2430,
+      "validation": 270,
+      "test": 300,
+      "train_oversampled": 8540,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "clap",
+      "fold": 7,
+      "train": 2430,
+      "validation": 270,
+      "test": 300,
+      "train_oversampled": 8540,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "clap",
+      "fold": 8,
+      "train": 2430,
+      "validation": 270,
+      "test": 300,
+      "train_oversampled": 8540,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "clap",
+      "fold": 9,
+      "train": 2430,
+      "validation": 270,
+      "test": 300,
+      "train_oversampled": 8540,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "clap",
+      "fold": 10,
+      "train": 2430,
+      "validation": 270,
+      "test": 300,
+      "train_oversampled": 8540,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "pan",
+      "fold": 1,
+      "train": 1125,
+      "validation": 126,
+      "test": 139,
+      "train_oversampled": 1952,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "pan",
+      "fold": 2,
+      "train": 1125,
+      "validation": 126,
+      "test": 139,
+      "train_oversampled": 1952,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "pan",
+      "fold": 3,
+      "train": 1125,
+      "validation": 126,
+      "test": 139,
+      "train_oversampled": 1948,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "pan",
+      "fold": 4,
+      "train": 1125,
+      "validation": 126,
+      "test": 139,
+      "train_oversampled": 1948,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "pan",
+      "fold": 5,
+      "train": 1125,
+      "validation": 126,
+      "test": 139,
+      "train_oversampled": 1948,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "pan",
+      "fold": 6,
+      "train": 1125,
+      "validation": 126,
+      "test": 139,
+      "train_oversampled": 1952,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "pan",
+      "fold": 7,
+      "train": 1125,
+      "validation": 126,
+      "test": 139,
+      "train_oversampled": 1952,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "pan",
+      "fold": 8,
+      "train": 1125,
+      "validation": 126,
+      "test": 139,
+      "train_oversampled": 1952,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "pan",
+      "fold": 9,
+      "train": 1125,
+      "validation": 126,
+      "test": 139,
+      "train_oversampled": 1952,
+      "current_prediction_exports_checked": 4
+    },
+    {
+      "dataset": "pan",
+      "fold": 10,
+      "train": 1125,
+      "validation": 126,
+      "test": 139,
+      "train_oversampled": 1952,
+      "current_prediction_exports_checked": 4
+    }
+  ],
+  "oversampling": "Only inner training rows, after validation/test exclusion. Duplicate IDs in oversampled training are intentional."
+}

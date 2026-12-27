@@ -1,0 +1,2919 @@
+[
+  {
+    "id": 8,
+    "size": 2,
+    "folds": [
+      4,
+      6
+    ],
+    "texts": [
+      "Now I can  t play game at all.",
+      "It crashes at opening every time!!"
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 38,
+    "size": 2,
+    "folds": [
+      2,
+      4
+    ],
+    "texts": [
+      "I updated my iOS software and it  s not that or my phone.",
+      "I know you can do better, Rovio!"
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 70,
+    "size": 2,
+    "folds": [
+      4,
+      10
+    ],
+    "texts": [
+      "I will say you should make shock so close to the other buttons because I like to use the birds you provide.",
+      "That needs to change."
+    ],
+    "class_labels": [
+      "feature request",
+      "information giving"
+    ]
+  },
+  {
+    "id": 1552,
+    "size": 2,
+    "folds": [
+      1,
+      9
+    ],
+    "texts": [
+      "Why keep on asking when I already said no?",
+      "Second, why not use background update feature of ios7 to do it, rather than the awkward location based method?"
+    ],
+    "class_labels": [
+      "information seeking",
+      "feature request"
+    ]
+  },
+  {
+    "id": 1565,
+    "size": 2,
+    "folds": [
+      6,
+      9
+    ],
+    "texts": [
+      "Why I can  t I upload photos from my camera roll one at a time instead of the entire camera roll?",
+      "Please change this."
+    ],
+    "class_labels": [
+      "information seeking",
+      "feature request"
+    ]
+  },
+  {
+    "id": 1585,
+    "size": 3,
+    "folds": [
+      2,
+      10
+    ],
+    "texts": [
+      "Why no backward compatibility to iOS 6?",
+      "I think it is a huge mistake to do so.",
+      "I have been a Dropbox user for years and, unfortunately, must look for another solution unless an iOS 6 version is made available again."
+    ],
+    "class_labels": [
+      "feature request",
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 1591,
+    "size": 2,
+    "folds": [
+      4
+    ],
+    "texts": [
+      "This should Really be fixed!",
+      "And you still can  t upload videos!!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 1594,
+    "size": 2,
+    "folds": [
+      5,
+      8
+    ],
+    "texts": [
+      "Is it just me, or is anyone else having the problem where the app won  t even open at all?",
+      "I need to save my photos."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request"
+    ]
+  },
+  {
+    "id": 1640,
+    "size": 2,
+    "folds": [
+      2,
+      10
+    ],
+    "texts": [
+      "Please, please FIX this video upload issue.",
+      "\\nI would turn off automatic uploads, but i need my regular photos to upload."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 1645,
+    "size": 2,
+    "folds": [
+      5,
+      7
+    ],
+    "texts": [
+      "Please fix the syncing issues with the iPad app.",
+      "Trying to automate it would be good if it worked, but it doesn  t. ,"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 1646,
+    "size": 2,
+    "folds": [
+      6,
+      8
+    ],
+    "texts": [
+      "Why everything is so white?",
+      "The pictures show a white background just like the iOS7 photo app."
+    ],
+    "class_labels": [
+      "information seeking",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3561,
+    "size": 2,
+    "folds": [
+      2,
+      8
+    ],
+    "texts": [
+      "Our minds need Evernote to actually function today as the creative, thinking creatures we are and unburden us from the voluminous, mundane which informs our thinking.",
+      "While there are still functions which are not yet available on all mobile platforms these do not detract from the unequivocal 5+ rating."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3563,
+    "size": 2,
+    "folds": [
+      2,
+      5
+    ],
+    "texts": [
+      "I was about ready to leave Evernote because it would often crash and lose my thoughts, also the skeumorphic design was painful to look at.",
+      "Never crashes, and it  s so much simpler than the old version."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3566,
+    "size": 2,
+    "folds": [
+      7
+    ],
+    "texts": [
+      "That  s high praise these days, this app does just what I need it to do, and does it well.",
+      "The update downloads, but the the nook says it can  t open the download."
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 3578,
+    "size": 2,
+    "folds": [
+      4,
+      7
+    ],
+    "texts": [
+      "Please stop all the enhancements.",
+      "It was a wonderful app before and now it almost takes a manual to figure out how to use it."
+    ],
+    "class_labels": [
+      "information giving",
+      "feature request"
+    ]
+  },
+  {
+    "id": 3588,
+    "size": 2,
+    "folds": [
+      5,
+      8
+    ],
+    "texts": [
+      "It crashes less often, but still does so.",
+      "\\n\\nSecond, it needs a way to export multiple notes at once to Word so that notes can be edited and compiled into articles and papers for publishing."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request"
+    ]
+  },
+  {
+    "id": 3593,
+    "size": 2,
+    "folds": [
+      1,
+      5
+    ],
+    "texts": [
+      "It crashes occasionally, and the text formatting is bad.",
+      "The problems are obvious, and I wish they  d be fixed."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 3666,
+    "size": 2,
+    "folds": [
+      4,
+      10
+    ],
+    "texts": [
+      "It seemed cool, but I just don  t take that many notes, I thought.",
+      "\\n\\nNow imagine that for invoices, reference photos, old magazines, newspaper articles, kids school awards, receipts, every recipe you own, the manual to your dishwasher, the color of paint in in your living room, the business card of the guy who installed your flooring, etc.\\n\\nWhether we like it or not, we need to acquire the skill of information management."
+    ],
+    "class_labels": [
+      "information giving",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 3671,
+    "size": 2,
+    "folds": [
+      3,
+      6
+    ],
+    "texts": [
+      "You can  t search within a specific notebook without typing in code (very time consuming even IF you can figure out how to do it).",
+      "The list of search results should show the line of the found text, so you can see quickly if that  s what you  re looking for without having to open it."
+    ],
+    "class_labels": [
+      "feature request",
+      "feature request"
+    ]
+  },
+  {
+    "id": 3684,
+    "size": 2,
+    "folds": [
+      3,
+      7
+    ],
+    "texts": [
+      "As of Dec upgrade it still crashes.",
+      "It has become something I rely on but it crashes on my iPhone."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 3720,
+    "size": 2,
+    "folds": [
+      3,
+      9
+    ],
+    "texts": [
+      "I don  t need any other note taking apps to store my notes.",
+      "Every time I have something come up with in my mind, I just simply take a draft in Evernote and tag it as idea\".\""
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3728,
+    "size": 3,
+    "folds": [
+      1,
+      9,
+      10
+    ],
+    "texts": [
+      "So because of this program, I updated my iOS, and it changed its look completely and its stability.",
+      "It crashes every time within 2 minutes of using it.",
+      "Please make it stable, and if possible, bring back the old UI."
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 3747,
+    "size": 2,
+    "folds": [
+      2
+    ],
+    "texts": [
+      "Just installed it on a new iPad; I  m glad I don  t have too much invested in it, because I  m abandoning it over the font size issue.",
+      "The font is smaller than that of any other app I use, and there is NO way to control it, short of using Evernote through a web browser which entirely defeats the purpose."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request"
+    ]
+  },
+  {
+    "id": 3749,
+    "size": 3,
+    "folds": [
+      1,
+      5,
+      8
+    ],
+    "texts": [
+      "s problems with this app , 5,  ptcgkm ,  This is a great app, which I have been using for many years.",
+      "I tried fixing it myself before contacting support, but I made the problem worse.",
+      "\\n\\nI recommend Evernote to everyone I meet."
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3756,
+    "size": 2,
+    "folds": [
+      6,
+      9
+    ],
+    "texts": [
+      "But since IOS7, it crashes and freezes on a website at least once a week.",
+      "The only way I can continue is to go through iTunes to delete the whole app, then reinstall it."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3758,
+    "size": 4,
+    "folds": [
+      5,
+      6,
+      7
+    ],
+    "texts": [
+      "It constantly reports failure to synch, it freezes momentarily between all actions, it crashes here and thee, and the search function sometimes fails to find key words.",
+      "Note, some of my problems may be related with some incompatibility of iPad2 with iOS7.",
+      "The problems I  ve experienced are not as severe as what others are reporting.",
+      "I am still working on EN, but will also be on stand by, and looking for possible alternatives."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery",
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3782,
+    "size": 2,
+    "folds": [
+      1
+    ],
+    "texts": [
+      "Had been five for me, but the update one previous to this broke it for whole tribes of us, and it took them a week to get the fix out (see below).",
+      "How do these things get out of the gate?"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 3783,
+    "size": 2,
+    "folds": [
+      1,
+      7
+    ],
+    "texts": [
+      "My only wish list item would be a URL scheme for passing information to the app or opening a search from elsewhere  something Launch Center Pro could use.",
+      "\\n\\n** iOS Redesign **\\nProps to the Evernote team for not just tweaking the look of their app for iOS 7 like so many others."
+    ],
+    "class_labels": [
+      "feature request",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3786,
+    "size": 5,
+    "folds": [
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "texts": [
+      "Will update rating accordingly.",
+      "Tech support tried to help, and I  m a premium user, but none of them came right out and said what was wrong, something like: 'Sir, you are experiencing what millions of others are experiencing.'",
+      "We have created an unreliable app.",
+      "What happened?",
+      "Just use Notebooks or OneNote."
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery",
+      "information giving",
+      "information seeking",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3791,
+    "size": 2,
+    "folds": [
+      6
+    ],
+    "texts": [
+      "These guys know how to think outside of the box to let a note taking app evolve and immerse itself into your life and business.",
+      "\\n\\nHighly recommended note taking app."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3793,
+    "size": 2,
+    "folds": [
+      6
+    ],
+    "texts": [
+      "I  ve been a loyal EN fan for years but just this week it  s frozen and after reinstalling on both my iPad and iPhone, it crashes each time I open it.",
+      "Holidays are here and I  m a disorganized mess without EN!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3820,
+    "size": 2,
+    "folds": [
+      2,
+      6
+    ],
+    "texts": [
+      "Got the latest update and now it will not open on my phone.",
+      "Please fix this ASAP."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3826,
+    "size": 2,
+    "folds": [
+      2,
+      9
+    ],
+    "texts": [
+      "Now, it crashes when loading.",
+      "Please fix it!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3833,
+    "size": 2,
+    "folds": [
+      1,
+      10
+    ],
+    "texts": [
+      "I count on Evernote for many things across many devices but now the app just crashes on my iPhone 5.",
+      "Please fix it or at least let us know you are working on this ,"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3837,
+    "size": 2,
+    "folds": [
+      4,
+      6
+    ],
+    "texts": [
+      "Just crashes shortly upon launch.",
+      "Evernote please fix ASAP ,"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3844,
+    "size": 2,
+    "folds": [
+      6
+    ],
+    "texts": [
+      "It let me down AT THE HOSPITAL where I needed Medication List, Healthcare Power of Attorney and Living Will.",
+      "Epic FAIL ,"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 3854,
+    "size": 2,
+    "folds": [
+      2,
+      5
+    ],
+    "texts": [
+      "It won  t remain open for more than 10 seconds before it crashes.",
+      "\\n\\nDeletion and reinstallation of the app has yet to resolve the issue."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 3857,
+    "size": 3,
+    "folds": [
+      4,
+      8
+    ],
+    "texts": [
+      "But upon latest upgrade crashes on open.",
+      "Do not upgrade on iPad.",
+      "Very disappointed I can  t access my info as premium user."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 3858,
+    "size": 2,
+    "folds": [
+      7,
+      8
+    ],
+    "texts": [
+      "The newest update crashes repeatedly!",
+      "Do not update!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3862,
+    "size": 2,
+    "folds": [
+      1,
+      9
+    ],
+    "texts": [
+      "After the latest upgrades, there were issues and now it crashes and I cannot access anything.",
+      "Please fix it!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3867,
+    "size": 2,
+    "folds": [
+      1,
+      2
+    ],
+    "texts": [
+      "New version crashes every time on iPhone 5.",
+      "Please get a fix out soon."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request"
+    ]
+  },
+  {
+    "id": 3868,
+    "size": 4,
+    "folds": [
+      2,
+      4,
+      10
+    ],
+    "texts": [
+      "The new version did not crash in my hand because I deleted it in 5 min and went back to the old version by syncing with iTunes library on my PC.",
+      "\\nThe biggest problem for the new version is   people like me having 30 notebooks and 80 tags have big trouble switching between notes.",
+      "You have to tap several times between each switch.",
+      "\\n\\nThe second problem is the ugly interface, probably for matching the ugly icons of iOS 7?"
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery",
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 3872,
+    "size": 2,
+    "folds": [
+      8,
+      10
+    ],
+    "texts": [
+      "'Unable to sync' this is a past problem.",
+      "\\nThought I resolved problem when I uninstalled and reinstalled app on my iPhone."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3886,
+    "size": 2,
+    "folds": [
+      5,
+      8
+    ],
+    "texts": [
+      "I even have the Premium version and bought several books on how to use the tool.",
+      "I think the power just takes a while to understand for each user."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 3891,
+    "size": 3,
+    "folds": [
+      2,
+      5,
+      8
+    ],
+    "texts": [
+      "It tries to open for a few seconds then crashes to home screen.",
+      "I tried uninstalling rebooting reinstall but the same result occurs.",
+      "Please fix this ASAP!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 3907,
+    "size": 3,
+    "folds": [
+      1,
+      4,
+      7
+    ],
+    "texts": [
+      "Sclathos ,  Evernote is not working after upgrade.",
+      "It will open but then it crashes and sometimes re opens on its own.",
+      "You can  t open any notes when it does load."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 3911,
+    "size": 2,
+    "folds": [
+      2,
+      10
+    ],
+    "texts": [
+      "App crashes on update, even after reboot and reinstall.",
+      "Please address issue."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 3914,
+    "size": 3,
+    "folds": [
+      2,
+      4,
+      9
+    ],
+    "texts": [
+      "It  s a great program,  but since the last update last night, it just crashes every time I open it.",
+      "\\n\\nI uninstalled it, reinstalled it, still crashes.",
+      "I uninstalled it, did a clean boot, installed again, still crashes, Evernote, please fix this ASAP."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 12454,
+    "size": 2,
+    "folds": [
+      1
+    ],
+    "texts": [
+      "Pinterest is now my go to resource whenever I need ideas or inspiration for nearly anything in life.",
+      "The only problem is that it  s like a giant vortex where I look up and an hour has passed."
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 12604,
+    "size": 2,
+    "folds": [
+      2,
+      8
+    ],
+    "texts": [
+      "You look further and it was/wasn  t what you expected.",
+      "You have to arrow back using your browser and it takes you ALL The Way Back to the Beginning of scrolling."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 12608,
+    "size": 2,
+    "folds": [
+      7,
+      9
+    ],
+    "texts": [
+      "I  ve learned how to do so many things through Pinterest pins and enjoying pinning items of my own.",
+      "I totally recommend this app."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 12685,
+    "size": 2,
+    "folds": [
+      1,
+      2
+    ],
+    "texts": [
+      ";) I think it could be better by being able to private message someone , though you could block the person from messaging if needed.",
+      "Also I think it could be better if a pin could be deleted from your group board (like for example if it was inappropriate and you didn  t want it on your board), and also if you didn  t need to follow a person back for them to be added to a group board."
+    ],
+    "class_labels": [
+      "feature request",
+      "feature request"
+    ]
+  },
+  {
+    "id": 12920,
+    "size": 2,
+    "folds": [
+      1,
+      8
+    ],
+    "texts": [
+      "Can you try to add some instructions or a replay for when you first join?",
+      "That I need to ask."
+    ],
+    "class_labels": [
+      "feature request",
+      "feature request"
+    ]
+  },
+  {
+    "id": 13003,
+    "size": 2,
+    "folds": [
+      3,
+      8
+    ],
+    "texts": [
+      "I learn a lot from what other folks post  it lacks a reliable search function &amp; it needs to add a setting of BOARDS/PERSONS I FOLLOW.",
+      "Overall it is fun &amp;   provides a lot of good info."
+    ],
+    "class_labels": [
+      "feature request",
+      "information giving"
+    ]
+  },
+  {
+    "id": 13024,
+    "size": 2,
+    "folds": [
+      1,
+      5
+    ],
+    "texts": [
+      "\\n\\nPinterest was crashing on my iPad but seems to be better since the update.",
+      "I don  t like updates that change everything around but I seem to be getting used to how to navigate it."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 13162,
+    "size": 2,
+    "folds": [
+      7,
+      10
+    ],
+    "texts": [
+      "Why aren  t our personal Boards in alpha order the way they come up to pin?",
+      "Why can  t we change the cover photo on our Boards anymore?"
+    ],
+    "class_labels": [
+      "information seeking",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 13231,
+    "size": 2,
+    "folds": [
+      2,
+      7
+    ],
+    "texts": [
+      "I wish there was some type of messenger available.",
+      "It would be nice to be able to respond to pins that have been sent to us with a message."
+    ],
+    "class_labels": [
+      "feature request",
+      "feature request"
+    ]
+  },
+  {
+    "id": 13300,
+    "size": 4,
+    "folds": [
+      5,
+      8,
+      9,
+      10
+    ],
+    "texts": [
+      "Prior to this last update you made some improvements and did update and it was great!",
+      "Then there was this last update :( Now iPad wants to crash sometimes, not anywhere like before but just some.",
+      "And you know it would be great to be able to have more than  350 boards, I have noticed some of the people I follow have more but I can  t figure out how to do it!",
+      "If we could just solve these issues it would be awesome!"
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery",
+      "feature request",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 13353,
+    "size": 2,
+    "folds": [
+      7,
+      10
+    ],
+    "texts": [
+      "Any time I need an idea I come here.",
+      "I can pretty much find everything I need here, and the app is simple to use."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 13388,
+    "size": 2,
+    "folds": [
+      6,
+      9
+    ],
+    "texts": [
+      "My only problem is not being able to stop.",
+      "I can always find projects that I can  t wait to try, and gifts to make for family."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 13495,
+    "size": 2,
+    "folds": [
+      1,
+      10
+    ],
+    "texts": [
+      "When I try to pin from Facebook, half the time it tells me I need to log in first.",
+      "So sometimes I just skip it and email the item to myself."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 13705,
+    "size": 2,
+    "folds": [
+      6,
+      7
+    ],
+    "texts": [
+      "It  s my go to DIY site when the creative juices have failed me.",
+      "I recommend this to everyone."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 13792,
+    "size": 2,
+    "folds": [
+      6,
+      9
+    ],
+    "texts": [
+      "Wow when I first downloaded Pinterest I didn  t expect to be as cool and filled with GREAT ideas as it is!!!",
+      "If u don  t have you are missing out and when you are getting started or don  t have many followers follow me cuz I love Pinterest and I pin every day!!"
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 13798,
+    "size": 2,
+    "folds": [
+      1,
+      3
+    ],
+    "texts": [
+      "I looked at everything wedding when my daughter was planning her event.",
+      "Decks for the backyard was really fun when we were planning our backyard update."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 13845,
+    "size": 2,
+    "folds": [
+      8
+    ],
+    "texts": [
+      "They made a  change some where along the way and I can no longer get this app to open my pinterest account using Facebook on my IPad.",
+      "I think I followed all the instructions properly but still there is a problem."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 13928,
+    "size": 2,
+    "folds": [
+      1,
+      7
+    ],
+    "texts": [
+      "The down side is that it does indeed crash on you everyonce in a while, not constant at all and doesn  t pick up where you left off, and you will be lucky if you find that specific pin again.",
+      "Just remember that it  s probably a good idea to try some things out and see if you like them, if not you can delete it off."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 13931,
+    "size": 2,
+    "folds": [
+      1,
+      6
+    ],
+    "texts": [
+      "I pick up some great ideas, crazy photos, and so on, but occasionally it just puts up colored boxes instead of photos.",
+      "When I posted one image to FB, any time anyone clicked on it, it went to Pinterest without a way back to FB, so I deleted it."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 14023,
+    "size": 2,
+    "folds": [
+      5
+    ],
+    "texts": [
+      "Crashes have been minimized in the last updates, but still crashes on my iPad.",
+      "I sort of wish links would open in chrome like they do on the app, but get why they don  t. Please don  t get much more complex!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 14074,
+    "size": 2,
+    "folds": [
+      3,
+      8
+    ],
+    "texts": [
+      "BUT the app seems to crash a lot!",
+      "I just hope you can fix the crashing problem."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 14125,
+    "size": 2,
+    "folds": [
+      5,
+      10
+    ],
+    "texts": [
+      "It  s useful for event planning, motivation, cooking and pretty much anything you  re looking for.",
+      "I planned my daughters entire baby shower using Pinterest."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 14135,
+    "size": 2,
+    "folds": [
+      1,
+      6
+    ],
+    "texts": [
+      "I don  t like the fact that it always crashes when I  m on my iPad.",
+      "Please fix the crashes on the iPads an it would be worth that fifth star."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 14235,
+    "size": 2,
+    "folds": [
+      4,
+      5
+    ],
+    "texts": [
+      "Pinterest can redefine your life by making you the chef, artist or seamstress you thought you could never be!!",
+      "I LOVE it and highly recommend it to everyone!!"
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 14256,
+    "size": 3,
+    "folds": [
+      4,
+      8,
+      10
+    ],
+    "texts": [
+      "Update 12 28 2013 LOVE Pinterest, but see my request below.",
+      "Please change it BACK to the APP opening when I pin in Safari and/or Chrome.",
+      "Please make an iPad HD version!!"
+    ],
+    "class_labels": [
+      "feature request",
+      "feature request",
+      "feature request"
+    ]
+  },
+  {
+    "id": 14314,
+    "size": 2,
+    "folds": [
+      2,
+      4
+    ],
+    "texts": [
+      "Now I can finally use Pinterest on both.",
+      "I love that you can go to the board that you most recently pinned on."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 14490,
+    "size": 2,
+    "folds": [
+      3,
+      6
+    ],
+    "texts": [
+      "I don  t know why I have so much trouble opening the pins?",
+      "I think it should be easier to open them  and see the full content."
+    ],
+    "class_labels": [
+      "information seeking",
+      "feature request"
+    ]
+  },
+  {
+    "id": 14641,
+    "size": 2,
+    "folds": [
+      1,
+      10
+    ],
+    "texts": [
+      "There are so many inspiring ideas out there and it has taken my creativity to a whole new level.",
+      "The app is little tough to learn at first, that  s why only ?"
+    ],
+    "class_labels": [
+      "information giving",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 14675,
+    "size": 2,
+    "folds": [
+      3,
+      10
+    ],
+    "texts": [
+      "I really recommend it!",
+      "You can  t change the board covers anymore change that please!"
+    ],
+    "class_labels": [
+      "information giving",
+      "feature request"
+    ]
+  },
+  {
+    "id": 14830,
+    "size": 3,
+    "folds": [
+      5,
+      10
+    ],
+    "texts": [
+      "\\n\\nSecondly, you have to get together with apple so I can just pin from my photos on my phone!!",
+      "I have to scroll through a list of randomly organized (rather, NOT organized or DISorganized) names to find the one I need.",
+      "\\n\\nThx, now, can you STOP asking me to rate Pinterest every third or fourth time I try to open it?"
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving",
+      "feature request"
+    ]
+  },
+  {
+    "id": 14933,
+    "size": 2,
+    "folds": [
+      7,
+      8
+    ],
+    "texts": [
+      "I absolutely love Pinterest, and have had no problems with the app!",
+      "You can search and find whatever you could possibly think of, from simple DIY projects to ancient Jewish tombstone inscriptions!"
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 14942,
+    "size": 2,
+    "folds": [
+      1,
+      10
+    ],
+    "texts": [
+      "Here are some reasons why I enjoy it:\\n\\n1  I have done so many home projects for cheap or have done something I never would have because of creative ideas that are step by step.",
+      "\\n\\n2 I have been able to look up garden questions or ideas and made a beautiful and productive garden this year."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 14943,
+    "size": 3,
+    "folds": [
+      2,
+      5
+    ],
+    "texts": [
+      "\\n\\nOct 31st\\nHope you are working on this crashing problem.",
+      "Something needs to be done.",
+      "Can  t figure out how to clean up my boards."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 15000,
+    "size": 2,
+    "folds": [
+      4,
+      7
+    ],
+    "texts": [
+      "This app has helped me in many more ways than just piecing together a dream wedding.",
+      "I have figure out how to use photography to my advantage and learned different workouts!"
+    ],
+    "class_labels": [
+      "information giving",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 15006,
+    "size": 2,
+    "folds": [
+      5,
+      9
+    ],
+    "texts": [
+      "Great app, but it badly needs two things:\\n1.",
+      "How do you organize effectively without sub folders?"
+    ],
+    "class_labels": [
+      "feature request",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 15174,
+    "size": 2,
+    "folds": [
+      1,
+      3
+    ],
+    "texts": [
+      "It always crashes at the most inconvenient time.",
+      "Please fix this."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 15212,
+    "size": 2,
+    "folds": [
+      4,
+      10
+    ],
+    "texts": [
+      "Pinterest must be rated number one app on my phone.",
+      "Never crashes and never fails."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 15255,
+    "size": 2,
+    "folds": [
+      1,
+      7
+    ],
+    "texts": [
+      "s happening , 5,  Heysuzen ,  I can  t explain if you don  t have Pinterest.",
+      "Truly you are missing a iconoclastic app."
+    ],
+    "class_labels": [
+      "information giving",
+      "feature request"
+    ]
+  },
+  {
+    "id": 15280,
+    "size": 2,
+    "folds": [
+      7,
+      9
+    ],
+    "texts": [
+      "But it crashes A LOT.",
+      "Also, I can  t update my board covers, and that should be brought back."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request"
+    ]
+  },
+  {
+    "id": 15356,
+    "size": 2,
+    "folds": [
+      1,
+      6
+    ],
+    "texts": [
+      "My Pinterest worked just fine until I just updated it today, now nothing loads!!",
+      "Please fix or allow me to downgrade!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 15506,
+    "size": 2,
+    "folds": [
+      4,
+      9
+    ],
+    "texts": [
+      "Even though this issue had been fixed\" I  m still having problems.\"",
+      "Please readdress this issue."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 15513,
+    "size": 2,
+    "folds": [
+      2,
+      3
+    ],
+    "texts": [
+      "It would crash a lot more than it does now.",
+      "I love Pinterest and all that you can find on there so this is perfect for my smart phone."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 15564,
+    "size": 4,
+    "folds": [
+      1,
+      3,
+      6
+    ],
+    "texts": [
+      "The problem I have that drops two stars, the updates don  t fix things; they just add more clutter.",
+      "It now suggests people who might like a pin sent, every.",
+      "It would be nice to turn that off.",
+      "But the app still needs a lot of work."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information seeking",
+      "feature request",
+      "feature request"
+    ]
+  },
+  {
+    "id": 15570,
+    "size": 2,
+    "folds": [
+      6,
+      10
+    ],
+    "texts": [
+      "e and I create out wedding and wish lists so we know what to get each other for Xmas and bdays.",
+      "Also helping create our bucket list."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 15574,
+    "size": 2,
+    "folds": [
+      10
+    ],
+    "texts": [
+      "Like how it  s gotten easier for me to navigate through.",
+      "I just don  t like all the notifications for everything, but other than that, it  s awesome!"
+    ],
+    "class_labels": [
+      "information giving",
+      "feature request"
+    ]
+  },
+  {
+    "id": 15605,
+    "size": 2,
+    "folds": [
+      3
+    ],
+    "texts": [
+      "I would like to see more categories for browsing it seems all of the DIY Crafts that are lumped together could be better sub divided.",
+      "Quilts, for instance, should have their own category."
+    ],
+    "class_labels": [
+      "feature request",
+      "feature request"
+    ]
+  },
+  {
+    "id": 15656,
+    "size": 2,
+    "folds": [
+      2,
+      6
+    ],
+    "texts": [
+      "Highly recommend the site and app!",
+      "The only adjustment I would suggest would be to fix load time as the images sometimes take awhile to upload."
+    ],
+    "class_labels": [
+      "information giving",
+      "feature request"
+    ]
+  },
+  {
+    "id": 15700,
+    "size": 2,
+    "folds": [
+      3,
+      9
+    ],
+    "texts": [
+      "The fact that I can use it on the go &amp; just not at home is awesome!",
+      "Definitely a good app and I  ve never had a problem with it!"
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 15820,
+    "size": 2,
+    "folds": [
+      3,
+      4
+    ],
+    "texts": [
+      "Used it to plan my daughters wedding, makes me a rock star when I bake or entertain, helped me redo my dining room table and a whole lot more.",
+      "What did I do before Pinterest?"
+    ],
+    "class_labels": [
+      "information giving",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 15839,
+    "size": 2,
+    "folds": [
+      4,
+      9
+    ],
+    "texts": [
+      "I utilize recipes, DIY projects, travel ideas, and many other options available.",
+      ":)  HIGHLY recommend it!"
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 15875,
+    "size": 3,
+    "folds": [
+      2,
+      4,
+      10
+    ],
+    "texts": [
+      "Enjoy using on my iPhone and iPad but it still likes to crash.",
+      "When I try to load a video it almost always crashes.",
+      "Why limit to 3?"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 15917,
+    "size": 2,
+    "folds": [
+      2,
+      7
+    ],
+    "texts": [
+      "I like sharing info and ideas with others, however, the lack of privacy is an issue.",
+      "So, I  d like more privacy settings that are already available on other social networking sites and Pinterest would be perfect."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request"
+    ]
+  },
+  {
+    "id": 15921,
+    "size": 3,
+    "folds": [
+      2,
+      10
+    ],
+    "texts": [
+      "How do I go back and submit my email address so I can write comments?",
+      "I don  t know how to go back to where you tell me to give my email address.",
+      "Is there a way I can leave messages to other pinners?"
+    ],
+    "class_labels": [
+      "information seeking",
+      "information seeking",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 15973,
+    "size": 2,
+    "folds": [
+      5,
+      7
+    ],
+    "texts": [
+      "Plus it holds well on my 4G iPod and I haven  t had a single problem with the app in these past couple of months since using it.",
+      "If you love to pin and pin quickly then I  d recommend downloading the app."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 16025,
+    "size": 3,
+    "folds": [
+      1,
+      2,
+      10
+    ],
+    "texts": [
+      "Watch out because once you start, you might get addicted!",
+      "The only thing I would warn is that you can probably become a bit materialistic.",
+      "So be happy with what you have and just have fun."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 16033,
+    "size": 2,
+    "folds": [
+      1,
+      4
+    ],
+    "texts": [
+      "Prior to the update, it was crashing frequently, shutting down my iPad, then rebooting.",
+      "Please bring back this feature."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request"
+    ]
+  },
+  {
+    "id": 16164,
+    "size": 2,
+    "folds": [
+      6,
+      10
+    ],
+    "texts": [
+      "If there is a way to do this, it isn  t intuitive.",
+      ": / I  m kinda technologically challenged, I admit, but ideally the app should be programmed and designed with people like me in mind!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request"
+    ]
+  },
+  {
+    "id": 16284,
+    "size": 2,
+    "folds": [
+      1
+    ],
+    "texts": [
+      "Luckily I don  t have the crashing issue or I would probably have to cry, lol.",
+      "I could not tell you how many fun ideas I have tried and loved because of Pinterest."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 16332,
+    "size": 2,
+    "folds": [
+      4,
+      5
+    ],
+    "texts": [
+      "I like pinterest a lot, but it really needs to be managed better.",
+      "Adding 12/24/13  do not like updated fragmented boards."
+    ],
+    "class_labels": [
+      "feature request",
+      "information giving"
+    ]
+  },
+  {
+    "id": 16354,
+    "size": 2,
+    "folds": [
+      5,
+      7
+    ],
+    "texts": [
+      "\\n\\n~update for new version~\\n\\nI preferred the last layout and it STILL crashes when the orientation changes (and at random, too).",
+      "Why put the effort into a new layout and not fix major bugs?"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 16396,
+    "size": 2,
+    "folds": [
+      1,
+      6
+    ],
+    "texts": [
+      "I would have given it 5 stars except it crashes for no reason &amp; whatever you were looking at is lost.",
+      "Why was this feature removed?"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 16402,
+    "size": 2,
+    "folds": [
+      5,
+      10
+    ],
+    "texts": [
+      "However, in the last update something happened and now the app crashes constantly and when I can get in, all my pictures are gone.",
+      "Please fix this soon!!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 16446,
+    "size": 4,
+    "folds": [
+      3,
+      4,
+      9
+    ],
+    "texts": [
+      "It is the one if the best apps ever created and is very useful and fun to look at.",
+      "It  s cool how you can save the things you like as well.",
+      "\\n   \\n However, I don  t know if there is a way to contact Pinterest in order to suggest ideas for the app  s improvement.",
+      "\\n I would like to suggest the idea that Pinterest create folders for our boards."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving",
+      "information seeking",
+      "feature request"
+    ]
+  },
+  {
+    "id": 16492,
+    "size": 2,
+    "folds": [
+      6,
+      9
+    ],
+    "texts": [
+      "The new updates are causing problems...first it was crashing my iPad almost every day.",
+      "Now, it won  t load correctly (pictures missing) and my boards are missing cover pics, which I can  t even edit because there  s no option to change the picture anymore."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 16510,
+    "size": 2,
+    "folds": [
+      1,
+      10
+    ],
+    "texts": [
+      "I want to know if anybody is having the problem about an update on Pinterest!",
+      "I need my App back!!!"
+    ],
+    "class_labels": [
+      "information seeking",
+      "information giving"
+    ]
+  },
+  {
+    "id": 16514,
+    "size": 2,
+    "folds": [
+      3,
+      4
+    ],
+    "texts": [
+      "Trying to update and keeps saying the item  I  m trying to purchase is not available.",
+      "Um I  m not trying to purchase I  m trying to update please fix ASAP now it  s saying can  t connect to iTunes  I  m getting frustrated ,"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 16516,
+    "size": 2,
+    "folds": [
+      5,
+      9
+    ],
+    "texts": [
+      "I uninstalled it because when I tried to update it said What you  ve tried to buy is no longer available.\"\"",
+      "Now I can  t reinstall."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 16520,
+    "size": 2,
+    "folds": [
+      1,
+      10
+    ],
+    "texts": [
+      "I love Pinterest and always wished there was some way to go easily from pin to pin on a board or category.",
+      "I was excited to see that they added the swiping feature in the latest update."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 16525,
+    "size": 2,
+    "folds": [
+      3,
+      7
+    ],
+    "texts": [
+      "So, I tried uninstalling and reinstalling it, but now it won  t let me download the app.",
+      "It says 'The item you tried to buy is no longer available.'"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 16545,
+    "size": 2,
+    "folds": [
+      2,
+      7
+    ],
+    "texts": [
+      "What happened?",
+      "What happened?"
+    ],
+    "class_labels": [
+      "information seeking",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 16554,
+    "size": 2,
+    "folds": [
+      2,
+      6
+    ],
+    "texts": [
+      "Of course I adore Pinterest but the app always has bugs and the last update has made Pinterest completely unusable.",
+      "I need my Pinterest!!!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 16591,
+    "size": 2,
+    "folds": [
+      5,
+      7
+    ],
+    "texts": [
+      "I can look at pins, but I can  t do much else for the last two days.",
+      "The app shuts down, won  t load some pins, and I can  t edit pins."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 16757,
+    "size": 2,
+    "folds": [
+      4,
+      5
+    ],
+    "texts": [
+      "However it constantly crashes and freezes!!!!!",
+      "Love using the app but very very annoying they need to fix all the glitches !!!!!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 16775,
+    "size": 2,
+    "folds": [
+      2,
+      4
+    ],
+    "texts": [
+      "I learn how to do so many things from Pinterest.",
+      "Learned how to cut my own hair."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 16778,
+    "size": 2,
+    "folds": [
+      7,
+      8
+    ],
+    "texts": [
+      "I don  t know why some people put one star but they made a mistake!",
+      "How could you not love it ?"
+    ],
+    "class_labels": [
+      "information giving",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 16785,
+    "size": 2,
+    "folds": [
+      5,
+      7
+    ],
+    "texts": [
+      "Up until like a week ago I  ve never had a problem with it before, so I don  t understand what  s going on now.",
+      "They need to get this fixed and fast!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 16786,
+    "size": 2,
+    "folds": [
+      4,
+      8
+    ],
+    "texts": [
+      "\\nMy only qualm is not being able to easily save pictures.",
+      "That  s a minor issue, though."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 16887,
+    "size": 2,
+    "folds": [
+      5,
+      6
+    ],
+    "texts": [
+      "Why did you change Pinterest with the last update?",
+      "Why do you change things that were not broken?"
+    ],
+    "class_labels": [
+      "information seeking",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 17121,
+    "size": 2,
+    "folds": [
+      2,
+      8
+    ],
+    "texts": [
+      "Brynnmlj ,  Every time I open my feed, it crashes same with my profile!",
+      "They need to make some fixes."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17173,
+    "size": 2,
+    "folds": [
+      2,
+      7
+    ],
+    "texts": [
+      "I don  t like how you have to comment on them now, how i have to scroll through all my boards to get to one and I really hate how you cant have more than one board open at a time with the x  s in the corner.",
+      "The bottom just doesn  t work for me."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17259,
+    "size": 2,
+    "folds": [
+      4,
+      6
+    ],
+    "texts": [
+      "A pretty good representation of the website but took a while to figure out how to save a photo to the camera roll.",
+      "The app still crashes a lot and will often lose the page I was on if I switch to another app for a moment   which is really annoying."
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17347,
+    "size": 2,
+    "folds": [
+      1,
+      7
+    ],
+    "texts": [
+      "Don  t try to fix something that doesn  t need fixing?",
+      "Reverse, please!!!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17370,
+    "size": 2,
+    "folds": [
+      4,
+      7
+    ],
+    "texts": [
+      "I don  t even need any other apps.",
+      "How did I ever live without Pinterest?"
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 17424,
+    "size": 2,
+    "folds": [
+      6,
+      10
+    ],
+    "texts": [
+      "Very well put together but after using for a little bit on my iPhone, the app crashes.",
+      "When using it on my iPad it crashes and my iPad just shuts off then restarts it  s self."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17463,
+    "size": 2,
+    "folds": [
+      4,
+      9
+    ],
+    "texts": [
+      "I wish I could have the last version back.",
+      "I don  t like the pull up menu, please fix!!"
+    ],
+    "class_labels": [
+      "feature request",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17473,
+    "size": 2,
+    "folds": [
+      1,
+      5
+    ],
+    "texts": [
+      "What happened to my notifications?",
+      "They are only showing the brand new ones, problem is sometimes I don  t get through them all and then I come back...now they are gone!"
+    ],
+    "class_labels": [
+      "information seeking",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17477,
+    "size": 3,
+    "folds": [
+      4,
+      5,
+      10
+    ],
+    "texts": [
+      "I hate that you can no longer see all the other items people pinned when you click on a specific pin.",
+      "That was what made this so much fun...the unlimited exploring.",
+      "Please fix it."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17479,
+    "size": 2,
+    "folds": [
+      4,
+      6
+    ],
+    "texts": [
+      "All my past notifications are gone (I liked being able to look through the past ones) and I can  t access related pins, which was really helpful in narrowing down my search results.",
+      "Please fix bigs."
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17490,
+    "size": 5,
+    "folds": [
+      5,
+      7,
+      8,
+      10
+    ],
+    "texts": [
+      "If you have numerous boards you now have to click to make the keyboard go away if you change the caption or you can  t scroll to the bottom of your board list because the keyboard blocks it.",
+      "Why do you now have to reach across the screen to obtain your list of boards?",
+      "Why can you no longer see the number of followers you have on each board?",
+      "Why does your total number of boards no longer show on your main page?",
+      "If was not broken it  should not have been fixed."
+    ],
+    "class_labels": [
+      "information giving",
+      "information seeking",
+      "information seeking",
+      "information seeking",
+      "information giving"
+    ]
+  },
+  {
+    "id": 17494,
+    "size": 2,
+    "folds": [
+      5,
+      9
+    ],
+    "texts": [
+      "I hate the new layout, the menu bar at the bottom, the way I can  t just tap outside of a box to close it, how the close x\" has switched sides with the \"pin it\" button.\"",
+      "\\nThe one positive: it hasn  t crashed on me since the update."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 17495,
+    "size": 3,
+    "folds": [
+      8,
+      9,
+      10
+    ],
+    "texts": [
+      "I use Pinterest a lot, and version 3.3 still has the same issue as the last couple of updates.",
+      "Crashes constantly and will occasionally crash my iPad 3.",
+      "It needs to be fixed not have useless things added on like a map option."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17507,
+    "size": 3,
+    "folds": [
+      2,
+      9,
+      10
+    ],
+    "texts": [
+      "I doubt they even posted them.",
+      "Obviously Pinterest is having spam issues.",
+      "Please clear them up."
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 17510,
+    "size": 2,
+    "folds": [
+      5,
+      6
+    ],
+    "texts": [
+      "Every since I updated to iOS7, this app crashes my whole iPad.",
+      "Please fix because I don  t like using Pinterest on a browser."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17517,
+    "size": 2,
+    "folds": [
+      6,
+      7
+    ],
+    "texts": [
+      "Please fix this.",
+      "Please fix it."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17533,
+    "size": 2,
+    "folds": [
+      2,
+      6
+    ],
+    "texts": [
+      "Hopefully the crashing has been fixed when there are a few open pages.",
+      "\\n\\nAlso, why did you remove the number of pins we have per board?"
+    ],
+    "class_labels": [
+      "information giving",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 17552,
+    "size": 2,
+    "folds": [
+      8,
+      9
+    ],
+    "texts": [
+      "Please put it back!",
+      "And please add tags bc the search feature becomes useless when my description just says cute or adorable and I have to search my entire board to find something."
+    ],
+    "class_labels": [
+      "information giving",
+      "feature request"
+    ]
+  },
+  {
+    "id": 17565,
+    "size": 2,
+    "folds": [
+      1,
+      5
+    ],
+    "texts": [
+      "About half of attempted re pins fail, the hide &amp; seek bottom dock is a real pain to use, and it much, much harder to navigate in general than the older version.",
+      "Please bring back the last version or let us down grade from this atrocious unusable fail."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 17575,
+    "size": 2,
+    "folds": [
+      7,
+      10
+    ],
+    "texts": [
+      "The look is bland, and apparently Pinterest has forgotten tons of their pinners are DIY and crafting nuts.as you can probably can tell, I may have a slight problem with Pinterest.",
+      "Just PLEASE fix it, then I will love you so."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17583,
+    "size": 2,
+    "folds": [
+      2,
+      3
+    ],
+    "texts": [
+      "Please know I adore this app .",
+      "Just please fix this bug."
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17595,
+    "size": 2,
+    "folds": [
+      5,
+      6
+    ],
+    "texts": [
+      "I  m quite annoyed and would really like them to fix this situation.",
+      "Please fix this because otherwise I LOVE this app but it is useless to me if I can  t view ANYTHING!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17606,
+    "size": 3,
+    "folds": [
+      3,
+      6,
+      9
+    ],
+    "texts": [
+      "Any app that crashes is terrible.",
+      "Pinterest crashes  your iPad to the boot screen.",
+      "I can  t think of one instance of another app doing this."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 17668,
+    "size": 2,
+    "folds": [
+      8
+    ],
+    "texts": [
+      "Can  t email cause it crashes every time.",
+      "Please repost the old one so we can downgrade."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request"
+    ]
+  },
+  {
+    "id": 17707,
+    "size": 2,
+    "folds": [
+      3,
+      4
+    ],
+    "texts": [
+      "I am unable to post a comment...the message I get is: 'You have exceeded your rate.'",
+      "We think you were trying to post content that might be spam."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "information giving"
+    ]
+  },
+  {
+    "id": 17836,
+    "size": 2,
+    "folds": [
+      4,
+      10
+    ],
+    "texts": [
+      "but since upgrading to iOS 7, the app frequently crashes.",
+      "Please fix the stability!!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17873,
+    "size": 2,
+    "folds": [
+      5,
+      8
+    ],
+    "texts": [
+      "But, the new update keeps crashing the app every time I try to open a pin.",
+      "Please fix it!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17964,
+    "size": 2,
+    "folds": [
+      1,
+      2
+    ],
+    "texts": [
+      "Great service   almost great app\\n\\nBasic function is there  but I can  t wait until its fully functional!",
+      "Why is it so hard to fund menu items?"
+    ],
+    "class_labels": [
+      "information giving",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 17966,
+    "size": 2,
+    "folds": [
+      1,
+      9
+    ],
+    "texts": [
+      "s Next Partner :) ,  ...except the fact that whenever I  m in the middle of reading an extra long pin, it crashes!",
+      "Sometimes, if I  ve just been on it for a while it crashes."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 17982,
+    "size": 2,
+    "folds": [
+      2,
+      9
+    ],
+    "texts": [
+      "It would be nice if one could rearrange boards on page to have categories that are similar be next to each other, or just to be able to arrange the boards on page to ones liking.",
+      "Also I have been having problems with constant crashing and pins that lead to nowhere."
+    ],
+    "class_labels": [
+      "feature request",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 18000,
+    "size": 2,
+    "folds": [
+      6,
+      8
+    ],
+    "texts": [
+      "However one frustrating development is when I  m deeper into links (say I follow a pin to its site, click on another link and want to pin from there) the app consistently crashes.",
+      "It would be cool to see some type of messaging system integrated where you could suggest a pin to a friend or be alerted if one of your friends commented on something you pinned."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request"
+    ]
+  },
+  {
+    "id": 18068,
+    "size": 3,
+    "folds": [
+      3,
+      8
+    ],
+    "texts": [
+      "I did some research and it turns out many ppl have this problem and it  s a Pinterest app specific problem.",
+      "Please release an update to fix this.",
+      "No complaints whatsoever except that the app crashes from time to time on my ipad air."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "feature request",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 18174,
+    "size": 2,
+    "folds": [
+      1,
+      7
+    ],
+    "texts": [
+      "You can create your own boards and see what all of your friends are pinning.",
+      "Definitely recommended for anyone who is looking for a fun and productive way to pass the time."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 18201,
+    "size": 2,
+    "folds": [
+      4,
+      7
+    ],
+    "texts": [
+      "I can get everything I need in one place from food to crafts to funny pictures to wedding ideas.",
+      "It is amazing and I highly recommend it to anyone that hasn  t tried it."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 18254,
+    "size": 2,
+    "folds": [
+      3,
+      10
+    ],
+    "texts": [
+      "Now it is so frustrating.....crashes constantly on my iPad.",
+      "Every so many pins, searches or even pulling up my owns pins....it CRASHES."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 18263,
+    "size": 3,
+    "folds": [
+      2,
+      6
+    ],
+    "texts": [
+      "Viewing so many places in the world to get 'traveling' ideas, \\n'how to' fix things in your house, hair, makeup, etc., &amp; amazing party ideas.",
+      "\\nI can find anything from beautiful Art or photos of celebrities, flower ideas (bouquets or arrangements)\\nPinterest is such a helpful &amp; useful app that I can  t live without.",
+      "It has made my daily life so much easier."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 18322,
+    "size": 2,
+    "folds": [
+      7,
+      9
+    ],
+    "texts": [
+      "The app is great, but not when it is crashing my iPad.",
+      "Ever since the update, when the screen orientation is changed, the app crashes and the iPad goes right along with it."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 18326,
+    "size": 2,
+    "folds": [
+      4,
+      10
+    ],
+    "texts": [
+      "It repeatedly crashes and resets.",
+      "\\n\\nUpdate: this is the third update since I originally wrote this review and it  s still crashing on a regular basis."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 18412,
+    "size": 2,
+    "folds": [
+      1,
+      6
+    ],
+    "texts": [
+      "This creates a stack of open pages.",
+      "I have to manually close pages under the one I am looking at or the program will crash after just a few clicks."
+    ],
+    "class_labels": [
+      "information giving",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 18434,
+    "size": 3,
+    "folds": [
+      2,
+      7,
+      8
+    ],
+    "texts": [
+      "Pinterest crash and burns harder than a Ford Pinto.",
+      "The crashing bug needs to be fixed before adding more crap we can  t use.",
+      "This needs to be fixed....why is it you won  t show my review?"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 18445,
+    "size": 2,
+    "folds": [
+      7,
+      8
+    ],
+    "texts": [
+      "Application crashes after trying to open link up.",
+      "Please fix otherwise awesome App."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 18447,
+    "size": 2,
+    "folds": [
+      1,
+      7
+    ],
+    "texts": [
+      "I  m completely addicted and the updates have just added to my addiction.",
+      "I can  t pin fast enough."
+    ],
+    "class_labels": [
+      "information giving",
+      "information giving"
+    ]
+  },
+  {
+    "id": 18481,
+    "size": 2,
+    "folds": [
+      2,
+      9
+    ],
+    "texts": [
+      "App constantly crashes.",
+      "If you try to send a pin to someone, pin something, viewed one of your boards  app will either just crash or you get blue screen and ipad restarts itself."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 18484,
+    "size": 2,
+    "folds": [
+      3,
+      4
+    ],
+    "texts": [
+      "My app has continually been crashing.",
+      "Please get it fixed!!!"
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 18544,
+    "size": 2,
+    "folds": [
+      1,
+      6
+    ],
+    "texts": [
+      "I am so disappointed with the Pinterest IPad App at how it continues to crash when attempting to open the pinned links.",
+      "Please fix this as soon as possible, as this app played an important role in my leisure time."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 143008,
+    "size": 2,
+    "folds": [
+      3,
+      6
+    ],
+    "texts": [
+      "Why on earth do i never recieve notifications from this app ?",
+      "I  ve checked my settings a thousand times , everything is great there , but why dont  i recieve notifications ?"
+    ],
+    "class_labels": [
+      "information seeking",
+      "information seeking"
+    ]
+  },
+  {
+    "id": 143379,
+    "size": 2,
+    "folds": [
+      1,
+      6
+    ],
+    "texts": [
+      "new update is worse\tI am using it on note3 and ever since I updated the new version I am unable to send songs to my contacts.",
+      "privacy is another issue."
+    ],
+    "class_labels": [
+      "feature request",
+      "feature request"
+    ]
+  },
+  {
+    "id": 143513,
+    "size": 3,
+    "folds": [
+      6,
+      9,
+      10
+    ],
+    "texts": [
+      "But I  d suggest two important features which are available in many other messengers.",
+      "Why this is available on iOS while it  s not on android.",
+      "This must be added common."
+    ],
+    "class_labels": [
+      "feature request",
+      "information seeking",
+      "feature request"
+    ]
+  },
+  {
+    "id": 143928,
+    "size": 2,
+    "folds": [
+      3,
+      5
+    ],
+    "texts": [
+      "Please make an Update of LAST SEEN FREEZE or HIDE LAST SEEN options.",
+      "85 out of 100 need this kind of Update."
+    ],
+    "class_labels": [
+      "feature request",
+      "information giving"
+    ]
+  },
+  {
+    "id": 144086,
+    "size": 2,
+    "folds": [
+      6,
+      7
+    ],
+    "texts": [
+      "I cant download image and videos sent\twhen i try to download image or videos, it says \"download was unable to complete, please try again later\".",
+      "i have tried to uninstall, the problem is still the same."
+    ],
+    "class_labels": [
+      "problem discovery",
+      "problem discovery"
+    ]
+  },
+  {
+    "id": 144189,
+    "size": 2,
+    "folds": [
+      5,
+      6
+    ],
+    "texts": [
+      "What is error 927?",
+      "Whats up is fail to download...is there any solution?"
+    ],
+    "class_labels": [
+      "information seeking",
+      "information seeking"
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+dataset,comparison,macro_f1_difference,ci_lower,ci_upper
+F-Droid,Prompting − Zero-Shot,-0.0507,-0.0754,-0.0263
+F-Droid,PEFT − Prompting,0.3407,0.3202,0.3608
+F-Droid,PEFT − Zero-Shot,0.2899,0.2693,0.3104
+CLAP,Prompting − Zero-Shot,-0.0807,-0.1142,-0.0477
+CLAP,PEFT − Prompting,0.4778,0.4410,0.5136
+CLAP,PEFT − Zero-Shot,0.3971,0.3634,0.4326
+Pan,Prompting − Zero-Shot,-0.1591,-0.1966,-0.1187
+Pan,PEFT − Prompting,0.3840,0.3429,0.4214
+Pan,PEFT − Zero-Shot,0.2249,0.1891,0.2633
